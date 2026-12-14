@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mira y Come · Recetario</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#14213a,#eef2f8);--soft:light-dark(#5a6578,#a9b4c6);--blue:light-dark(#1d4a8f,#f2b705);--band:light-dark(#1d4a8f,#132f5c);--sun:#f2b705;--card:light-dark(#f3f6fb,#17243a);--line:light-dark(#dbe2ee,#26354f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:#fff;padding:28px 0 26px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header h1 span{color:var(--sun)}
+header p{margin:6px 0 18px;color:#d5def0}
+#q{width:100%;font:inherit;font-size:18px;padding:14px 18px;border-radius:999px;border:0;background:#fff;color:#14213a;outline:3px solid transparent}
+#q:focus{outline-color:var(--sun)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+nav button,.subs button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#14213a}
+.subs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+.subs button{border-color:var(--line);color:var(--ink);font-size:15px}
+.subs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.count{color:var(--soft);margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px;padding-bottom:48px}
+.card{display:block;background:var(--card);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.ph{aspect-ratio:4/3;background:var(--line);overflow:hidden}
+.ph img,.ph svg{width:100%;height:100%;object-fit:cover;display:block}
+.card .b{padding:14px 16px 18px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:6px}
+.card h3{font-size:20px}
+.hit{font-size:14px;color:var(--soft);margin-top:8px}
+mark{background:var(--sun);color:#14213a;border-radius:3px;padding:0 2px}
+.empty{padding:40px 0;color:var(--soft)}
+#det{padding:24px 0 60px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start;margin-top:10px}
+.hero .ph{border-radius:20px;aspect-ratio:3/4;max-height:70vh}
+.hero h2{font-size:clamp(30px,4.5vw,46px);margin:6px 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.meta span{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.meta .m{background:var(--sun);color:#14213a}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;margin-top:34px}
+.cols h3{font-size:26px;margin-bottom:10px}
+h4{margin:18px 0 6px;font-size:15px;color:var(--blue)}
+ul.ing{padding-left:20px;margin:0}ul.ing li{margin:4px 0}
+ol{padding-left:24px;margin:0}ol li{margin:8px 0}
+.nota,.sup{background:var(--card);border-left:4px solid var(--sun);padding:12px 16px;border-radius:8px;margin-top:22px}
+.sup{font-size:14px;color:var(--soft);margin-top:0}
+.ast{color:#c98a00;font-weight:700}
+.fic{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 16px;font-size:15px}.fic dt{font-weight:700}.fic dd{margin:0}
+.aj{background:var(--card);border-radius:14px;padding:14px 16px;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
+.aj label{font-weight:600}
+.aj .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.aj button{font:inherit;font-weight:700;min-width:44px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.aj .lnk{min-width:0;border:0;background:none;text-decoration:underline;font-weight:600}
+.aj input,.aj select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+#rac{width:80px;text-align:center}#tengo{width:170px}#ingsel{width:100%}
+.aj .u,#fac{color:var(--soft);font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding:18px 0 30px}
+@media(max-width:760px){.hero,.cols{grid-template-columns:1fr}.hero .ph{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>Mira <span>y</span> Come</h1>
+<p>Nuestro recetario. Busca un plato o un ingrediente que quieras usar.</p>
+<input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
+<nav id="tipos" aria-label="Tipo de plato"></nav>
+</div>
+</header>
+<main class="wrap">
+<section id="lista">
+<div class="subs" id="subs" aria-label="Subcategoría"></div>
+<p class="count" id="count">Cargando recetas…</p>
+<div class="grid" id="grid"></div>
+</section>
+<section id="det" hidden></section>
+</main>
+<footer><div class="wrap">(*) = cantidad o paso supuesto, pendiente de probar en casa. Las recetas salen del documento «Recetas (v2)» de Drive.</div></footer>
+<script>
+{
+const TIPOS=['Todos','Entrantes','Principales','Tacos y tostas','Postres'];
+let R=[],tipo='Todos',sub='',q='';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const ast=s=>esc(s).replace(/\(\*\)/g,'<span class="ast" title="Supuesto, pendiente de probar">(*)</span>');
+const plato=r=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sin foto todavía"><rect width="400" height="300" fill="#e9dfcf"/><circle cx="200" cy="150" r="118" fill="#1d4a8f"/><circle cx="200" cy="150" r="98" fill="#f2b705"/><circle cx="200" cy="150" r="88" fill="#fff"/><text x="200" y="146" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="28" font-weight="700" fill="#1d4a8f">${esc(r.titulo.split(' ')[0])}</text><text x="200" y="176" text-anchor="middle" font-family="Figtree,sans-serif" font-size="15" fill="#5a6578">sin foto todavía</text></svg>`;
+const foto=r=>r.foto?`<img src="${esc(r.foto)}" alt="${esc(r.titulo)}" loading="lazy">`:plato(r);
+const ings=r=>r.ingredientes.flatMap(g=>g.l);
+function hl(t,qq){if(!qq)return esc(t);const i=norm(t).indexOf(qq);if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+qq.length))+'</mark>'+esc(t.slice(i+qq.length))}
+function drawNav(){
+ $('#tipos').innerHTML=TIPOS.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tipo}">${t}</button>`).join('');
+ const subs=[...new Set(R.filter(r=>tipo==='Todos'||r.tipo===tipo).map(r=>r.sub))];
+ $('#subs').innerHTML=['',...subs].map(s=>`<button type="button" data-s="${esc(s)}" aria-pressed="${s===sub}">${s?esc(s):'Todas'}</button>`).join('');
+}
+function drawList(){
+ const qq=norm(q.trim());
+ const out=R.filter(r=>(tipo==='Todos'||r.tipo===tipo)&&(!sub||r.sub===sub)).map(r=>{
+  if(!qq)return {r};
+  if(norm(r.titulo+' '+r.sub+' '+r.menu).includes(qq))return {r};
+  const h=ings(r).filter(x=>norm(x).includes(qq));
+  return h.length?{r,h}:null}).filter(Boolean);
+ $('#count').textContent=out.length?`${out.length} ${out.length===1?'receta':'recetas'}`:'';
+ $('#grid').innerHTML=out.length?out.map(({r,h})=>`<a class="card" href="#${esc(r.id)}"><div class="ph">${foto(r)}</div><div class="b"><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}${r.menu?' · '+esc(r.menu):''}</span><h3>${hl(r.titulo,qq)}</h3>${h?`<div class="hit">Lleva: ${h.slice(0,3).map(x=>hl(x,qq)).join(' · ')}</div>`:''}</div></a>`).join(''):`<p class="empty">No hay recetas con «${esc(q)}». Prueba con otro ingrediente.</p>`;
+}
+const NUM=/(\d+(?:,\d+)?)?\s?½|\d+\/\d+|\d+(?:,\d+)?/g;
+const val=t=>t.includes('½')?(parseFloat((t.replace('½','').trim()||'0').replace(',','.'))+.5):t.includes('/')?(+t.split('/')[0]/+t.split('/')[1]):parseFloat(t.replace(',','.'));
+const FR={0:'',.25:'¼',.5:'½',.75:'¾'};
+function fmt(v){
+ if(v>=100)return String(Math.round(v/5)*5);
+ if(v>=20)return String(Math.round(v));
+ const q=Math.max(.25,Math.round(v*4)/4),i=Math.floor(q),f=FR[q-i];
+ return (i?String(i):'')+f;
+}
+const firstQ=x=>{const m=ymedia(x).match(NUM);return m?val(m[0]):null};
+const KEEP=/^\s?(%|º|°|cm|mm)/;
+const ymedia=x=>x.replace(/^(\D*?)(\d+)(\s[^\d,(]*?)\s+y\s+media\b/,(m,a,n,b)=>a+n+'½'+b);
+const scaleLine=(x,f)=>f===1?x:ymedia(x).replace(NUM,(t,_,o,str)=>KEEP.test(str.slice(o+t.length))?t:fmt(val(t)*f));
+let F=1,cur=null;
+const baseOf=r=>r.base||firstQ(String(r.raciones).replace('(*)',''))||4;
+function drawIngs(){
+ const r=cur;
+ $('#ings').innerHTML=r.ingredientes.map(g=>(g.g?`<h4>${ast(g.g)}</h4>`:'')+`<ul class="ing">${g.l.map(x=>`<li>${ast(scaleLine(x,F))}</li>`).join('')}</ul>`).join('');
+ $('#rac').value=fmt(baseOf(r)*F);
+ $('#fac').textContent=F===1?'Cantidades originales':`Cantidades × ${String(Math.round(F*100)/100).replace('.',',')}`;
+ $('#reset').hidden=F===1;
+}
+function drawDet(r){
+ cur=r;F=1;
+ const pas=r.pasos.map(g=>(g.g?`<h4>${ast(g.g)}</h4>`:'')+`<ol>${g.l.map(x=>`<li>${ast(x)}</li>`).join('')}</ol>`).join('');
+ const opts=ings(r).map((x,i)=>firstQ(x)?`<option value="${i}">${esc(x)}</option>`:'').join('');
+ const hasA=JSON.stringify(r).includes('(*)');
+ $('#det').innerHTML=`<a class="back" href="#">← Todas las recetas</a>
+ <div class="hero"><div class="ph">${foto(r)}</div><div><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}</span><h2>${esc(r.titulo)}</h2>
+ <div class="meta"><span>Raciones: ${ast(r.raciones)}</span>${r.tiempo?`<span>⏱ ${ast(r.tiempo)}</span>`:''}${r.dificultad?`<span>${ast(r.dificultad)}</span>`:''}${r.menu?`<span class="m">${esc(r.menu)}</span>`:''}</div>
+ ${(r.alergenos||r.antes)?`<dl class="fic">${r.alergenos?`<dt>Alérgenos</dt><dd>${ast(r.alergenos)}</dd>`:''}${r.antes?`<dt>Se puede preparar antes</dt><dd>${ast(r.antes)}</dd>`:''}</dl>`:''}
+ ${hasA?'<p class="sup"><span class="ast">(*)</span> marca cantidades o pasos supuestos, pendientes de probar en casa.</p>':''}</div></div>
+ <div class="cols"><div><h3>Ingredientes</h3>
+ <div class="aj">
+  <div class="row"><label for="rac">Raciones</label><button type="button" id="menos" aria-label="Una ración menos">−</button><input id="rac" inputmode="decimal" aria-label="Número de raciones"><button type="button" id="mas" aria-label="Una ración más">+</button></div>
+  <label for="ingsel">O dime cuánto tienes de un ingrediente</label>
+  <div class="row"><select id="ingsel">${opts}</select></div>
+  <div class="row"><input id="tengo" inputmode="decimal" placeholder="Cantidad que tienes" aria-label="Cantidad que tienes"><span class="u">en la misma unidad que la receta</span></div>
+  <div class="row"><span id="fac"></span><button type="button" id="reset" class="lnk">Restablecer</button></div>
+ </div>
+ <div id="ings"></div></div>
+ <div><h3>Pasos</h3>${pas}<p class="sup">Las cantidades y los tiempos de los pasos no se ajustan.</p>${r.emplatado?`<h4>Emplatado</h4><p>${ast(r.emplatado)}</p>`:''}${r.nota?`<p class="nota">${ast(r.nota)}</p>`:''}</div></div>`;
+ drawIngs();
+ const num=v=>parseFloat(String(v).replace(',','.'));
+ $('#rac').addEventListener('change',e=>{const n=num(e.target.value);if(n>0){F=n/baseOf(r);$('#tengo').value=''}drawIngs()});
+ $('#menos').addEventListener('click',()=>{const n=Math.max(1,Math.round(baseOf(r)*F)-1);F=n/baseOf(r);$('#tengo').value='';drawIngs()});
+ $('#mas').addEventListener('click',()=>{const n=Math.round(baseOf(r)*F)+1;F=n/baseOf(r);$('#tengo').value='';drawIngs()});
+ const byIng=()=>{const n=num($('#tengo').value),q=firstQ(ings(r)[+$('#ingsel').value]);if(n>0&&q){F=n/q;drawIngs()}};
+ $('#tengo').addEventListener('input',byIng);$('#ingsel').addEventListener('change',byIng);
+ $('#reset').addEventListener('click',()=>{F=1;$('#tengo').value='';drawIngs()});
+}
+function route(){
+ const r=R.find(x=>x.id===location.hash.slice(1));
+ $('#lista').hidden=!!r;$('#det').hidden=!r;
+ if(r){drawDet(r);scrollTo(0,0)}else drawList();
+}
+$('#tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;sub='';drawNav();if(location.hash)location.hash='';else route()});
+$('#subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;drawNav();drawList()});
+$('#q').addEventListener('input',e=>{q=e.target.value;if(location.hash)location.hash='';else route()});
+addEventListener('hashchange',route);
+fetch('recetas.json').then(r=>r.json()).then(d=>{R=d;drawNav();route()}).catch(()=>{$('#count').textContent='No se pudieron cargar las recetas.'});
+}
+</script>
+</body>
+</html>
