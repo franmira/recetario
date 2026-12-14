@@ -51,6 +51,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:10px;font-size:13px;font-weight:500;letter-spacing:.03em;color:var(--soft)}
 .mt span{display:inline-flex;align-items:center;gap:6px}
 .mt svg{width:14px;height:14px;flex:none}
+.mt .esp{flex-basis:100%;color:var(--ink);font-weight:500}
+.mt .esp.larga{color:var(--gold)}
 .dots{display:inline-flex;gap:3px}.dots i{width:7px;height:7px;border-radius:50%;border:1px solid var(--gold)}.dots i.on{background:var(--gold)}
 .hit{font-size:14px;color:var(--soft);margin-top:8px}
 mark{background:var(--gold);color:var(--dark);padding:0 2px}
@@ -160,9 +162,11 @@ const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const ast=s=>esc(s).replace(/\(\*\)/g,'<span class="ast" title="Supuesto, pendiente de probar">(*)</span>');
 const plato=r=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sin foto todavía"><rect width="400" height="300" fill="#3d2a20"/><circle cx="200" cy="150" r="110" fill="none" stroke="#e9b884"/><circle cx="200" cy="150" r="96" fill="none" stroke="#e9b884" stroke-opacity=".5"/><text x="200" y="146" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="28" fill="#f8dcb8">${esc(r.titulo.split(' ')[0])}</text><text x="200" y="176" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="14" fill="#d6b593">sin foto todavía</text></svg>`;
 const foto=r=>r.foto?`<img src="${esc(r.foto)}" alt="${esc(r.titulo)}" loading="lazy">`:plato(r);
-const tCorto=t=>{if(!t)return '';const x=String(t).replace('(*)','').trim();const c=x.split(/,|\s\(/)[0].trim();return c+(c.length<x.length?' +':'')};
+const limpia=t=>String(t||'').replace('(*)','').trim();
+const tCorto=t=>limpia(t).split(/,|\s\(/)[0].trim();
+const espera=t=>{const x=limpia(t),i=x.indexOf(',');if(i<0)return '';return x.slice(i+1).trim().replace(/^más\s+/,'').replace(/^mínimo\s+/,'').replace(' de la yema','').replace('reposo en nevera hasta el día siguiente','1 noche de reposo en nevera')};
 const NIV={'Fácil':1,'Media':2,'Alta':3};
-const mt=r=>(r.tiempo||r.dificultad)?`<div class="mt">${r.tiempo?`<span title="${esc(String(r.tiempo).replace('(*)','').trim())}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M8 4.6V8l2.4 1.6"/></svg>${esc(tCorto(r.tiempo))}</span>`:''}${r.dificultad?`<span><span class="dots" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=(NIV[r.dificultad]||0)?'on':''}"></i>`).join('')}</span>${esc(r.dificultad)}</span>`:''}</div>`:'';
+const mt=r=>(r.tiempo||r.dificultad)?`<div class="mt">${r.tiempo?`<span title="${esc(String(r.tiempo).replace('(*)','').trim())}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M8 4.6V8l2.4 1.6"/></svg>${esc(tCorto(r.tiempo))}</span>`:''}${r.dificultad?`<span><span class="dots" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=(NIV[r.dificultad]||0)?'on':''}"></i>`).join('')}</span>${esc(r.dificultad)}</span>`:''}${espera(r.tiempo)?`<span class="esp${/noche|día/.test(espera(r.tiempo))?' larga':''}">${/noche|día/.test(espera(r.tiempo))?'<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M10.6 1.6a6.6 6.6 0 1 0 3.8 9.9A5.4 5.4 0 0 1 10.6 1.6z"/></svg>':'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 1.8h8M4 14.2h8M5 2v2.4c0 1.6 3 2.4 3 3.6s-3 2-3 3.6V14M11 2v2.4c0 1.6-3 2.4-3 3.6s3 2 3 3.6V14"/></svg>'}+ ${esc(espera(r.tiempo))}</span>`:''}</div>`:'';
 const ings=r=>r.ingredientes.flatMap(g=>g.l);
 function hl(t,qq){if(!qq)return esc(t);const i=norm(t).indexOf(qq);if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+qq.length))+'</mark>'+esc(t.slice(i+qq.length))}
 const byId=id=>R.find(x=>x.id===id);
