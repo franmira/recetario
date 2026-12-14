@@ -34,9 +34,11 @@ header p{margin:10px 0 0;color:var(--soft);font-size:15px}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
 nav button,.subs button{font:inherit;font-weight:500;letter-spacing:.03em;min-height:44px;padding:0 18px;border-radius:0;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 nav button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--dark)}
-.filtros{display:flex;flex-wrap:wrap;gap:10px 28px;margin:14px 0 4px}
+.filtros{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 4px}
 .filtros .f{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .filtros .f>b{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-right:2px}
+.filtros select{font:inherit;font-size:15px;min-height:42px;padding:0 12px;border:1px solid var(--line);background:var(--card2);color:var(--ink)}
+.filtros option{background:var(--bg)}
 .filtros button{font:inherit;font-size:14px;font-weight:500;min-height:40px;padding:0 14px;border:1px solid rgba(233,184,132,.35);background:transparent;color:var(--soft);cursor:pointer}
 .filtros button[aria-pressed=true]{border-color:var(--gold);color:var(--ink);background:var(--card2)}
 .subs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
@@ -160,7 +162,8 @@ footer .firma{font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var
 <footer><div class="wrap"><div class="marco"><div class="firma">Francisco Mira</div>(*) = cantidad o paso supuesto, pendiente de probar en casa.</div></div></footer>
 <script>
 {
-const TIPOS=['Todos','Entrantes','Principales','Tacos y tostas','Postres'];
+const TIPOS=['Todos','Entrantes','Principales','Carne','Pescado','Postres'];
+const ENTIPO={'Todos':()=>true,'Entrantes':r=>r.tipo==='Entrantes'||r.tipo==='Tacos y tostas','Principales':r=>r.tipo==='Principales','Carne':r=>r.sub==='Carnes','Pescado':r=>/^Pescados/.test(r.sub),'Postres':r=>r.tipo==='Postres'};
 let R=[],M=[],tipo='Todos',sub='',q='',ft='',fd='';
 const FT=[['','Cualquiera'],['30','Hasta 30 min'],['60','Hasta 1 h'],['mas','Más de 1 h']],FD=['Fácil','Media','Alta'];
 const $=s=>document.querySelector(s);
@@ -187,18 +190,19 @@ function drawMenus(){
 }
 function drawNav(){
  $('#tipos').innerHTML=TIPOS.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tipo}">${t}</button>`).join('');
- const subs=[...new Set(R.filter(r=>tipo==='Todos'||r.tipo===tipo).map(r=>r.sub))];
- $('#subs').innerHTML=['',...subs].map(s=>`<button type="button" data-s="${esc(s)}" aria-pressed="${s===sub}">${s?esc(s):'Todas'}</button>`).join('');
+
 }
 const mins=t=>{const x=tCorto(t);let m=0,k;if(k=x.match(/(\d+)\s*d[ií]as?/))m+=+k[1]*1440;if(k=x.match(/(\d+)\s*h/))m+=+k[1]*60;if(k=x.match(/(\d+)\s*min/))m+=+k[1];return m||null};
 const okT=r=>{if(!ft)return true;const m=mins(r.tiempo);if(m==null)return false;return ft==='30'?m<=30:ft==='60'?m<=60:m>60};
 function drawFiltros(){
- $('#filtros').innerHTML=`<div class="f" role="group" aria-label="Tiempo"><b>Tiempo</b>${FT.map(([v,l])=>`<button type="button" data-ft="${v}" aria-pressed="${v===ft}">${l}</button>`).join('')}</div><div class="f" role="group" aria-label="Dificultad"><b>Dificultad</b>${['',...FD].map(v=>`<button type="button" data-fd="${v}" aria-pressed="${v===fd}">${v||'Todas'}</button>`).join('')}</div>`;
+ if($('#ft'))return;
+ $('#filtros').innerHTML=`<label class="f"><b>Tiempo</b><select id="ft">${FT.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label><label class="f"><b>Dificultad</b><select id="fd">${['',...FD].map(v=>`<option value="${v}">${v||'Todas'}</option>`).join('')}</select></label>`;
+ $('#ft').addEventListener('change',e=>{ft=e.target.value;route()});$('#fd').addEventListener('change',e=>{fd=e.target.value;route()});
 }
 function drawList(){
  drawFiltros();
  const qq=norm(q.trim());
- const out=R.filter(r=>(tipo==='Todos'||r.tipo===tipo)&&(!sub||r.sub===sub)&&okT(r)&&(!fd||r.dificultad===fd)).map(r=>{
+ const out=R.filter(r=>ENTIPO[tipo](r)&&okT(r)&&(!fd||r.dificultad===fd)).map(r=>{
   if(!qq)return {r};
   if(norm(r.titulo+' '+r.sub+' '+r.menu).includes(qq))return {r};
   const h=ings(r).filter(x=>norm(x).includes(qq));
@@ -267,7 +271,6 @@ function route(){
  if(v==='det'){drawDet(r);scrollTo(0,0)}else if(v==='menu')drawMenus();else if(v==='rec')drawList();else $('#cifras').textContent=`${R.length} recetas · ${M.length} menús`;
 }
 $('#tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;sub='';drawNav();if(location.hash!=='#recetario')location.hash='recetario';else route()});
-$('#filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if('ft' in b.dataset)ft=b.dataset.ft;else fd=b.dataset.fd;route()});
 $('#subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;drawNav();route()});
 $('#q').addEventListener('input',e=>{q=e.target.value;if(location.hash!=='#recetario')location.hash='recetario';else route()});
 addEventListener('hashchange',route);
