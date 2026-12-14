@@ -48,6 +48,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .card .b{padding:14px 16px 18px}
 .tag{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
 .card h3{font-size:20px}
+.mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:10px;font-size:13px;font-weight:500;letter-spacing:.03em;color:var(--soft)}
+.mt span{display:inline-flex;align-items:center;gap:6px}
+.mt svg{width:14px;height:14px;flex:none}
+.dots{display:inline-flex;gap:3px}.dots i{width:7px;height:7px;border-radius:50%;border:1px solid var(--gold)}.dots i.on{background:var(--gold)}
 .hit{font-size:14px;color:var(--soft);margin-top:8px}
 mark{background:var(--gold);color:var(--dark);padding:0 2px}
 .empty{padding:40px 0;color:var(--soft)}
@@ -156,6 +160,9 @@ const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const ast=s=>esc(s).replace(/\(\*\)/g,'<span class="ast" title="Supuesto, pendiente de probar">(*)</span>');
 const plato=r=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sin foto todavía"><rect width="400" height="300" fill="#3d2a20"/><circle cx="200" cy="150" r="110" fill="none" stroke="#e9b884"/><circle cx="200" cy="150" r="96" fill="none" stroke="#e9b884" stroke-opacity=".5"/><text x="200" y="146" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="28" fill="#f8dcb8">${esc(r.titulo.split(' ')[0])}</text><text x="200" y="176" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="14" fill="#d6b593">sin foto todavía</text></svg>`;
 const foto=r=>r.foto?`<img src="${esc(r.foto)}" alt="${esc(r.titulo)}" loading="lazy">`:plato(r);
+const tCorto=t=>{if(!t)return '';const x=String(t).replace('(*)','').trim();const c=x.split(/,|\s\(/)[0].trim();return c+(c.length<x.length?' +':'')};
+const NIV={'Fácil':1,'Media':2,'Alta':3};
+const mt=r=>(r.tiempo||r.dificultad)?`<div class="mt">${r.tiempo?`<span title="${esc(String(r.tiempo).replace('(*)','').trim())}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M8 4.6V8l2.4 1.6"/></svg>${esc(tCorto(r.tiempo))}</span>`:''}${r.dificultad?`<span><span class="dots" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=(NIV[r.dificultad]||0)?'on':''}"></i>`).join('')}</span>${esc(r.dificultad)}</span>`:''}</div>`:'';
 const ings=r=>r.ingredientes.flatMap(g=>g.l);
 function hl(t,qq){if(!qq)return esc(t);const i=norm(t).indexOf(qq);if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+qq.length))+'</mark>'+esc(t.slice(i+qq.length))}
 const byId=id=>R.find(x=>x.id===id);
@@ -180,7 +187,7 @@ function drawList(){
   const h=ings(r).filter(x=>norm(x).includes(qq));
   return h.length?{r,h}:null}).filter(Boolean);
  $('#count').textContent=out.length?`${out.length} ${out.length===1?'receta':'recetas'}`:'';
- $('#grid').innerHTML=out.length?out.map(({r,h})=>`<a class="card" href="#${esc(r.id)}"><div class="ph">${foto(r)}</div><div class="b"><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}${r.menu?' · '+esc(r.menu):''}</span><h3>${hl(r.titulo,qq)}</h3>${h?`<div class="hit">Lleva: ${h.slice(0,3).map(x=>hl(x,qq)).join(' · ')}</div>`:''}</div></a>`).join(''):`<p class="empty">No hay recetas con «${esc(q)}». Prueba con otro ingrediente.</p>`;
+ $('#grid').innerHTML=out.length?out.map(({r,h})=>`<a class="card" href="#${esc(r.id)}"><div class="ph">${foto(r)}</div><div class="b"><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}${r.menu?' · '+esc(r.menu):''}</span><h3>${hl(r.titulo,qq)}</h3>${mt(r)}${h?`<div class="hit">Lleva: ${h.slice(0,3).map(x=>hl(x,qq)).join(' · ')}</div>`:''}</div></a>`).join(''):`<p class="empty">No hay recetas con «${esc(q)}». Prueba con otro ingrediente.</p>`;
 }
 const NUM=/(\d+(?:,\d+)?)?\s?½|\d+\/\d+|\d+(?:,\d+)?/g;
 const val=t=>t.includes('½')?(parseFloat((t.replace('½','').trim()||'0').replace(',','.'))+.5):t.includes('/')?(+t.split('/')[0]/+t.split('/')[1]):parseFloat(t.replace(',','.'));
