@@ -6,79 +6,110 @@
 <title>Mira y Come · Recetario</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Gloock&family=Montserrat:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#14213a,#eef2f8);--soft:light-dark(#5a6578,#a9b4c6);--blue:light-dark(#1d4a8f,#f2b705);--band:light-dark(#1d4a8f,#132f5c);--sun:#f2b705;--card:light-dark(#f3f6fb,#17243a);--line:light-dark(#dbe2ee,#26354f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#4f362a;--ink:#f8dcb8;--gold:#e9b884;--soft:#d6b593;--line:rgba(233,184,132,.55);--card:rgba(0,0,0,.16);--card2:rgba(0,0,0,.26);--dark:#2e1f17}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-header{background:var(--band);color:#fff;padding:28px 0 26px}
-header h1{font-size:clamp(34px,6vw,52px)}
-header h1 span{color:var(--sun)}
-header p{margin:6px 0 18px;color:#d5def0}
-#q{width:100%;font:inherit;font-size:18px;padding:14px 18px;border-radius:999px;border:0;background:#fff;color:#14213a;outline:3px solid transparent}
-#q:focus{outline-color:var(--sun)}
-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-nav button,.subs button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
-nav button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#14213a}
-.subs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
-.subs button{border-color:var(--line);color:var(--ink);font-size:15px}
-.subs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+body{margin:0;color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(ellipse at 30% 15%,#6a4a3a 0,transparent 65%) fixed,var(--bg);position:relative}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .12 0 0 0 0 .08 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.12;margin:0;color:var(--ink)}
+a{color:var(--gold)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;position:relative}
+header{padding:28px 0 8px}
+.marco{border:1px solid var(--line);text-align:center}
+.marco .t{padding:26px 16px 20px;border-bottom:1px solid var(--line)}
+header h1{font-family:Italiana,Georgia,serif;font-size:clamp(44px,9vw,84px);letter-spacing:.02em;color:var(--gold);line-height:1}
+header h1 a{color:inherit;text-decoration:none}
+header p{margin:10px 0 0;color:var(--soft);font-size:15px}
+.marco .s{padding:18px 16px 20px}
+#q{width:100%;max-width:620px;font:inherit;font-size:17px;padding:13px 20px;border-radius:0;border:1px solid var(--line);background:var(--card2);color:var(--ink);outline:2px solid transparent}
+#q::placeholder{color:#bf9d7d}
+#q:focus{outline-color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+nav button,.subs button{font:inherit;font-weight:500;letter-spacing:.03em;min-height:44px;padding:0 18px;border-radius:0;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--dark)}
+.subs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.subs:empty{display:none}
+.subs button{font-size:14px;min-height:40px}
+.subs button[aria-pressed=true]{background:var(--ink);color:var(--dark);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .count{color:var(--soft);margin:14px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px;padding-bottom:48px}
-.card{display:block;background:var(--card);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s}
-.card:hover{transform:translateY(-3px)}
-.ph{aspect-ratio:4/3;background:var(--line);overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:22px;padding-bottom:48px}
+.card{display:block;background:var(--card);border:1px solid rgba(233,184,132,.28);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.ph{aspect-ratio:4/3;background:var(--card2);overflow:hidden}
 .ph img,.ph svg{width:100%;height:100%;object-fit:cover;display:block}
 .card .b{padding:14px 16px 18px}
-.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
 .card h3{font-size:20px}
 .hit{font-size:14px;color:var(--soft);margin-top:8px}
-mark{background:var(--sun);color:#14213a;border-radius:3px;padding:0 2px}
+mark{background:var(--gold);color:var(--dark);padding:0 2px}
 .empty{padding:40px 0;color:var(--soft)}
-#det{padding:24px 0 60px}
-.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-decoration:none}
+#det{padding:20px 0 60px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--gold);text-decoration:none}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start;margin-top:10px}
-.hero .ph{border-radius:20px;aspect-ratio:3/4;max-height:70vh}
-.hero h2{font-size:clamp(30px,4.5vw,46px);margin:6px 0 14px}
+.hero .ph{aspect-ratio:3/4;max-height:70vh;border:1px solid var(--line);padding:8px;background:transparent}
+.hero h2{font-size:clamp(30px,4.5vw,44px);margin:6px 0 14px}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
-.meta span{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
-.meta .m{background:var(--sun);color:#14213a}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;margin-top:34px}
-.cols h3{font-size:26px;margin-bottom:10px}
-h4{margin:18px 0 6px;font-size:15px;color:var(--blue)}
+.meta>span,.meta>a{border:1px solid var(--line);padding:5px 14px;font-weight:500;font-size:14px;text-decoration:none;color:var(--ink)}
+.meta .m{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;margin-top:34px;border-top:1px solid var(--line);padding-top:26px}
+.cols h3{font-size:28px;margin-bottom:10px;color:var(--gold)}
+h4{margin:18px 0 6px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 ul.ing{padding-left:20px;margin:0}ul.ing li{margin:4px 0}
-ol{padding-left:24px;margin:0}ol li{margin:8px 0}
-.nota,.sup{background:var(--card);border-left:4px solid var(--sun);padding:12px 16px;border-radius:8px;margin-top:22px}
+ol{padding-left:24px;margin:0}ol li{margin:8px 0}ol li::marker{color:var(--gold);font-family:Gloock,serif}
+.nota,.sup{background:var(--card);border-left:2px solid var(--gold);padding:12px 16px;margin-top:22px}
 .sup{font-size:14px;color:var(--soft);margin-top:0}
-.ast{color:#c98a00;font-weight:700}
-.fic{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 16px;font-size:15px}.fic dt{font-weight:700}.fic dd{margin:0}
-.aj{background:var(--card);border-radius:14px;padding:14px 16px;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
-.aj label{font-weight:600}
+.ast{color:var(--gold);font-weight:600}
+.fic{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 16px;font-size:15px}.fic dt{font-weight:600;color:var(--gold)}.fic dd{margin:0}
+.aj{background:var(--card);border:1px solid rgba(233,184,132,.28);padding:14px 16px;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
+.aj label{font-weight:500}
 .aj .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.aj button{font:inherit;font-weight:700;min-width:44px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.aj .lnk{min-width:0;border:0;background:none;text-decoration:underline;font-weight:600}
-.aj input,.aj select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.aj button{font:inherit;font-weight:600;min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer}
+.aj .lnk{min-width:0;border:0;background:none;text-decoration:underline;color:var(--gold)}
+.aj input,.aj select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--card2);color:var(--ink)}
+.aj option{background:var(--bg)}
 #rac{width:80px;text-align:center}#tengo{width:170px}#ingsel{width:100%}
 .aj .u,#fac{color:var(--soft);font-size:14px}
-footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding:18px 0 30px}
+.secc{text-align:center;margin:34px 0 8px}
+.secc h2{font-family:Italiana,serif;font-size:clamp(28px,4vw,38px);color:var(--gold);letter-spacing:.04em}
+.secc p{color:var(--soft);margin:4px 0 0;font-size:15px}
+.cartas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:26px;margin:22px 0 40px}
+.carta{border:1px solid var(--line);text-align:center;background:var(--card);display:flex;flex-direction:column}.carta .pl{flex:1}
+.carta.grande{max-width:760px;margin:20px auto 40px}
+.carta .ct{padding:16px 12px 12px;border-bottom:1px solid var(--line)}
+.carta .ct b{display:block;font-family:Italiana,serif;font-weight:400;font-size:30px;color:var(--gold);letter-spacing:.04em}
+.carta.grande .ct b{font-size:clamp(36px,6vw,54px)}
+.carta .ct span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.carta .pl{padding:6px 18px 14px}
+.carta .p{display:block;text-decoration:none;color:var(--ink);padding:14px 6px}
+.carta .p:hover{background:var(--card2)}
+.carta .p i{display:block;font-style:normal;font-family:Gloock,serif;font-size:22px;color:var(--ink);margin-bottom:4px}
+.carta.grande .p i{font-size:27px}
+.carta .p small{display:block;font-size:15px;color:var(--soft);line-height:1.45}
+.carta .p .mini{display:flex;justify-content:center;margin:10px 0 2px}
+.carta .p .mini img{width:132px;height:88px;object-fit:cover;border:1px solid var(--line)}
+.carta .p:hover small{color:var(--ink)}
+.carta .p .ver{display:inline-block;margin-top:6px;font-size:13px;color:var(--gold);letter-spacing:.04em}
+.carta .fi{border-top:1px solid var(--line);padding:6px 10px 4px;font-family:'Mrs Saint Delafield',cursive;font-size:34px;color:var(--gold);line-height:1.3}
+footer{color:var(--soft);font-size:14px;padding:10px 0 30px}
+footer .marco{padding:14px 16px}
+footer .firma{font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var(--gold);line-height:1.1}
 @media(max-width:760px){.hero,.cols{grid-template-columns:1fr}.hero .ph{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
 </head>
 <body>
 <header>
-<div class="wrap">
-<h1>Mira <span>y</span> Come</h1>
-<p>Nuestro recetario. Busca un plato o un ingrediente que quieras usar.</p>
-<input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
-<nav id="tipos" aria-label="Tipo de plato"></nav>
-</div>
+<div class="wrap"><div class="marco">
+<div class="t"><h1><a href="#">MIRA Y COME</a></h1><p>Nuestro recetario y nuestros menús. Busca un plato o un ingrediente.</p></div>
+<div class="s"><input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
+<nav id="tipos" aria-label="Secciones"></nav></div>
+</div></div>
 </header>
 <main class="wrap">
+<section id="ultimo" hidden></section>
+<section id="menus" hidden></section>
 <section id="lista">
 <div class="subs" id="subs" aria-label="Subcategoría"></div>
 <p class="count" id="count">Cargando recetas…</p>
@@ -86,23 +117,35 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding
 </section>
 <section id="det" hidden></section>
 </main>
-<footer><div class="wrap">(*) = cantidad o paso supuesto, pendiente de probar en casa. Las recetas salen del documento «Recetas (v2)» de Drive.</div></footer>
+<footer><div class="wrap"><div class="marco"><div class="firma">Francisco Mira</div>(*) = cantidad o paso supuesto, pendiente de probar en casa.</div></div></footer>
 <script>
 {
-const TIPOS=['Todos','Entrantes','Principales','Tacos y tostas','Postres'];
-let R=[],tipo='Todos',sub='',q='';
+const TIPOS=['Todos','Menús','Entrantes','Principales','Tacos y tostas','Postres'];
+let R=[],M=[],tipo='Todos',sub='',q='';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const ast=s=>esc(s).replace(/\(\*\)/g,'<span class="ast" title="Supuesto, pendiente de probar">(*)</span>');
-const plato=r=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sin foto todavía"><rect width="400" height="300" fill="#e9dfcf"/><circle cx="200" cy="150" r="118" fill="#1d4a8f"/><circle cx="200" cy="150" r="98" fill="#f2b705"/><circle cx="200" cy="150" r="88" fill="#fff"/><text x="200" y="146" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="28" font-weight="700" fill="#1d4a8f">${esc(r.titulo.split(' ')[0])}</text><text x="200" y="176" text-anchor="middle" font-family="Figtree,sans-serif" font-size="15" fill="#5a6578">sin foto todavía</text></svg>`;
+const plato=r=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sin foto todavía"><rect width="400" height="300" fill="#3d2a20"/><circle cx="200" cy="150" r="110" fill="none" stroke="#e9b884"/><circle cx="200" cy="150" r="96" fill="none" stroke="#e9b884" stroke-opacity=".5"/><text x="200" y="146" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="28" fill="#f8dcb8">${esc(r.titulo.split(' ')[0])}</text><text x="200" y="176" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="14" fill="#d6b593">sin foto todavía</text></svg>`;
 const foto=r=>r.foto?`<img src="${esc(r.foto)}" alt="${esc(r.titulo)}" loading="lazy">`:plato(r);
 const ings=r=>r.ingredientes.flatMap(g=>g.l);
 function hl(t,qq){if(!qq)return esc(t);const i=norm(t).indexOf(qq);if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+qq.length))+'</mark>'+esc(t.slice(i+qq.length))}
+const byId=id=>R.find(x=>x.id===id);
+const ORD=[['entrante','Entrante'],['principal','Principal'],['postre','Postre']];
+function carta(m,grande){
+ return `<article class="carta${grande?' grande':''}"><div class="ct"><b>${esc(m.nombre)}</b>${m.fecha?`<span>${esc(m.fecha)}</span>`:''}</div><div class="pl">${ORD.map(([k,lab])=>{const r=byId(m[k]);if(!r)return '';const txt=(m.carta&&m.carta[k])||r.titulo;return `<a class="p" href="#${esc(r.id)}"><i>${lab}</i><small>${esc(txt)}</small>${grande&&r.foto?`<span class="mini"><img src="${esc(r.foto)}" alt="" loading="lazy"></span>`:''}<span class="ver">Ver receta →</span></a>`}).join('')}</div><div class="fi">Francisco Mira</div></article>`;
+}
+function drawUltimo(){
+ const m=M[M.length-1];
+ $('#ultimo').innerHTML=m?`<div class="secc"><h2>Último menú</h2><p>Toca un plato para ver su receta.</p></div>${carta(m,true)}<div class="secc"><h2>Recetario</h2></div>`:'';
+}
+function drawMenus(){
+ $('#menus').innerHTML=`<div class="secc"><h2>Nuestros menús</h2><p>${M.length} menús hasta ahora, del más reciente al primero. Toca un plato para ver su receta.</p></div><div class="cartas">${[...M].reverse().map(m=>carta(m,false)).join('')}</div>`;
+}
 function drawNav(){
  $('#tipos').innerHTML=TIPOS.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tipo}">${t}</button>`).join('');
- const subs=[...new Set(R.filter(r=>tipo==='Todos'||r.tipo===tipo).map(r=>r.sub))];
- $('#subs').innerHTML=['',...subs].map(s=>`<button type="button" data-s="${esc(s)}" aria-pressed="${s===sub}">${s?esc(s):'Todas'}</button>`).join('');
+ const subs=tipo==='Menús'?[]:[...new Set(R.filter(r=>tipo==='Todos'||r.tipo===tipo).map(r=>r.sub))];
+ $('#subs').innerHTML=tipo==='Menús'?'':['',...subs].map(s=>`<button type="button" data-s="${esc(s)}" aria-pressed="${s===sub}">${s?esc(s):'Todas'}</button>`).join('');
 }
 function drawList(){
  const qq=norm(q.trim());
@@ -141,9 +184,9 @@ function drawDet(r){
  const pas=r.pasos.map(g=>(g.g?`<h4>${ast(g.g)}</h4>`:'')+`<ol>${g.l.map(x=>`<li>${ast(x)}</li>`).join('')}</ol>`).join('');
  const opts=ings(r).map((x,i)=>firstQ(x)?`<option value="${i}">${esc(x)}</option>`:'').join('');
  const hasA=JSON.stringify(r).includes('(*)');
- $('#det').innerHTML=`<a class="back" href="#">← Todas las recetas</a>
+ $('#det').innerHTML=`<a class="back" href="#">← Volver al inicio</a>
  <div class="hero"><div class="ph">${foto(r)}</div><div><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}</span><h2>${esc(r.titulo)}</h2>
- <div class="meta"><span>Raciones: ${ast(r.raciones)}</span>${r.tiempo?`<span>⏱ ${ast(r.tiempo)}</span>`:''}${r.dificultad?`<span>${ast(r.dificultad)}</span>`:''}${r.menu?`<span class="m">${esc(r.menu)}</span>`:''}</div>
+ <div class="meta"><span>Raciones: ${ast(r.raciones)}</span>${r.tiempo?`<span>⏱ ${ast(r.tiempo)}</span>`:''}${r.dificultad?`<span>${ast(r.dificultad)}</span>`:''}${r.menu?`<a class="m" href="#menus">${esc(r.menu)}</a>`:''}</div>
  ${(r.alergenos||r.antes)?`<dl class="fic">${r.alergenos?`<dt>Alérgenos</dt><dd>${ast(r.alergenos)}</dd>`:''}${r.antes?`<dt>Se puede preparar antes</dt><dd>${ast(r.antes)}</dd>`:''}</dl>`:''}
  ${hasA?'<p class="sup"><span class="ast">(*)</span> marca cantidades o pasos supuestos, pendientes de probar en casa.</p>':''}</div></div>
  <div class="cols"><div><h3>Ingredientes</h3>
@@ -166,15 +209,19 @@ function drawDet(r){
  $('#reset').addEventListener('click',()=>{F=1;$('#tengo').value='';drawIngs()});
 }
 function route(){
- const r=R.find(x=>x.id===location.hash.slice(1));
- $('#lista').hidden=!!r;$('#det').hidden=!r;
- if(r){drawDet(r);scrollTo(0,0)}else drawList();
+ const h=location.hash.slice(1);
+ if(h==='menus'&&tipo!=='Menús'){tipo='Menús';sub='';q='';$('#q').value='';drawNav()}
+ const r=R.find(x=>x.id===h);
+ const showMenus=!r&&tipo==='Menús';
+ const home=!r&&!showMenus&&tipo==='Todos'&&!sub&&!q.trim();
+ $('#lista').hidden=!!r||showMenus;$('#det').hidden=!r;$('#menus').hidden=!showMenus;$('#ultimo').hidden=!home;
+ if(r){drawDet(r);scrollTo(0,0)}else if(showMenus)drawMenus();else{if(home)drawUltimo();drawList()}
 }
 $('#tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;sub='';drawNav();if(location.hash)location.hash='';else route()});
-$('#subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;drawNav();drawList()});
-$('#q').addEventListener('input',e=>{q=e.target.value;if(location.hash)location.hash='';else route()});
+$('#subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;drawNav();route()});
+$('#q').addEventListener('input',e=>{q=e.target.value;if(tipo==='Menús'){tipo='Todos';drawNav()}if(location.hash)location.hash='';else route()});
 addEventListener('hashchange',route);
-fetch('recetas.json').then(r=>r.json()).then(d=>{R=d;drawNav();route()}).catch(()=>{$('#count').textContent='No se pudieron cargar las recetas.'});
+Promise.all([fetch('recetas.json').then(r=>r.json()),fetch('menus.json').then(r=>r.json()).catch(()=>[])]).then(([d,m])=>{R=d;M=m;drawNav();route()}).catch(()=>{$('#count').textContent='No se pudieron cargar las recetas.'});
 }
 </script>
 </body>

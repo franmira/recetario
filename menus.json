@@ -1,0 +1,6 @@
+[
+ {"id":"menu-1","nombre":"Menú 1","fecha":"","entrante":"crema-espinacas","principal":"solomillo","postre":"flan-queso",
+  "carta":{"entrante":"Crema de espinacas con setas tostadas y crujiente de queso","principal":"Solomillo con salsa de Portobello sobre parmentier de patatas y espárragos trigueros","postre":"Flan de queso y caramelo"}},
+ {"id":"menu-2","nombre":"Menú 2","fecha":"","entrante":"ceviche-vieiras","principal":"carrilleras","postre":"tarta-pistacho"},
+ {"id":"menu-3","nombre":"Menú 3","fecha":"","entrante":"donut-tortilla","principal":"ferrero-carrillera","postre":"patata-falsa"}
+]
