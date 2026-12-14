@@ -77,6 +77,16 @@ ol{padding-left:24px;margin:0}ol li{margin:8px 0}ol li::marker{color:var(--gold)
 .aj option{background:var(--bg)}
 #rac{width:80px;text-align:center}#tengo{width:170px}#ingsel{width:100%}
 .aj .u,#fac{color:var(--soft);font-size:14px}
+.inicio{max-width:820px;margin:34px auto 50px;border:1px solid var(--line);text-align:center;background:var(--card)}
+.inicio .ov{margin:30px auto 6px;width:min(86%,560px);aspect-ratio:784/508;border-radius:50%;overflow:hidden;border:1px solid var(--line)}
+.inicio .ov img{width:100%;height:100%;object-fit:cover;display:block}
+.inicio .tx{padding:18px clamp(18px,6vw,64px) 8px;font-family:Gloock,Georgia,serif;font-size:clamp(18px,2.4vw,21px);line-height:1.55;color:var(--ink)}
+.inicio .tx p{margin:0 0 18px}
+.inicio .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:6px 20px 26px}
+.inicio .cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid var(--gold);text-decoration:none;font-weight:500;letter-spacing:.03em;color:var(--ink)}
+.inicio .cta a.pri{background:var(--gold);color:var(--dark)}
+.inicio .cifras{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding:0 0 20px}
+.inicio .fi{border-top:1px solid var(--line);padding:6px 10px 4px;font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var(--gold);line-height:1.3}
 .secc{text-align:center;margin:34px 0 8px}
 .secc h2{font-family:Italiana,serif;font-size:clamp(28px,4vw,38px);color:var(--gold);letter-spacing:.04em}
 .secc p{color:var(--soft);margin:4px 0 0;font-size:15px}
@@ -108,13 +118,25 @@ footer .firma{font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var
 <body>
 <header>
 <div class="wrap"><div class="marco">
-<div class="t"><h1><a href="#">MIRA Y COME</a></h1><p>Nuestro recetario y nuestros menús. Busca un plato o un ingrediente.</p></div>
-<div class="vistas" role="navigation" aria-label="Secciones principales"><a href="#" id="v-rec">Recetario</a><a href="#menu" id="v-menu">Menú</a></div>
+<div class="t"><h1><a href="#">MIRA Y COME</a></h1><p>Recetas, menús y experimentos de nuestra cocina.</p></div>
+<div class="vistas" role="navigation" aria-label="Secciones principales"><a href="#" id="v-ini">Inicio</a><a href="#recetario" id="v-rec">Recetario</a><a href="#menu" id="v-menu">Menú</a></div>
 <div class="s" id="busca"><input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
 <nav id="tipos" aria-label="Tipo de plato"></nav></div>
 </div></div>
 </header>
 <main class="wrap">
+<section id="inicio" hidden><article class="inicio">
+<div class="ov"><img src="fotos/portada.jpg" alt="Vieiras servidas en su concha en una cena Mira y Come"></div>
+<div class="tx">
+<p>Mira y Come no es una simple comida, es una experiencia. En ella, el chef Francisco Mira nos deleita con un nuevo menú cada mes, con el que intenta transmitirnos su amor por la cocina y por su familia, con la que comparte sus platos.</p>
+<p>En cada ocasión nos presenta un entrante, un principal y un postre distintos, con los que pretende retar a nuestros sentidos a través de olores, sabores, texturas y colores.</p>
+<p>Aquí guardamos todo lo que hay detrás: los platos de cada menú, los que hemos probado y repetido en casa y los experimentos que han ido saliendo de la cocina por el camino. Cada receta está paso a paso, para que no solo podáis mirar, sino también cocinar.</p>
+<p>Esperamos que disfrutéis del viaje tanto como el chef preparándolo para vosotros.</p>
+</div>
+<div class="cta"><a class="pri" href="#recetario">Ver el recetario</a><a href="#menu">Ver el menú actual</a></div>
+<div class="cifras" id="cifras"></div>
+<div class="fi">Francisco Mira</div>
+</article></section>
 <section id="menus" hidden></section>
 <section id="lista">
 <div class="subs" id="subs" aria-label="Subcategoría"></div>
@@ -187,7 +209,7 @@ function drawDet(r){
  const pas=r.pasos.map(g=>(g.g?`<h4>${ast(g.g)}</h4>`:'')+`<ol>${g.l.map(x=>`<li>${ast(x)}</li>`).join('')}</ol>`).join('');
  const opts=ings(r).map((x,i)=>firstQ(x)?`<option value="${i}">${esc(x)}</option>`:'').join('');
  const hasA=JSON.stringify(r).includes('(*)');
- $('#det').innerHTML=`<a class="back" href="#">← Volver al inicio</a>
+ $('#det').innerHTML=`<a class="back" href="#recetario">← Volver al recetario</a>
  <div class="hero"><div class="ph">${foto(r)}</div><div><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}</span><h2>${esc(r.titulo)}</h2>
  <div class="meta"><span>Raciones: ${ast(r.raciones)}</span>${r.tiempo?`<span>⏱ ${ast(r.tiempo)}</span>`:''}${r.dificultad?`<span>${ast(r.dificultad)}</span>`:''}${r.menu?`<a class="m" href="#menu">${esc(r.menu)}</a>`:''}</div>
  ${(r.alergenos||r.antes)?`<dl class="fic">${r.alergenos?`<dt>Alérgenos</dt><dd>${ast(r.alergenos)}</dd>`:''}${r.antes?`<dt>Se puede preparar antes</dt><dd>${ast(r.antes)}</dd>`:''}</dl>`:''}
@@ -214,15 +236,15 @@ function drawDet(r){
 function route(){
  const h=location.hash.slice(1);
  const r=R.find(x=>x.id===h);
- const menu=!r&&(h==='menu'||h==='menus');
- $('#v-rec').setAttribute('aria-current',menu?'false':'page');$('#v-menu').setAttribute('aria-current',menu?'page':'false');
- $('#busca').hidden=menu;
- $('#lista').hidden=!!r||menu;$('#det').hidden=!r;$('#menus').hidden=!menu;
- if(r){drawDet(r);scrollTo(0,0)}else if(menu)drawMenus();else drawList();
+ const v=r?'det':(h==='menu'||h==='menus')?'menu':h==='recetario'?'rec':'ini';
+ $('#v-ini').setAttribute('aria-current',v==='ini'?'page':'false');$('#v-rec').setAttribute('aria-current',v==='rec'||v==='det'?'page':'false');$('#v-menu').setAttribute('aria-current',v==='menu'?'page':'false');
+ $('#busca').hidden=v!=='rec';
+ $('#inicio').hidden=v!=='ini';$('#lista').hidden=v!=='rec';$('#det').hidden=v!=='det';$('#menus').hidden=v!=='menu';
+ if(v==='det'){drawDet(r);scrollTo(0,0)}else if(v==='menu')drawMenus();else if(v==='rec')drawList();else $('#cifras').textContent=`${R.length} recetas · ${M.length} menús`;
 }
-$('#tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;sub='';drawNav();if(location.hash)location.hash='';else route()});
+$('#tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;sub='';drawNav();if(location.hash!=='#recetario')location.hash='recetario';else route()});
 $('#subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;drawNav();route()});
-$('#q').addEventListener('input',e=>{q=e.target.value;if(location.hash)location.hash='';else route()});
+$('#q').addEventListener('input',e=>{q=e.target.value;if(location.hash!=='#recetario')location.hash='recetario';else route()});
 addEventListener('hashchange',route);
 Promise.all([fetch('recetas.json').then(r=>r.json()),fetch('menus.json').then(r=>r.json()).catch(()=>[])]).then(([d,m])=>{R=d;M=m;drawNav();route()}).catch(()=>{$('#count').textContent='No se pudieron cargar las recetas.'});
 }
