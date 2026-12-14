@@ -28,6 +28,7 @@ header p{margin:10px 0 0;color:var(--soft);font-size:15px}
 #q:focus{outline-color:var(--gold)}
 .vistas{display:flex;justify-content:center;border-bottom:1px solid var(--line)}
 .vistas a{flex:1;max-width:280px;padding:14px 10px 12px;font-family:Italiana,serif;font-size:clamp(22px,3.5vw,28px);letter-spacing:.08em;text-decoration:none;color:var(--soft);border-bottom:2px solid transparent;margin-bottom:-1px}
+.vistas:has(+ .s[hidden]){border-bottom:0}
 .vistas a:hover{color:var(--ink)}
 .vistas a[aria-current=page]{color:var(--gold);border-bottom-color:var(--gold)}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
@@ -109,7 +110,7 @@ footer .firma{font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var
 <div class="wrap"><div class="marco">
 <div class="t"><h1><a href="#">MIRA Y COME</a></h1><p>Nuestro recetario y nuestros menús. Busca un plato o un ingrediente.</p></div>
 <div class="vistas" role="navigation" aria-label="Secciones principales"><a href="#" id="v-rec">Recetario</a><a href="#menu" id="v-menu">Menú</a></div>
-<div class="s"><input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
+<div class="s" id="busca"><input id="q" type="search" placeholder="Busca: carrilleras, pistacho, espinacas…" aria-label="Buscar recetas o ingredientes" autocomplete="off">
 <nav id="tipos" aria-label="Tipo de plato"></nav></div>
 </div></div>
 </header>
@@ -215,7 +216,7 @@ function route(){
  const r=R.find(x=>x.id===h);
  const menu=!r&&(h==='menu'||h==='menus');
  $('#v-rec').setAttribute('aria-current',menu?'false':'page');$('#v-menu').setAttribute('aria-current',menu?'page':'false');
- $('#tipos').hidden=menu;
+ $('#busca').hidden=menu;
  $('#lista').hidden=!!r||menu;$('#det').hidden=!r;$('#menus').hidden=!menu;
  if(r){drawDet(r);scrollTo(0,0)}else if(menu)drawMenus();else drawList();
 }
