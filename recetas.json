@@ -1,39 +1,2441 @@
 [
-{"id": "crema-espinacas", "titulo": "Crema de espinacas con crujiente de queso y setas tostadas", "tipo": "Entrantes", "sub": "Cremas y purés", "raciones": "4", "menu": "Menú 1", "foto": "fotos/crema-espinacas.jpg", "ingredientes": [{"g": "", "l": ["1½ cebollas", "1 calabacín grande", "1 puerro (o 2 ramas)", "250 g de espinacas", "700 ml de leche", "1 cucharada de miso", "Albahaca y cebollino, al gusto", "Mantequilla y aceite", "Sal y pimienta", "Setas de cardo", "Queso cheddar curado para rallar", "Nata de cocinar, para presentar"]}], "pasos": [{"g": "", "l": ["Caramelizar la cebolla con mantequilla y aceite.", "Añadir el puerro y el calabacín y cocinarlos con la cebolla.", "Pasar las verduras al triturador con las espinacas, la albahaca, el cebollino, el miso y la leche.", "Triturar unos 35 min a 90 º.", "Añadir mantequilla, sal y pimienta y triturar 4 min a velocidad máxima.", "Setas: dorarlas con aceite y mantequilla, aplastándolas por ambos lados.", "Crujiente: rallar el queso sobre la sartén caliente hasta que se dore y se pueda despegar.", "Emplatar con un hilo de nata por encima."]}], "nota": "", "tiempo": "(*) 1 h 15 min", "dificultad": "Fácil", "alergenos": "Lácteos, soja (miso)", "antes": "Sí, la crema el día antes; las setas y el crujiente, al momento", "emplatado": "Crema en plato hondo con las setas y el crujiente de queso encima y un hilo de nata"},
-{"id": "ceviche-vieiras", "titulo": "Ceviche de vieiras en su concha al estilo costa de Acapulco", "tipo": "Entrantes", "sub": "Pescados y mariscos", "raciones": "4", "menu": "Menú 2", "foto": "fotos/ceviche-vieiras.jpg", "ingredientes": [{"g": "Leche de tigre", "l": ["80 g de zumo de lima", "80 g de caldo de pescado", "40 g de cebolla blanca dulce", "40 g de apio", "1 diente de ajo pequeño", "8 g de jengibre", "2 ramitas de cilantro", "1 cucharadita de sal", "1 cucharadita de azúcar"]}, {"g": "Ceviche", "l": ["12 vieiras", "200 g de leche de tigre", "200 g de zumo de tomate", "80 g de zumo de naranja", "1 cucharada de kétchup", "Sal al gusto"]}, {"g": "Decoración", "l": ["Cebolla", "Aguacate (más aceite, sal y lima para el puré)", "Tomates cherry", "Cilantro"]}], "pasos": [{"g": "", "l": ["Triturar la leche de tigre, pasarla por un colador fino y reservar.", "Añadir el resto de líquidos del ceviche y meter en el frigorífico.", "Marinar las vieiras en el líquido 15 min.", "Cortar la cebolla muy fina y los cherry en cuartos. Hacer un puré con el aguacate, aceite, sal y lima y meterlo en una manga.", "Sopletear las vieiras y ponerlas sobre la concha. Añadir el líquido, el cherry, la cebolla, el aguacate y el cilantro."]}], "nota": "", "tiempo": "(*) 40 min", "dificultad": "Media", "alergenos": "Moluscos, pescado (caldo), apio", "antes": "La leche de tigre, unas horas antes; las vieiras se marinan justo antes de servir", "emplatado": "Cada vieira en su concha con el líquido, el cherry, la cebolla, puntos de aguacate y cilantro"},
-{"id": "puerro-braseado", "titulo": "Puerro braseado con crema de coliflor asada y chimichurri de avellanas", "tipo": "Entrantes", "sub": "Verduras", "raciones": "4", "menu": "", "foto": "fotos/puerro-braseado.jpg", "ingredientes": [{"g": "Puerro", "l": ["2 puerros grandes (parte blanca y verde claro)", "30 g de mantequilla", "1 cucharada de aceite", "100 ml de agua"]}, {"g": "Crema de coliflor", "l": ["1 coliflor mediana (unos 700 g)", "30 g de mantequilla", "150-200 ml de leche", "Aceite, sal, pimienta y una pizca de nuez moscada", "Opcional: una pizca muy pequeña de pimentón ahumado"]}, {"g": "Chimichurri de avellanas", "l": ["1 manojo de perejil (unos 30 g)", "1 diente de ajo", "1 cucharadita de orégano seco", "40 g de avellanas tostadas", "80 ml de aceite de oliva", "1 cucharada de vinagre de vino", "Una pizca de guindilla y sal"]}], "pasos": [{"g": "", "l": ["Cortar la coliflor en ramilletes, regar con aceite y sal y asar a 200 º unos 25-30 min, hasta que esté tierna y con bordes dorados.", "Chimichurri: picar muy fino el perejil y el ajo, picar las avellanas en trozos pequeños y mezclar todo con el orégano, el aceite, el vinagre, la guindilla y la sal. Reposar mínimo 30 min.", "Triturar la coliflor caliente con la mantequilla, añadiendo la leche poco a poco hasta tener una crema fina. Ajustar de sal, pimienta y nuez moscada.", "Cortar los puerros en trozos de 12 cm y abrirlos por la mitad a lo largo.", "En una sartén con tapa poner la mantequilla, el aceite y el agua, y colocar los puerros con la cara cortada hacia abajo. Tapar y dejar a fuego suave 15-20 min, hasta que estén tiernos.", "Destapar, subir el fuego, dejar que se evapore el agua y tostar la cara cortada hasta que quede bien dorada, casi quemada.", "Emplatar: base de crema, 2 mitades de puerro con la cara tostada hacia arriba y chimichurri por encima."]}], "nota": "La crema y el chimichurri se pueden hacer antes.", "tiempo": "(*) 1 h", "dificultad": "Media", "alergenos": "Lácteos, frutos de cáscara (avellana), sulfitos (vinagre)", "antes": "Sí, la crema y el chimichurri", "emplatado": "Base de crema, 2 mitades de puerro con la cara tostada hacia arriba y chimichurri por encima"},
-{"id": "donut-tortilla", "titulo": "Donut de tortilla de patata con glaseado de yema curada en soja y parmesano", "tipo": "Entrantes", "sub": "Patatas y huevos", "raciones": "(*) 4", "menu": "Menú 3", "foto": "fotos/donut-tortilla.jpg", "ingredientes": [{"g": "Donuts de tortilla", "l": ["500 g de patatas", "4 huevos", "1/2 cebolla (opcional)", "Aceite de oliva", "Sal", "Aceite para freír"]}, {"g": "Tempura", "l": ["100 g de harina", "50 g de maicena", "150 ml de agua con gas muy fría", "Una pizca de sal"]}, {"g": "Yema curada en soja", "l": ["2 yemas de huevo", "Salsa de soja suficiente para cubrirlas"]}, {"g": "Para terminar", "l": ["30-40 g de parmesano"]}], "pasos": [{"g": "Tortilla", "l": ["Pelar las patatas y cortarlas en láminas finas o dados pequeños.", "Pochar las patatas en abundante aceite a fuego medio-bajo unos 20-25 min, hasta que estén tiernas. Si se usa cebolla, incorporarla durante el pochado.", "Escurrir bien las patatas.", "Batir los huevos con sal y mezclar con las patatas.", "Verter la mezcla en moldes de silicona con forma de donut.", "Congelar hasta que estén completamente sólidos."]}, {"g": "Yemas curadas", "l": ["Separar con cuidado las yemas de las claras.", "Ponerlas en un recipiente pequeño y cubrirlas con salsa de soja.", "Dejarlas en la nevera unos 30-45 min.", "Retirarlas con cuidado y escurrirlas.", "Triturarlas o pasarlas por un colador para conseguir una textura cremosa que se pueda extender sobre los donuts."]}, {"g": "Freír los donuts", "l": ["Mezclar la harina, la maicena, la sal y el agua con gas muy fría. No batir demasiado: debe quedar una tempura ligera.", "Desmoldar los donuts todavía congelados.", "Pasarlos por la tempura, cubriéndolos por completo.", "Freírlos en aceite caliente hasta que estén dorados y el centro esté completamente cocinado.", "Probar uno primero: al salir del congelador, el exterior puede dorarse antes de que el interior se cocine. No servirlos si el centro sigue frío o poco hecho."]}, {"g": "Emplatado", "l": ["Colocar el donut en el plato.", "Extender una pequeña cantidad de glaseado de yema por encima.", "Terminar con parmesano recién rallado."]}], "nota": "Importante: usar huevos pasteurizados y mantener las yemas refrigeradas. La curación en soja no garantiza que el huevo sea seguro para consumir crudo.", "tiempo": "(*) 1 h 15 min, más mínimo 4 h de congelado", "dificultad": "Alta", "alergenos": "Huevo, gluten, soja, lácteos", "antes": "Sí, los donuts congelados con días de antelación; las yemas, 30-45 min antes", "emplatado": "Donut en el centro del plato, glaseado de yema por encima y parmesano recién rallado"},
-{"id": "tartar-salmon", "titulo": "Tartar de salmón y aguacate sobre obleas de arroz sufladas", "tipo": "Entrantes", "sub": "Pescados y mariscos", "raciones": "(*) 4", "menu": "", "foto": "fotos/tartar-salmon.jpg", "ingredientes": [{"g": "Tartar", "l": ["(*) 400 g de salmón ahumado en dados (el de Mercadona)", "(*) 1 aguacate maduro", "(*) 1/2 cebolleta o cebolla morada", "(*) Zumo de 1 lima (o de limón)", "Cilantro fresco picado"]}, {"g": "Aliño", "l": ["(*) 1 yema de huevo pasteurizado", "(*) 3 cucharadas de aceite de oliva suave o de girasol", "(*) 2 cucharadas de salsa de soja", "(*) 1 cucharadita de aceite de sésamo", "(*) 1/2 cucharadita de salsa de pescado (opcional)", "(*) Unas gotas de salsa inglesa"]}, {"g": "Base", "l": ["(*) 4-6 obleas de papel de arroz", "Aceite para freír"]}], "pasos": [{"g": "", "l": ["Si los dados de salmón son grandes, cortarlos algo más pequeños. Guardarlo en la nevera hasta el final.", "Picar la cebolla muy fina y cortar el aguacate en dados. Regar el aguacate con un poco de la lima para que no se oxide.", "Aliño: batir la yema e ir añadiendo el aceite en hilo hasta que emulsione un poco. Añadir la soja, el aceite de sésamo, la salsa de pescado y la salsa inglesa.", "Obleas: partirlas en trozos y freírlas unos segundos en aceite muy caliente (*) (unos 180 º), hasta que se suflen. Escurrir en papel.", "Justo antes de servir, mezclar el salmón con la cebolla, el aguacate, el cilantro, el resto de la lima y el aliño.", "Servir el tartar sobre las obleas recién fritas para que no se ablanden."]}], "nota": "El salmón ahumado ya está listo para comer, así que no hace falta congelarlo. Usar huevo pasteurizado para la yema. Como el ahumado ya es salado, probar antes de echar toda la soja. Sugerencia: para no repetir con el taco de atún, mejor que mayonesa sriracha, una cucharada de yogur griego con lima y eneldo por encima, o una punta de wasabi en el aliño. Unas semillas de sésamo tostado y un poco de jengibre fresco rallado le dan frescura.", "tiempo": "(*) 30 min", "dificultad": "Fácil", "alergenos": "Pescado, huevo, soja, gluten (soja), sésamo", "antes": "El aliño y las verduras cortadas, unas horas antes; las obleas y la mezcla, al momento", "emplatado": "El tartar sobre las obleas recién fritas, para que no se ablanden"},
-{"id": "coliflor-gochujang", "titulo": "Coliflor frita glaseada con gochujang y miel", "tipo": "Entrantes", "sub": "Verduras", "raciones": "(*) 4", "menu": "", "foto": "fotos/coliflor-gochujang.jpg", "ingredientes": [{"g": "", "l": ["(*) 1 coliflor mediana", "Aceite para freír", "Sal"]}, {"g": "Rebozado", "l": ["(*) 80 g de maicena", "(*) 40 g de harina", "(*) 120 ml de agua con gas muy fría", "(*) Una pizca de sal y de ajo en polvo"]}, {"g": "Salsa", "l": ["(*) 2 cucharadas de gochujang", "(*) 2 cucharadas de salsa de soja", "(*) 2 cucharadas de miel", "(*) 1 cucharadita de salsa inglesa (opcional)", "(*) 1 diente de ajo rallado", "(*) 1 cucharada de vinagre de arroz o zumo de lima"]}, {"g": "Para terminar", "l": ["Sésamo tostado", "(*) Cebolleta en rodajas finas"]}], "pasos": [{"g": "", "l": ["Cortar la coliflor en ramilletes medianos, secarlos bien y salarlos.", "Mezclar la maicena, la harina, la sal, el ajo en polvo y el agua con gas hasta tener una masa ligera.", "Rebozar los ramilletes y freírlos en tandas en aceite a (*) 175 º unos 4-5 min, hasta que estén dorados y crujientes. Escurrir en papel.", "(*) Para que queden más crujientes, freírlos una segunda vez 1-2 min a fuego más fuerte.", "En una sartén grande, calentar todos los ingredientes de la salsa a fuego medio hasta que burbujee y espese un poco.", "Apagar el fuego, añadir la coliflor y mezclar rápido para que se glasee sin perder el crujiente. Servir enseguida con sésamo y cebolleta."]}], "nota": "Sugerencia: el doble fritado es lo que le da el crujiente del pollo frito coreano. Un poco de jengibre rallado en la salsa y una salsa de yogur con lima al lado para mojar equilibran el picante.", "tiempo": "(*) 45 min", "dificultad": "Media", "alergenos": "Gluten, soja, sésamo, pescado (salsa inglesa)", "antes": "La salsa; la coliflor se fríe y glasea al momento", "emplatado": "En fuente, con sésamo y cebolleta por encima, y servir enseguida"},
-{"id": "raviolis-pollo-asado", "titulo": "Raviolis de papel de arroz con pollo asado y su jugo", "tipo": "Entrantes", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/raviolis-pollo-asado.jpg", "ingredientes": [{"g": "", "l": ["1 pollo asado de Mercadona, con su jugo", "(*) 16 obleas de papel de arroz"]}, {"g": "Para la salsa", "l": ["El jugo del pollo asado", "(*) 200 ml de caldo de pollo, para tener más cantidad", "(*) 1 cucharadita de maicena disuelta en un poco de agua fría (opcional, para ligar)", "Sal y pimienta"]}], "pasos": [{"g": "", "l": ["Deshuesar el pollo asado, quitar la piel y desmenuzar la carne. Colar el jugo de la bandeja y reservarlo.", "Salsa: poner el jugo en un cazo con el caldo y reducir (*) a la mitad. Si se quiere más espesa, ligar con la maicena. Probar de sal.", "Mezclar el pollo desmenuzado con (*) 2-3 cucharadas de la salsa para que quede jugoso.", "Humedecer cada oblea unos segundos en agua templada, ponerla sobre un paño, colocar una cucharada de relleno en el centro y cerrarla como un ravioli o un rollito.", "Servir los raviolis en un plato hondo y bañarlos con la salsa caliente."]}], "nota": "Sugerencia (*): convertirlo en una especie de gyoza de pollo asado. Al relleno, añadir cebolleta, un trozo de jengibre rallado y unas setas shiitake o champiñones salteados con soja, y picar la piel del pollo y tostarla en la sartén hasta que quede crujiente. Dorar los raviolis por la base en una sartén con un poco de aceite antes de servir. A la salsa, añadir 1 cucharada de soja, 1 de mirin o miel y un chorrito de vinagre de arroz, y terminarla fuera del fuego con una nuez de mantequilla para darle brillo. Servir los raviolis sobre la salsa, no cubiertos, para que no pierdan lo crujiente, con la piel crujiente, cebolleta, sésamo y unas gotas de aceite de chiles por encima.", "tiempo": "(*) 40 min", "dificultad": "Fácil", "alergenos": "Revisar el caldo (puede llevar apio)", "antes": "Sí, el relleno y la salsa", "emplatado": "En plato hondo, bañados con la salsa caliente"},
-{"id": "cogollos-cesar", "titulo": "Cogollos a la sartén con salsa César y crujiente de guanciale", "tipo": "Entrantes", "sub": "Verduras", "raciones": "(*) 4", "menu": "", "foto": "fotos/cogollos-cesar.jpg", "ingredientes": [{"g": "", "l": ["(*) 4 cogollos", "(*) 80 g de guanciale, bacon o jamón en taquitos", "Parmesano en lascas o rallado", "Aceite de oliva"]}, {"g": "Salsa César casera", "l": ["(*) 1 yema de huevo", "(*) 3 filetes de anchoa", "(*) 1 diente de ajo pequeño", "(*) 1 cucharadita de mostaza de Dijon", "(*) Zumo de 1/2 limón", "(*) Unas gotas de salsa inglesa", "(*) 150 ml de aceite suave (girasol o mezcla con oliva)", "(*) 30 g de parmesano rallado", "Sal y pimienta"]}], "pasos": [{"g": "", "l": ["Salsa: triturar la yema, las anchoas, el ajo, la mostaza, el limón y la salsa inglesa. Añadir el aceite en hilo sin dejar de batir hasta emulsionar. Mezclar con el parmesano y ajustar de sal, pimienta y limón. Si queda muy espesa, aligerar con una cucharada de agua.", "Dorar el guanciale (o el bacon o jamón) en una sartén sin aceite hasta que quede crujiente. Escurrirlo en papel.", "Partir los cogollos por la mitad a lo largo, pincelar el corte con aceite y marcarlos boca abajo en una sartén muy caliente (*) 1-2 min, hasta que se tuesten por fuera pero sigan crujientes por dentro.", "Emplatar los cogollos con el corte hacia arriba, napar con la salsa César y terminar con el crujiente y el parmesano."]}], "nota": "Sugerencia (*): marcar los cogollos en la grasa que suelta el guanciale para que cojan su sabor, y tostar en esa misma grasa 3-4 cucharadas de panko con ralladura de limón para sumar un segundo crujiente. Para darle un giro asiático a la salsa: cambiar parte de la anchoa por 1 cucharadita de miso blanco y unas gotas de salsa de pescado, y el limón por lima. Terminar con pimienta negra recién molida, unas gotas de aceite de chiles y, si se quiere un toque de restaurante, yema curada en soja rallada por encima (yema 24 h cubierta de soja y azúcar a partes iguales en la nevera).", "tiempo": "(*) 30 min", "dificultad": "Fácil", "alergenos": "Huevo, pescado (anchoa), mostaza, lácteos", "antes": "La salsa César y el crujiente, unas horas antes", "emplatado": "Cogollos con el corte hacia arriba, salsa César, crujiente y parmesano"},
-{"id": "ensaladilla-guanciale", "titulo": "Ensaladilla de guanciale con yema curada en soja", "tipo": "Entrantes", "sub": "Patatas y huevos", "raciones": "(*) 4", "menu": "", "foto": "fotos/ensaladilla-guanciale.jpg", "ingredientes": [{"g": "", "l": ["(*) 600 g de patata", "(*) 2 zanahorias", "(*) 150 g de guanciale", "Sal"]}, {"g": "Mayonesa de guanciale", "l": ["(*) 1 huevo", "(*) 60 ml de la grasa del guanciale, templada (líquida, no caliente)", "(*) 140 ml de aceite de girasol", "(*) Unas gotas de limón o vinagre"]}, {"g": "Yema curada en soja", "l": ["(*) 2 yemas de huevo", "(*) Salsa de soja y azúcar a partes iguales, para cubrirlas"]}], "pasos": [{"g": "", "l": ["Yema curada (con unas horas de antelación): cubrir las yemas con la mezcla de soja y azúcar y dejarlas en la nevera (*) 4-6 h, hasta que estén firmes por fuera pero cremosas por dentro.", "Cortar el guanciale en tiras y dorarlo a fuego medio-bajo hasta que suelte la grasa y quede muy crujiente. Escurrirlo, colar la grasa y dejarla templar. Picar el guanciale muy fino.", "Cocer las patatas con piel y las zanahorias en agua con sal hasta que estén tiernas. Pelarlas y cortarlas en dados pequeños.", "Mayonesa: batir el huevo con el limón y una pizca de sal, y añadir en hilo la grasa del guanciale mezclada con el girasol hasta emulsionar.", "Mezclar la patata y la zanahoria templadas con la mayonesa.", "Emplatar, cubrir con el guanciale picado y pintar por encima unas líneas con la yema curada."]}], "nota": "(*) La mayonesa de guanciale endurece en la nevera porque la grasa cuaja: sacarla un rato antes de servir. Sugerencia (*): para el punto ácido que equilibra tanta grasa, añadir a la ensaladilla pepinillos o cebolleta encurtida muy picados y cambiar el limón de la mayonesa por vinagre de arroz con 1 cucharadita de mostaza. Chafar parte de la patata en lugar de cortarla toda en dados, para que quede más cremosa. Terminar con cebollino picado, unas gotas de aceite de chiles o shichimi y, si se quiere un toque ahumado y umami, unas escamas de bonito seco (katsuobushi) o huevas de trucha por encima.", "tiempo": "(*) 1 h, más 4-6 h de curado de la yema", "dificultad": "Media", "alergenos": "Huevo, soja, gluten (soja)", "antes": "Sí, la yema curada, las verduras cocidas y la mayonesa", "emplatado": "Ensaladilla con el guanciale picado por encima y líneas de yema curada"},
-{"id": "solomillo", "titulo": "Solomillo de ternera con salsa de portobello sobre parmentier de patatas y espárragos trigueros", "tipo": "Principales", "sub": "Carnes", "raciones": "4", "menu": "Menú 1", "foto": "fotos/solomillo.jpg", "ingredientes": [{"g": "", "l": ["500 g de solomillo de ternera", "200 g de champiñones portobello", "1 cebolla", "300 g de patatas", "50 g de mantequilla (más un poco para el solomillo y las setas)", "100 ml de leche (más la necesaria para la salsa)", "Unas ramas de tomillo", "3 dientes de ajo", "(*) 1 manojo de espárragos trigueros", "Aceite, sal y pimienta"]}], "pasos": [{"g": "", "l": ["Cocer las patatas con piel unos 30 min, hasta que el tenedor las atraviese bien.", "Caramelizar la cebolla en la sartén con mantequilla y aceite.", "Pelar las patatas y triturarlas. Aún calientes, añadir la mantequilla para que se derrita con el calor, luego la leche hasta la textura deseada, y salpimentar.", "Sacar la cebolla y tostar los portobello con mantequilla y aceite. Cuando estén dorados, triturarlos con la cebolla y leche hasta tener buena textura de salsa.", "Limpiar el solomillo y atemperarlo 1 h. Marcarlo por todas las caras en la sartén con aceite hasta que esté bien dorado. Terminar con el tomillo, unos dados de mantequilla y el ajo hasta que el centro llegue a 40 º (o un pelín más).", "Cocer los espárragos trigueros 2 min en agua hirviendo."]}], "nota": "", "tiempo": "(*) 1 h 30 min (incluye 1 h de atemperar la carne)", "dificultad": "Media", "alergenos": "Lácteos", "antes": "El parmentier y la salsa, para recalentar; la carne, al momento", "emplatado": "Parmentier de base, solomillo en medallones, salsa de portobello y trigueros al lado"},
-{"id": "carrilleras", "titulo": "Lingote de carrilleras con su demi-glace y crema de avellanas", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "Menú 2", "foto": "fotos/carrilleras.jpg", "ingredientes": [{"g": "Caldo de carne casero (sale (*) 1 L aprox.)", "l": ["1/2 puerro", "1 cebolla roja", "2 tomates", "2 zanahorias", "500 g de morcillo", "300 g de huesos de caña", "300 g de huesos de rodilla", "1 cabeza de ajos", "100 g de setas shiitake", "(*) 200 ml de vino tinto", "2 cucharaditas de tomate concentrado", "2 L de agua"]}, {"g": "Carrilleras", "l": ["(*) 1 kg de carrilleras de cerdo ibérico (unas 8 piezas)", "(*) 1 cebolla", "(*) 1 zanahoria", "(*) 1 tomate", "(*) 250 ml de vino tinto", "(*) 750 ml de caldo casero, o lo justo para cubrir", "(*) 1 cucharada de tomate concentrado", "(*) 1 cucharadita de maicena, para espesar", "Aceite, sal y pimienta"]}, {"g": "Crema de avellanas", "l": ["(*) 150 g de avellanas tostadas y peladas", "(*) 120 ml de agua caliente (ajustar a la textura)", "(*) 40 g de mantequilla (para la noisette)", "(*) 1 cucharada de miel (unos 15 g)", "(*) Una pizca de sal"]}], "pasos": [{"g": "Caldo (se puede hacer el día antes)", "l": ["Tostar en el horno a 220 º las verduras en trozos grandes y los huesos. Desglasar la bandeja con agua.", "Cortar el morcillo en trozos más pequeños, marcarlo y retirar el exceso de grasa.", "Juntarlo todo con el vino y el tomate concentrado, cubrir con el agua, desespumar al hervir y cocer 4 h.", "Colar y enfriar en la nevera para retirar la grasa con más comodidad."]}, {"g": "Carrilleras", "l": ["Marcar las carrilleras. Pochar las verduras en la misma olla, añadir el vino y reducir. Cubrir con caldo y cocer 1 h en la olla exprés.", "Desmenuzar las carrilleras con parte del caldo de cocción, enrollarlas en film transparente formando un rollo, pincharlo y congelar.", "Cortar el rollo (sin el film) en lingotes, marcarlos en la sartén y meterlos al horno a 180 º unos 10-15 min."]}, {"g": "Demi-glace", "l": ["Colar el caldo de cocción sin las verduras y reducirlo hasta el sabor deseado. Espesar con la maicena disuelta en un poco de agua fría."]}, {"g": "Crema de avellanas", "l": ["(*) Si las avellanas son crudas, tostarlas 10 min a 160 º y frotarlas con un paño para quitar la piel.", "(*) Mantequilla noisette: fundir la mantequilla a fuego medio hasta que se dore y huela a avellana tostada. Retirar enseguida.", "(*) Triturar las avellanas con el agua caliente, la noisette, la miel y la sal hasta tener una crema fina. Añadir más agua si queda espesa y pasarla por un colador si se quiere más lisa."]}], "nota": "Sin caldo casero: agua con pimentón, tomate concentrado y setas shiitake o champiñones. Si las carrilleras son de ternera, 2 piezas (unos 1,2 kg) dan para 4.", "tiempo": "(*) 2 días (caldo 4 h, carrilleras 1 h y congelado)", "dificultad": "Alta", "alergenos": "Lácteos, frutos de cáscara (avellana), sulfitos (vino)", "antes": "Sí, el caldo y el rollo de carrilleras, con días de antelación", "emplatado": "(*) Lingote en el centro, demi-glace por encima y crema de avellanas al lado"},
-{"id": "canelon-buey-mar", "titulo": "Canelón de buey de mar glaseado con mayonesa de lima y eneldo y crujiente de brioche", "tipo": "Principales", "sub": "Pescados y mariscos", "raciones": "4 (3 canelones por persona)", "menu": "", "foto": "fotos/canelon-buey-mar.jpg", "ingredientes": [{"g": "", "l": ["2 bueyes de mar de 1 kg aprox. (o uno grande de 1,5 kg)", "12 placas de canelón"]}, {"g": "Caldo y glaseado", "l": ["Las cáscaras y patas de los bueyes", "1/2 cebolla", "1/2 puerro", "1 zanahoria", "1 cucharadita de tomate concentrado", "Un chorrito de brandy", "750 ml de fumet", "30 g de mantequilla fría"]}, {"g": "Relleno", "l": ["2 cucharadas de mascarpone", "Cebollino picado", "Sal y pimienta"]}, {"g": "Mayonesa de lima y eneldo", "l": ["1 huevo", "200 ml de aceite de girasol", "1 cucharadita de mostaza Dijon", "1 cucharadita de miel", "Ralladura de 1 lima", "1 cucharada de zumo de lima", "1 cucharada de eneldo fresco picado", "Sal"]}, {"g": "Crujiente de brioche", "l": ["2 rebanadas de brioche (unos 80 g)", "30 g de mantequilla", "Sal y ralladura de lima"]}, {"g": "Decoración", "l": ["1 manzana verde (Granny Smith)", "Cebollino y unas puntas de eneldo"]}], "pasos": [{"g": "", "l": ["Cocer los bueyes en agua con sal (35 g por litro) unos 15 min desde que rompa a hervir y pasarlos a agua con hielo.", "Sacar la carne blanca de patas y cuerpo y reservar aparte la carne marrón del caparazón.", "Trocear las cáscaras y tostarlas en una olla con aceite junto con la cebolla, el puerro y la zanahoria. Añadir el tomate concentrado, flambear con el brandy y cubrir con el fumet.", "Cocer 25 min, colar apretando bien y reducir hasta unos 200 ml.", "Separar 4 cucharadas de reducción para el relleno. Reducir el resto a la mitad y reservar para el glaseado.", "Mezclar la carne blanca y la marrón con las 4 cucharadas de reducción, el mascarpone y el cebollino. Aplastar con tenedor hasta que quede casi una pasta, con alguna hebra. Salpimentar.", "Mayonesa: batir el huevo con la mostaza, la miel y la sal y añadir el aceite en hilo hasta emulsionar. Añadir el zumo de lima y el eneldo. Reservar en manga o biberón en la nevera y añadir la ralladura justo antes de servir.", "Crujiente: desmigar el brioche y tostarlo en sartén con la mantequilla a fuego medio hasta que esté dorado. Escurrir en papel y añadir sal y ralladura de lima.", "Cortar la manzana en bastoncitos muy finos con unas gotas de lima para que no se oxide.", "Cocer las placas según el envase, rellenarlas y enrollarlas.", "Calentar la reducción del glaseado y, fuera del fuego, añadir la mantequilla fría en dados moviendo hasta que brille.", "Pintar los canelones con el glaseado y hornear a 180 º unos 8-10 min.", "Emplatar 3 canelones, pintarlos otra vez, poner un hilo de mayonesa fría por encima y terminar con el crujiente, la manzana, el cebollino y el eneldo."]}], "nota": "El caldo y el relleno se pueden hacer el día antes. El crujiente, unas horas antes en un tarro cerrado.", "tiempo": "(*) 2 h 30 min", "dificultad": "Alta", "alergenos": "Crustáceos, pescado (fumet), huevo, gluten, lácteos, mostaza", "antes": "Sí, el caldo y el relleno el día antes; el crujiente, unas horas antes", "emplatado": "3 canelones glaseados, mayonesa por encima, crujiente, manzana, cebollino y eneldo"},
-{"id": "ferrero-carrillera", "titulo": "Ferrero de carrillera de ternera con corazón de patata y avellana", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "Menú 3", "foto": "fotos/ferrero-carrillera.jpg", "ingredientes": [{"g": "Carrillera", "l": ["500 g de carrillera de ternera", "1 cebolla grande", "1 zanahoria", "1/2 puerro", "2 dientes de ajo", "300 ml de vino tinto", "250-350 ml de caldo de carne", "1 hoja de laurel", "Tomillo", "Aceite de oliva", "Sal y pimienta"]}, {"g": "Corazón de patata y avellana", "l": ["100 g de patata", "60-80 g de avellanas tostadas", "20 g de mantequilla", "Sal y pimienta"]}, {"g": "Acabado exterior", "l": ["100 g de avellanas tostadas picadas", "1 cucharadita de cacao puro sin azúcar", "Una pizca de sal"]}], "pasos": [{"g": "Guisar la carrillera", "l": ["Limpiar las carrilleras de las membranas más gruesas y salpimentarlas.", "Calentar aceite en la olla y dorar bien las carrilleras por todas sus caras. Retirarlas y reservar.", "En la misma olla, pochar la cebolla, la zanahoria, el puerro y el ajo picados unos 12-15 min.", "Añadir el vino tinto y dejar reducir más o menos a la mitad.", "Incorporar el caldo, el laurel y el tomillo y devolver las carrilleras a la olla.", "Cocinar a presión hasta que estén muy tiernas. Como referencia, empezar con unos 60 min y comprobar; pueden necesitar más según el tamaño y la olla. Mantener siempre la presión correcta y suficiente líquido."]}, {"g": "Salsa y carne", "l": ["Sacar las carrilleras cuando estén tiernas.", "Colar la salsa y reducirla a fuego suave hasta que espese.", "Desmenuzar o picar muy fina la carne.", "Añadir poco a poco salsa reducida hasta tener una masa jugosa pero lo bastante firme para moldear.", "Dejar enfriar."]}, {"g": "Corazón de patata y avellana", "l": ["Cocer la patata hasta que esté tierna.", "Triturarla con la mantequilla.", "Incorporar las avellanas tostadas trituradas muy finas y salpimentar.", "Dejar enfriar y formar bolitas de unos 12-15 g.", "Congelarlas para que sea más fácil envolverlas."]}, {"g": "Formar los Ferrero", "l": ["Coger una porción de carrillera fría y aplastarla sobre la palma de la mano.", "Colocar en el centro una bolita congelada de patata y avellana.", "Envolver por completo con la carne y redondear hasta tener una esfera uniforme.", "Repetir hasta terminar la mezcla."]}, {"g": "Acabado de avellana y cacao", "l": ["Picar las avellanas tostadas en trocitos pequeños, sin llegar a polvo.", "Mezclarlas con el cacao y una pizca de sal.", "Rebozar cada esfera presionando un poco para que se adhieran las avellanas.", "Reservar en frío hasta el momento de servir.", "Si están congelados, hornearlos a temperatura moderada hasta que estén calientes también en el centro (comprobar con termómetro). Vigilar que las avellanas no se quemen."]}], "nota": "", "tiempo": "(*) 3 h, más enfriado y congelado", "dificultad": "Alta", "alergenos": "Frutos de cáscara (avellana), lácteos, sulfitos (vino)", "antes": "Sí, formados el día antes y guardados en frío o congelados", "emplatado": "(*) 2-3 ferreros por plato sobre un poco de la salsa reducida"},
-{"id": "solomillo-cerdo", "titulo": "Solomillo de cerdo con salsa de brandy, mostaza antigua y miso", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/solomillo-cerdo.jpg", "ingredientes": [{"g": "", "l": ["(*) 2 solomillos de cerdo (alrededor de 1 kg en total)", "Aceite de oliva, sal y pimienta"]}, {"g": "Salsa", "l": ["(*) 50 ml de brandy", "(*) 200 ml de caldo o fondo de carne (el de Mercadona)", "(*) 1 cucharada de mostaza antigua", "(*) 1 cucharadita de miso"]}], "pasos": [{"g": "", "l": ["Precalentar el horno a (*) 180 º. Sacar los solomillos de la nevera (*) 30 min antes, quitarles la telilla y salpimentarlos.", "Marcarlos en una sartén con aceite muy caliente hasta que estén bien dorados por todas las caras.", "Pasarlos a una bandeja y terminarlos en el horno (*) 10-15 min, hasta 60-63 º en el centro. Dejar reposar 5 min tapados con papel de aluminio.", "Mientras, en la misma sartén a fuego medio, echar el brandy y rascar el fondo para despegar lo que se ha quedado pegado. Dejar que se evapore el alcohol (con cuidado, puede prender).", "Añadir el caldo, la mostaza y el miso (disuelto antes en un poco de caldo) y reducir hasta que la salsa tenga cuerpo.", "Cortar el solomillo en medallones y servir con la salsa por encima."]}], "nota": "Sugerencia: añadir a la salsa el jugo que suelte el solomillo al reposar y, fuera del fuego, una nuez de mantequilla fría para que quede brillante y ligada. Marcar la carne con una rama de tomillo o romero y un ajo aplastado le da más aroma. Unas gotas de salsa inglesa en la salsa le dan profundidad.", "tiempo": "(*) 40 min", "dificultad": "Fácil", "alergenos": "Mostaza, soja (miso), sulfitos (brandy)", "antes": "No, mejor al momento", "emplatado": "Medallones de solomillo con la salsa por encima"},
-{"id": "pollo-coco", "titulo": "Contramuslo de pollo crujiente con salsa tailandesa de coco", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/pollo-coco.jpg", "ingredientes": [{"g": "", "l": ["(*) 8 contramuslos de pollo deshuesados, mejor con piel", "Aceite, sal y pimienta"]}, {"g": "Salsa", "l": ["(*) 1 cebolla", "(*) 2 dientes de ajo", "(*) 1 trozo de jengibre fresco de 3 cm", "(*) 200 ml de caldo de pollo", "(*) 400 ml de leche de coco (1 lata)", "(*) 1-2 cucharadas de salsa de pescado", "(*) Zumo de 1/2 limón"]}, {"g": "Para terminar", "l": ["Cilantro fresco", "Sésamo tostado"]}], "pasos": [{"g": "", "l": ["Secar bien el pollo con papel y salpimentarlo.", "Ponerlo en la sartén con un poco de aceite, con la piel hacia abajo, a fuego medio (*) 10-12 min sin moverlo, hasta que la piel esté dorada y crujiente. Darle la vuelta y terminarlo (*) 5-6 min más, hasta que esté hecho por dentro. Retirarlo.", "En la misma sartén, con los jugos que se han quedado pegados, pochar la cebolla picada fina. Añadir el ajo y el jengibre picados y rehogar 1 min.", "Añadir el caldo y la leche de coco, rascando el fondo, y reducir a fuego medio (*) 8-10 min, hasta que la salsa tenga cuerpo.", "Fuera del fuego, añadir la salsa de pescado y el limón y ajustar de sal.", "Cortar el pollo en tiras.", "Emplatar: salsa de base, el pollo encima con la piel hacia arriba (para que no se ablande) y terminar con cilantro y sésamo."]}], "nota": "Sugerencia: una cucharadita de pasta de curry rojo o una guindilla con el ajo, y lima en lugar de limón con un poco de su ralladura. Un poco de azúcar moreno equilibra la salsa. Se puede servir con arroz jazmín o basmati.", "tiempo": "(*) 40 min", "dificultad": "Fácil", "alergenos": "Pescado (salsa de pescado), sésamo", "antes": "La salsa", "emplatado": "Salsa de base, el pollo en tiras con la piel hacia arriba, cilantro y sésamo"},
-{"id": "ramen-cacahuete", "titulo": "Ramen de crema de cacahuete con pollo y huevo", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/ramen-cacahuete.jpg", "ingredientes": [{"g": "", "l": ["(*) 4 filetes de pechuga o contramuslo de pollo", "(*) 4 huevos", "(*) 4 raciones de fideos tipo udon o ramen (los de Mercadona, ya casi hechos)", "Aceite, sal y pimienta"]}, {"g": "Caldo", "l": ["(*) 2 dientes de ajo", "(*) 1 trozo de jengibre fresco de 3 cm", "(*) 3 cucharadas de crema de cacahuete", "(*) 3 cucharadas de salsa de soja", "(*) 1 cucharadita de gochujang o de aceite de chiles (si hay)", "(*) 1 cucharada de salsa de pescado", "(*) 800 ml de caldo de pollo", "(*) 400 ml de leche de coco (1 lata)"]}, {"g": "Para terminar", "l": ["Sésamo tostado", "Cilantro fresco (opcional)"]}], "pasos": [{"g": "", "l": ["Huevos: cocerlos 6 min desde que el agua hierva y pasarlos a agua con hielo. Pelarlos y reservar.", "Salpimentar el pollo y marcarlo en una olla o sartén honda con un poco de aceite hasta que esté dorado y hecho. Retirarlo y cortarlo en tiras.", "En la misma olla, rehogar el ajo y el jengibre rallados (o picados) 1 min sin que se quemen.", "Añadir la crema de cacahuete, la soja, el picante y la salsa de pescado y mezclar bien.", "Añadir el caldo de pollo y la leche de coco poco a poco, removiendo para que la crema de cacahuete se disuelva. Calentar (*) 5-10 min sin que llegue a hervir fuerte y ajustar de sal.", "Cocer los fideos según el envase y repartirlos en los cuencos.", "Servir el caldo por encima, el pollo en tiras, medio huevo por persona y terminar con sésamo y, si se quiere, cilantro."]}], "nota": "Sugerencia: unas gotas de lima y un poco de cebolleta en rodajas finas le dan frescura. Cacahuetes tostados picados por encima aportan crujiente. Si se marinan los huevos ya pelados en soja con un poco de agua (*) 1-2 h, quedan como los del ramen japonés.", "tiempo": "(*) 40 min", "dificultad": "Fácil", "alergenos": "Cacahuete, soja, gluten, huevo, pescado, sésamo", "antes": "Los huevos y el caldo", "emplatado": "En cuenco: fideos, caldo, pollo en tiras, medio huevo, sésamo y cilantro"},
-{"id": "noodles-cacahuete", "titulo": "Noodles con salsa de crema de cacahuete", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/noodles-cacahuete.jpg", "ingredientes": [{"g": "", "l": ["(*) 4 raciones de noodles o fideos de trigo (los de Mercadona)", "(*) 2 pechugas o contramuslos de pollo en tiras, o 300 g de tofu firme (opcional)", "(*) 1 pimiento rojo y 1 zanahoria en tiras finas (opcional)", "Aceite"]}, {"g": "Salsa", "l": ["(*) 2 dientes de ajo", "(*) 1 trozo de jengibre fresco de 3 cm", "(*) 4 cucharadas de crema de cacahuete", "(*) 3 cucharadas de salsa de soja", "(*) 1 cucharada de salsa de pescado", "(*) 1 cucharada de miel", "(*) Zumo de 1 lima", "(*) 1 cucharadita de gochujang o de aceite de chiles (opcional)", "(*) 4-6 cucharadas de agua caliente (o del agua de cocer los noodles)"]}, {"g": "Para terminar", "l": ["(*) Cebolleta en rodajas finas", "Sésamo tostado", "Cilantro fresco", "(*) Cacahuetes tostados picados"]}], "pasos": [{"g": "", "l": ["Salsa: rallar el ajo y el jengibre y mezclarlos con la crema de cacahuete, la soja, la salsa de pescado, la miel, la lima y el picante. Aclarar con el agua caliente hasta que quede como una salsa espesa pero fluida.", "Si se pone pollo o tofu, saltearlo en un wok o sartén grande con un poco de aceite hasta que esté dorado. Añadir las verduras y saltear 2 min a fuego fuerte, que queden crujientes.", "Cocer los noodles según el envase y escurrirlos, reservando un poco del agua.", "Pasar los noodles a la sartén, añadir la salsa y mezclar a fuego bajo 1 min, con un chorrito de agua de cocción si queda espesa.", "Servir con cebolleta, sésamo, cilantro y cacahuete picado por encima."]}], "nota": "Sugerencia: se pueden comer también fríos, como ensalada, con pepino en bastones y más lima. Unas gotas de vinagre de arroz y un huevo a baja temperatura o frito por encima le quedan muy bien.", "tiempo": "(*) 25 min", "dificultad": "Fácil", "alergenos": "Cacahuete, gluten, soja, pescado, sésamo", "antes": "La salsa", "emplatado": "En cuenco, con cebolleta, sésamo, cilantro y cacahuete picado"},
-{"id": "katsu-curry", "titulo": "Katsu curry: pollo empanado con curry japonés", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/katsu-curry.jpg", "ingredientes": [{"g": "Pollo katsu", "l": ["(*) 8 contramuslos de pollo deshuesados", "(*) 80 g de harina", "(*) 2 huevos batidos", "(*) 150 g de pan rallado (mejor panko)", "Aceite para freír", "Sal y pimienta"]}, {"g": "Curry japonés", "l": ["(*) 2 cebollas", "(*) 1 manzana", "(*) 3 cucharadas de ketchup", "(*) 40 g de mantequilla", "(*) 3 cucharadas de harina", "(*) 2 cucharadas de curry en polvo", "(*) 600 ml de caldo de pollo", "(*) 2 cucharadas de salsa de soja", "(*) 1 cucharada de salsa inglesa"]}, {"g": "Para acompañar", "l": ["(*) 300 g de arroz blanco (mejor de grano redondo)"]}], "pasos": [{"g": "Curry", "l": ["Picar la cebolla y caramelizarla a fuego suave con un poco de aceite (*) 20-25 min, hasta que esté bien dorada.", "Añadir la manzana rallada y el ketchup y cocinar 2-3 min.", "Añadir la mantequilla y, cuando se funda, la harina y el curry en polvo. Remover 2-3 min para que se tueste un poco.", "Añadir el caldo poco a poco, removiendo para que no se hagan grumos, y luego la soja y la salsa inglesa.", "Cocinar a fuego suave (*) 10-15 min hasta que espese. Si se quiere fina, triturarla."]}, {"g": "Arroz", "l": ["Lavar el arroz y cocerlo según el envase mientras se hace el curry."]}, {"g": "Pollo", "l": ["Salpimentar los contramuslos y aplanarlos un poco para que tengan el mismo grosor.", "Pasarlos por harina, huevo y pan rallado, apretando bien.", "Freírlos en abundante aceite a (*) 170 º unos 5-6 min, dándoles la vuelta, hasta que estén dorados y hechos por dentro. Escurrir en papel.", "Emplatar: arroz blanco a un lado, el curry al lado y el pollo cortado en tiras encima, para que el empanado no se ablande."]}], "nota": "Sugerencia: acompañar con unas tiras de zanahoria o col encurtida. Una cucharadita de miel o de chocolate negro en el curry le da el toque dulce del curry japonés. El panko queda mucho más crujiente que el pan rallado normal.", "tiempo": "(*) 1 h 15 min", "dificultad": "Media", "alergenos": "Gluten, huevo, soja, pescado (salsa inglesa)", "antes": "Sí, el curry el día antes (gana sabor)", "emplatado": "Arroz a un lado, curry al lado y el pollo en tiras encima"},
-{"id": "salmon-glaseado", "titulo": "Salmón glaseado con miel, soja y ajo (y otras salsas)", "tipo": "Principales", "sub": "Pescados y mariscos", "raciones": "(*) 4", "menu": "", "foto": "fotos/salmon-glaseado.jpg", "ingredientes": [{"g": "Salmón", "l": ["(*) 4 lomos de salmón (unos 150-180 g cada uno)", "(*) 1 cucharadita de pimentón", "Sal y pimienta", "Aceite de oliva"]}, {"g": "Glaseado de miel, soja y ajo", "l": ["(*) 3 dientes de ajo", "(*) 30 g de mantequilla", "(*) 2 cucharadas de miel", "(*) 3 cucharadas de salsa de soja", "(*) Zumo de 1/2 limón"]}, {"g": "Para acompañar", "l": ["(*) 300 g de arroz blanco"]}, {"g": "Variante: salsa de miel y mostaza (*)", "l": ["(*) 2 cucharadas de mostaza de Dijon o antigua", "(*) 2 cucharadas de miel", "(*) 100 ml de nata para cocinar", "(*) Zumo de 1/2 limón"]}, {"g": "Variante: salsa de eneldo (*)", "l": ["(*) 150 g de yogur griego o nata agria", "(*) 2 cucharadas de eneldo fresco picado (o 1 de seco)", "(*) Zumo y ralladura de 1/2 limón", "(*) 1 cucharadita de mostaza", "Sal y pimienta"]}], "pasos": [{"g": "Salmón glaseado", "l": ["Cocer el arroz según el envase.", "Secar el salmón y sazonarlo con el pimentón, la sal y la pimienta.", "Marcarlo en la sartén con un poco de aceite, empezando por la piel, (*) 2-3 min por cada lado. Sacarlo.", "En la misma sartén a fuego medio, fundir la mantequilla y dorar un poco el ajo picado fino.", "Añadir la miel, la soja y el limón y reducir 1-2 min hasta que espese un poco.", "Volver a poner el salmón y terminarlo (*) 2-3 min, bañándolo con la salsa con una cuchara para que quede glaseado. Servir con el arroz y la salsa por encima."]}, {"g": "Variante con miel y mostaza (*)", "l": ["Marcar el salmón igual. En la misma sartén, añadir la mostaza, la miel y la nata, y reducir hasta que espese. Añadir el limón y terminar el salmón en la salsa."]}, {"g": "Variante con eneldo (*)", "l": ["Mezclar todos los ingredientes de la salsa en frío y servirla por encima o al lado del salmón recién hecho."]}], "nota": "Sugerencia: el salmón está en su punto cuando el centro sigue algo rosado (unos 50-52 º). Al glaseado le van muy bien un poco de jengibre rallado y una cucharadita de gochujang, y cambiar el limón por lima con su ralladura. Para el punto ácido, acompañarlo con pepino encurtido rápido (rodajas finas 15 min en vinagre con una pizca de azúcar y sal). Terminar con sésamo tostado y cebolleta.", "tiempo": "(*) 30 min", "dificultad": "Fácil", "alergenos": "Pescado, soja, gluten (soja), lácteos; mostaza en las variantes", "antes": "El arroz y la salsa de eneldo", "emplatado": "Salmón sobre el arroz con la salsa por encima"},
-{"id": "risotto-calabaza", "titulo": "Risotto de calabaza", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/risotto-calabaza.jpg", "ingredientes": [{"g": "Crema de calabaza", "l": ["(*) 600 g de calabaza", "Aceite de oliva, sal y pimienta"]}, {"g": "Risotto", "l": ["(*) 1 cebolla o 2 chalotas", "(*) 1 diente de ajo", "(*) 320 g de arroz arborio o carnaroli", "(*) 100 ml de vino blanco", "(*) 1 L de caldo de verduras o de pollo, caliente", "(*) 40 g de mantequilla fría", "(*) 60 g de parmesano rallado"]}], "pasos": [{"g": "Crema de calabaza", "l": ["(*) Pelar la calabaza, cortarla en dados, regarla con aceite y sal y asarla a 200 º unos 25-30 min, hasta que esté tierna y algo dorada.", "Triturarla con un poco de caldo hasta tener una crema fina. Reservar."]}, {"g": "Risotto", "l": ["Pochar la cebolla y el ajo picados finos con un poco de aceite, a fuego suave, unos 8 min sin que se doren.", "Añadir el arroz y nacararlo 1-2 min, removiendo.", "Echar el vino y dejar que se evapore.", "Ir añadiendo el caldo caliente poco a poco, un cazo cada vez, removiendo a menudo y esperando a que el arroz lo absorba antes de añadir más. Unos 16-18 min.", "A mitad de cocción, incorporar la crema de calabaza.", "Cuando el arroz esté al dente y meloso, apartar del fuego y añadir la mantequilla fría y el parmesano. Remover con energía (mantecatura) y dejar reposar 2 min tapado."]}], "nota": "Sugerencia: una cucharada de miso blanco disuelta en el caldo le da un punto umami muy rico. Para terminar, mantequilla tostada con unas hojas de salvia, pipas de calabaza tostadas con una pizca de sal y unas gotas de lima o vinagre de arroz para el punto ácido.", "tiempo": "(*) 1 h", "dificultad": "Media", "alergenos": "Lácteos, sulfitos (vino), apio (caldo)", "antes": "La crema de calabaza; el risotto, al momento", "emplatado": "En plato hondo, extendido, con parmesano por encima"},
-{"id": "pasta-gorgonzola", "titulo": "Pasta con gorgonzola, pera y nueces", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/pasta-gorgonzola.jpg", "ingredientes": [{"g": "", "l": ["(*) 400 g de pasta corta (rigatoni, penne o similar)", "(*) 150 g de gorgonzola", "(*) 150 ml de nata para cocinar", "(*) 2 peras", "(*) 60 g de nueces", "(*) 15 g de mantequilla", "Sal y pimienta negra"]}], "pasos": [{"g": "", "l": ["Tostar las nueces en una sartén en seco 2-3 min y picarlas en trozos grandes.", "Cortar la pera en dados y dorarla en la misma sartén con la mantequilla 2-3 min, que quede tierna pero entera.", "Cocer la pasta en agua con sal según el envase y reservar un vaso del agua de cocción.", "Mientras, fundir el gorgonzola con la nata a fuego suave, sin que hierva.", "Mezclar la pasta escurrida con la salsa, añadiendo un poco del agua de cocción si queda espesa.", "Servir con la pera y las nueces por encima y pimienta negra recién molida."]}], "nota": "Sugerencia: caramelizar la pera con una cucharadita de miel y unas gotas de vinagre de Módena para el contraste dulce-ácido. Unas hojas de rúcula o un poco de ralladura de limón al final le dan frescura frente al queso.", "tiempo": "(*) 25 min", "dificultad": "Fácil", "alergenos": "Gluten, lácteos, frutos de cáscara (nueces)", "antes": "No, mejor al momento", "emplatado": "Pasta con la pera y las nueces por encima y pimienta negra"},
-{"id": "carbonara", "titulo": "Pasta carbonara", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/carbonara.jpg", "ingredientes": [{"g": "", "l": ["(*) 400 g de espaguetis o rigatoni", "(*) 150 g de guanciale", "(*) 4 yemas y 1 huevo entero", "(*) 80 g de grana padano rallado (en lugar de pecorino)", "Pimienta negra recién molida", "Sal"]}], "pasos": [{"g": "", "l": ["Cortar el guanciale en tiras y dorarlo en una sartén sin aceite a fuego medio hasta que suelte la grasa y quede crujiente. Apartar del fuego.", "Batir las yemas y el huevo con el queso y mucha pimienta hasta tener una crema espesa.", "Cocer la pasta en agua con poca sal (el guanciale y el queso ya salan) y reservar un vaso del agua de cocción.", "Pasar la pasta a la sartén del guanciale, fuera del fuego, y mezclar con la grasa.", "Añadir la crema de huevo y un chorrito de agua de cocción y remover rápido hasta que quede cremosa, sin que el huevo cuaje. Si hace falta, más agua.", "Servir enseguida con más queso y pimienta por encima."]}], "nota": "Sugerencia: tostar la pimienta en grano en la sartén antes de molerla. Mezclar el grana padano con un poco de parmesano curado le acerca al punto salado del pecorino. Una ralladura de limón muy fina al final corta la grasa.", "tiempo": "(*) 25 min", "dificultad": "Fácil", "alergenos": "Gluten, huevo, lácteos", "antes": "No, se sirve al momento", "emplatado": "Enseguida, con más queso y pimienta por encima"},
-{"id": "carrilleras-guisadas", "titulo": "Carrilleras guisadas al vino (tinto o Pedro Ximénez)", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/carrilleras-guisadas.jpg", "ingredientes": [{"g": "", "l": ["(*) 8 carrilleras de cerdo (unos 1,2 kg) o 4 de ternera", "(*) 1 puerro", "(*) 1 cebolla", "(*) 2 zanahorias", "(*) 1 cucharada de tomate concentrado", "(*) 300 ml de vino tinto o de Pedro Ximénez", "(*) 500 ml de caldo de carne, o lo justo para cubrir", "Aceite, sal y pimienta"]}, {"g": "Para terminar (opcional)", "l": ["(*) 1 onza de chocolate negro o 20 g de mantequilla fría"]}], "pasos": [{"g": "", "l": ["Salpimentar las carrilleras y marcarlas en la olla exprés con aceite hasta que estén bien doradas. Sacarlas.", "En la misma olla, rehogar el puerro, la cebolla y la zanahoria picados hasta que se doren.", "Añadir el tomate concentrado y rehogar 1 min.", "Echar el vino y dejar que se evapore el alcohol.", "Volver a meter las carrilleras y cubrir con el caldo.", "Cerrar la olla y cocinar (*) 40 min desde que suba la válvula, hasta que estén muy tiernas.", "Sacar las carrilleras, triturar o colar la salsa y reducirla hasta que tenga cuerpo. Si se quiere, añadir al final la onza de chocolate o la mantequilla fría para darle brillo."]}], "nota": "Con Pedro Ximénez queda más dulce: conviene reducir menos la salsa o añadir unas gotas de vinagre de Jerez al final. Sugerencia, variante asiática (*): en lugar del vino, 100 ml de soja, 100 ml de vino de Jerez seco, 2 cucharadas de miel, la piel y el zumo de 1 naranja, 2 anises estrellados, un trozo de jengibre y 2 ajos. Terminar con cebolleta, sésamo y unas gotas de vinagre de arroz. Muy buena con arroz blanco. Sugerencia, variante moruna (*): marcar las verduras con 1 cucharadita de ras el hanout (o comino, canela y jengibre), usar caldo en lugar de vino y añadir 6-8 dátiles u orejones a mitad de cocción. Terminar con almendra tostada, cilantro y un poco de ralladura de limón. Sugerencia, variante mexicana (*): 2 chiles chipotle en adobo, el zumo de 2 naranjas y 1 lima, comino y orégano en lugar del vino. Desmenuzarlas en su salsa y servirlas en tacos con cebolla morada encurtida y cilantro.", "tiempo": "(*) 1 h 30 min", "dificultad": "Fácil", "alergenos": "Sulfitos (vino)", "antes": "Sí, ganan de un día para otro", "emplatado": "(*) Carrilleras enteras con la salsa por encima, con puré o arroz"},
-{"id": "salteado-pollo-ostra", "titulo": "Salteado de pollo con verduras, salsa de ostra y soja (con noodles o arroz)", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/salteado-pollo-ostra.jpg", "ingredientes": [{"g": "", "l": ["(*) 600 g de contramuslo de pollo deshuesado", "(*) 1 pimiento rojo", "(*) 1 cebolla", "(*) 1 zanahoria", "(*) 1 calabacín o un puñado de brócoli", "(*) 2 dientes de ajo", "(*) 1 trozo de jengibre fresco (opcional)", "(*) 3 cucharadas de salsa de ostra", "(*) 2 cucharadas de salsa de soja", "(*) 1 cucharadita de maicena (opcional)", "Aceite"]}, {"g": "Para acompañar", "l": ["(*) 4 raciones de noodles o 300 g de arroz blanco"]}], "pasos": [{"g": "", "l": ["Cocer los noodles o el arroz según el envase.", "Cortar el pollo en trozos pequeños y las verduras en tiras o trozos del mismo tamaño.", "Saltear el pollo en un wok o sartén grande con aceite, a fuego fuerte, hasta que esté dorado. Sacarlo.", "En el mismo wok, saltear el ajo y el jengibre picados unos segundos y luego las verduras 3-4 min, que queden crujientes.", "Volver a meter el pollo y añadir la salsa de ostra y la soja (si se quiere más espesa, con la maicena disuelta en un poco de agua). Saltear 1-2 min hasta que todo quede glaseado.", "Si va con noodles, añadirlos al wok y mezclar. Si va con arroz, servirlo al lado."]}], "nota": "Sugerencia: unas gotas de vinagre de arroz y un poco de miel o azúcar moreno en la salsa le dan el contraste dulce-ácido. Terminar con cebolleta, sésamo y unos anacardos tostados. Un chorrito de salsa inglesa o de aceite de chiles también le va bien.", "tiempo": "(*) 30 min", "dificultad": "Fácil", "alergenos": "Moluscos (salsa de ostra), soja, gluten", "antes": "Las verduras y el pollo cortados", "emplatado": "Con noodles mezclados en el wok, o con el arroz al lado"},
-{"id": "milhojas-pato", "titulo": "Milhojas de pato confitado y patata", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/milhojas-pato.jpg", "ingredientes": [{"g": "", "l": ["(*) 4 muslos de pato confitado (2 paquetes de Mercadona)", "(*) 3-4 patatas medianas", "(*) 1 chalota o 1/2 cebolla", "(*) 150 ml de vino tinto (o de Oporto/Pedro Ximénez)", "(*) 200 ml de caldo de carne o de pollo", "(*) 1-2 cucharadas de miel o azúcar moreno", "Sal y pimienta"]}], "pasos": [{"g": "", "l": ["Templar los muslos para quitar la grasa, marcarlos por la piel en una sartén hasta que suelten la grasa y se doren. Sacarlos y deshuesarlos en trozos o hebras, reservando la piel crujiente.", "En la misma sartén, con parte de la grasa del pato, pochar la chalota picada.", "Añadir el vino y dejar evaporar el alcohol. Echar el caldo y la miel y reducir (*) 5-8 min hasta que la salsa tenga algo de cuerpo. Salpimentar.", "Pelar las patatas y cortarlas en láminas finas (*) de 2-3 mm, mejor con mandolina. Salarlas y pincelarlas con un poco de grasa de pato.", "En una fuente de horno, montar capas: patata, pato, patata, pato, terminando en patata.", "Bañar con la salsa y tapar con papel de aluminio.", "Hornear a (*) 180 °C unos 40 min tapado y 10-15 min destapado, hasta que la patata esté tierna al pincharla y la capa de arriba dorada.", "Servir en porciones con la piel crujiente del pato por encima y un poco más de salsa."]}], "nota": "Sugerencia (*): sustituir parte del caldo por 2 cucharadas de soja y la miel por miel con un toque de anís estrellado o cinco especias, y añadir al final unas gotas de vinagre de arroz o zumo de naranja para dar acidez. Servir con cebolla morada encurtida o naranja en gajos y cebolleta picada por encima. Para dar forma de milhojas: montarlo en un molde rectangular, prensarlo con peso al sacarlo del horno, enfriarlo y cortarlo en bloques que se doran en la sartén antes de servir.", "tiempo": "(*) 1 h 30 min", "dificultad": "Media", "alergenos": "Sulfitos (vino)", "antes": "Sí, montado y horneado el día antes (versión prensada)", "emplatado": "Porción con la piel crujiente del pato y un poco más de salsa"},
-{"id": "canelones-pato", "titulo": "Canelones de pato confitado", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/canelones-pato.jpg", "ingredientes": [{"g": "", "l": ["(*) 4 muslos de pato confitado (2 paquetes de Mercadona)", "(*) 16 placas de canelón", "(*) 1 cebolla", "Cebolla frita crujiente para terminar", "(*) Cilantro fresco (o menta) para terminar"]}, {"g": "Para la salsa de pato", "l": ["(*) 1 chalota", "(*) 150 ml de vino tinto (o de Oporto/Pedro Ximénez)", "(*) 200 ml de caldo de carne o de pollo", "(*) 1 cucharada de miel o azúcar moreno"]}, {"g": "Para la bechamel", "l": ["(*) 50 g de mantequilla (o parte de grasa de pato)", "(*) 50 g de harina", "(*) 700 ml de leche", "(*) Nuez moscada, sal y pimienta", "(*) Queso rallado para gratinar"]}], "pasos": [{"g": "", "l": ["Marcar los muslos por la piel en una sartén hasta que suelten la grasa y se doren. Deshuesarlos y desmenuzar la carne (la piel, picada, también puede ir al relleno).", "Salsa: en la misma sartén, con parte de la grasa, pochar la chalota picada, añadir el vino y dejar evaporar el alcohol. Echar el caldo y la miel y reducir hasta que tenga cuerpo. Salpimentar.", "Relleno (*): pochar la cebolla picada con un poco de grasa de pato, añadir el pato desmenuzado, unas cucharadas de la salsa y (*) 3-4 cucharadas de bechamel para ligar.", "Bechamel: fundir la mantequilla, tostar la harina 1-2 min y añadir la leche poco a poco sin dejar de remover hasta que espese. Sazonar con sal, pimienta y nuez moscada.", "Cocer las placas según el paquete (o hidratarlas si son precocidas), rellenarlas y enrollarlas.", "En una fuente, poner una capa fina de bechamel, colocar los canelones, bañarlos con la salsa de pato y cubrir con el resto de bechamel y el queso.", "Hornear a (*) 200 °C unos 15-20 min y gratinar al final. Servir con un poco más de salsa de pato por encima, la cebolla frita y el cilantro picado."]}], "nota": "Sugerencia (*): añadir al relleno unos orejones o higos secos picados y un poco de piel de naranja, y a la salsa una cucharada de soja y una pizca de cinco especias. Terminar con piel de naranja rallada y unas gotas de vinagre de Jerez o de arroz para cortar la grasa. También queda bien con la bechamel hecha con un poco de miso blanco (1 cucharada) en lugar de parte de la sal.", "tiempo": "(*) 1 h 30 min", "dificultad": "Media", "alergenos": "Gluten, lácteos, sulfitos (vino)", "antes": "Sí, montados el día antes y horneados al momento", "emplatado": "Canelones gratinados con salsa de pato, cebolla frita y cilantro"},
-{"id": "lasana-tikka-masala", "titulo": "Lasaña de pollo tikka masala con bechamel de coco y cardamomo", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 6", "menu": "", "foto": "fotos/lasana-tikka-masala.jpg", "ingredientes": [{"g": "Pasta aromática", "l": ["8 g de cilantro en grano", "6 g de comino en grano", "4 dientes de ajo", "4 cm de jengibre", "4 g de pimienta negra", "2 chiles frescos", "2 g de cúrcuma", "Un poco de agua"]}, {"g": "Pollo tikka masala", "l": ["8 contramuslos de pollo", "250 g de yogur natural", "2 cebollas", "4 dientes de ajo", "4 cm de jengibre", "60 g de mantequilla", "1 cucharada de tomate concentrado", "6 g de chile kashmiri en polvo (o pimentón)", "14 g de garam masala", "400 g de tomate triturado", "200 ml de nata"]}, {"g": "Bechamel de coco y cardamomo", "l": ["800 ml de leche de coco (70 % de coco o más)", "40 g de mantequilla", "40 g de harina de trigo", "Media cucharadita de cardamomo verde molido", "Una pizca de nuez moscada", "Sal"]}, {"g": "Montaje", "l": ["Placas de lasaña", "Queso gruyère rallado, abundante"]}], "pasos": [{"g": "Pollo tikka masala", "l": ["Triturar el cilantro, el comino, 4 dientes de ajo, 4 cm de jengibre, la pimienta, los chiles y la cúrcuma con un poco de agua hasta tener una pasta.", "Cortar el pollo en trozos medianos y mezclarlo en un bol con el yogur y un tercio de la pasta aromática. Marinar 30 min.", "Mientras, cortar las cebollas en juliana y picar el resto del ajo y el jengibre. Pocharlo todo con una nuez de mantequilla unos 10 min y reservar.", "Marcar el pollo a fuego medio-alto. Añadir el tomate concentrado, el kashmiri y el garam masala y tostar 30 segundos.", "Añadir el tomate triturado y reducir 10 min a fuego medio-alto.", "Bajar el fuego, añadir la nata y la cebolla pochada y cocinar unos 5 min, hasta que espese. Deshilachar el pollo con dos tenedores y reservar."]}, {"g": "Bechamel de coco", "l": ["Derretir la mantequilla y, cuando burbujee, añadir la harina y cocinarla 2 min.", "Añadir la leche de coco poco a poco, sin dejar de mover con varillas, hasta que la bechamel espese.", "Añadir el cardamomo, la nuez moscada y sal al gusto, y reservar."]}, {"g": "Montaje", "l": ["Preparar las placas según el paquete.", "Montar en la fuente: bechamel, placas, tikka. Repetir tres veces y terminar con placas, el resto de la bechamel y abundante gruyère.", "Hornear 15 min a 180 º, con calor arriba y abajo.", "Dejar reposar 15 min antes de cortar."]}], "nota": "Fuente: Receta de Diego Doal y Verónica (@veronicamchef10), publicada en TikTok. La receta original no dice raciones: con 8 contramuslos salen unas 6. (*) Sugerencia (*): para darle el punto ácido y fresco que equilibra la cremosidad, servir cada porción con cebolla morada encurtida en zumo de lima, cilantro fresco y un hilo de yogur con lima. Antes de hornear, verter por encima un tadka: semillas de comino y mostaza tostadas unos segundos en mantequilla con unas hojas de curry o una guindilla seca. Un poco de chutney de mango al lado aporta el toque dulce.", "tiempo": "(*) 1 h 30 min", "dificultad": "Media", "alergenos": "Gluten, lácteos", "antes": "Sí, el tikka se puede dejar hecho el día antes", "emplatado": "Porción de lasaña gratinada con gruyère, con el tikka y la bechamel de coco a la vista en el corte"},
-{"id": "canelones-pollo-trufado", "titulo": "Canelones de pollo trufado", "tipo": "Principales", "sub": "Pasta, arroces y fideos", "raciones": "(*) 4", "menu": "", "foto": "fotos/canelones-pollo-trufado.jpg", "ingredientes": [{"g": "", "l": ["(*) 2 pechugas de pollo (unos 600 g)", "(*) 16 placas de canelón", "(*) 2-3 cucharadas de pasta de trufa (o salsa de trufa)", "(*) 1 cebolla", "(*) 200 g de champiñones", "(*) Queso rallado para gratinar"]}, {"g": "Para la bechamel", "l": ["(*) 60 g de mantequilla", "(*) 60 g de harina", "(*) 900 ml de leche", "(*) Nuez moscada, sal y pimienta"]}], "pasos": [{"g": "", "l": ["Cocer las pechugas en agua con sal (*) unos 15-20 min, hasta que estén hechas. Dejar templar y desmenuzarlas.", "Bechamel: fundir la mantequilla, tostar la harina 1-2 min y añadir la leche poco a poco sin dejar de remover hasta que espese. Sazonar con sal, pimienta y nuez moscada.", "Pochar la cebolla y los champiñones picados con un poco de aceite hasta que suelten el agua y se doren.", "Relleno: mezclar el pollo desmenuzado con la cebolla y los champiñones, (*) 1-2 cucharadas de pasta de trufa y unas cucharadas de bechamel, lo justo para que quede jugoso y ligado.", "Cocer las placas según el paquete (o hidratarlas si son precocidas), rellenarlas y enrollarlas.", "Mezclar el resto de bechamel con (*) 1 cucharada de pasta de trufa.", "En una fuente, poner una capa fina de bechamel trufada, colocar los canelones y naparlos con el resto. Cubrir con el queso.", "Hornear a (*) 200 °C unos 15 min y gratinar al final."]}], "nota": "Sugerencia (*): cocer el pollo en caldo en lugar de agua para que tenga más sabor. Para darle un punto distinto: una cucharada de miso blanco en la bechamel (realza la trufa y aporta umami) y, al servir, unas lascas de parmesano y cebollino o unas gotas de aceite de trufa por encima.", "tiempo": "(*) 1 h 15 min", "dificultad": "Fácil", "alergenos": "Gluten, lácteos", "antes": "Sí, montados el día antes y horneados al momento", "emplatado": "(*) 3-4 canelones gratinados por plato"},
-{"id": "costillas-glaseadas", "titulo": "Costillas de cerdo glaseadas al estilo asiático", "tipo": "Principales", "sub": "Carnes", "raciones": "(*) 4", "menu": "", "foto": "fotos/costillas-glaseadas.jpg", "ingredientes": [{"g": "", "l": ["(*) 1,2-1,5 kg de costillas de cerdo, cortadas en trozos", "(*) 4 dientes de ajo picados", "(*) 1 trozo de jengibre (unos 3 cm) picado", "(*) 100 ml de vino blanco", "Agua, la justa para cubrir", "Aceite"]}, {"g": "Salsa", "l": ["(*) 4 cucharadas de salsa de soja", "(*) 3 cucharadas de ketchup", "(*) 1 cucharada de gochujang (si hay)", "(*) 2 cucharadas de vinagre de arroz", "(*) 2 cucharadas de azúcar moreno"]}, {"g": "Para servir", "l": ["Arroz blanco", "Cilantro fresco", "Sésamo"]}], "pasos": [{"g": "", "l": ["Opcional: blanquear las costillas. Ponerlas en agua fría, llevar a ebullición, hervir (*) 5 min, escurrir y enjuagar.", "Mezclar los ingredientes de la salsa.", "Marcar las costillas en una cazuela con un poco de aceite hasta que estén bien doradas.", "Añadir el ajo y el jengibre y rehogar 1 min sin que se quemen.", "Desglasar con el vino blanco, rascando el fondo, y dejar que se evapore el alcohol.", "Añadir la salsa y cubrir con agua. Cocer a fuego medio-bajo, tapado al principio, (*) 1 h-1 h 15 min hasta que la carne esté tierna.", "Destapar y reducir hasta que la salsa quede espesa y brillante, moviendo las costillas para que se glaseen.", "Servir con arroz blanco, cilantro y sésamo por encima."]}], "nota": "(*) Blanquear no es imprescindible: quita impurezas y espuma y deja la salsa más limpia y brillante. Si se marcan bien y se desespuma al empezar a hervir, se puede saltar. El vino mejor blanco seco (o jerez seco, que se parece al vino de arroz chino); el tinto, con sus taninos, choca con la soja y el ketchup y oscurece la salsa. Sugerencia (*): sustituir el agua por caldo y añadir 1 anís estrellado, la piel de 1 naranja y 1 cucharada de miel; terminarlas en el horno o en el grill a 220 °C (*) 8-10 min, pincelándolas con la salsa reducida para que se caramelicen por fuera. Al servir, zumo de lima, cebolleta en juliana, cacahuete tostado picado y un encurtido rápido de pepino (pepino en láminas con vinagre de arroz, azúcar y sal) para cortar la grasa. Si se quiere más umami, 1 cucharadita de miso o de salsa de pescado en la salsa.", "tiempo": "(*) 1 h 45 min", "dificultad": "Fácil", "alergenos": "Soja, gluten, sésamo, sulfitos (vino)", "antes": "Sí, el guiso; el glaseado final, al momento", "emplatado": "Costillas glaseadas sobre arroz blanco con cilantro y sésamo"},
-{"id": "taco-atun", "titulo": "Taco o tosta de atún marinado con aguacate y mayonesa sriracha", "tipo": "Tacos y tostas", "sub": "Pescados", "raciones": "(*) 4 (8 tacos o tostas)", "menu": "", "foto": "fotos/taco-atun.jpg", "ingredientes": [{"g": "", "l": ["(*) 8 tortillas de maíz (las amarillas de Mercadona)", "Aceite para freír (solo para la versión tosta)"]}, {"g": "Aguacate", "l": ["(*) 2 aguacates maduros", "(*) Zumo de 1 lima", "Sal"]}, {"g": "Atún marinado", "l": ["(*) 400 g de atún apto para consumir en crudo", "(*) 3 cucharadas de salsa de soja", "(*) 1 cucharada de aceite de sésamo", "(*) Zumo de 1/2 limón", "(*) 1 cucharadita de salsa de pescado"]}, {"g": "Mayonesa sriracha", "l": ["(*) 4 cucharadas de mayonesa", "(*) 1-2 cucharadas de sriracha, al gusto"]}, {"g": "Para terminar", "l": ["Cebolla morada encurtida", "Cilantro fresco"]}], "pasos": [{"g": "", "l": ["Cortar el atún en dados de 1 cm y marinarlo con la soja, el aceite de sésamo, el limón y la salsa de pescado (*) 10-15 min en la nevera. Si pasa mucho más, el ácido empieza a \"cocinarlo\".", "Aplastar el aguacate con la lima y la sal, dejando algo de textura.", "Mezclar la mayonesa con la sriracha y ponerla en un biberón o en una bolsa con la punta cortada.", "Tortillas: para taco, calentarlas en el microondas (*) 20-30 s tapadas con un paño húmedo para que queden blandas. Para tosta, freírlas en aceite caliente hasta que estén crujientes y escurrirlas en papel.", "Montar: base de aguacate, atún escurrido encima, líneas de mayonesa sriracha por encima y terminar con cebolla encurtida y cilantro."]}], "nota": "(*) Si no hay cebolla encurtida hecha: cebolla morada en juliana fina, 30 min en vinagre de manzana con una pizca de sal y de azúcar. El atún tiene que venderse como apto para consumo en crudo (ultracongelado). Sugerencia: añadir al marinado un poco de cebolleta picada y semillas de sésamo tostado, y unas gotas de lima a la mayonesa sriracha. En la versión tosta, un poco de ralladura de lima al final le da frescura.", "tiempo": "(*) 30 min", "dificultad": "Fácil", "alergenos": "Pescado, soja, gluten (soja), sésamo, huevo (mayonesa)", "antes": "La cebolla encurtida y la mayonesa sriracha; el atún, 10-15 min antes", "emplatado": "Base de aguacate, atún, líneas de mayonesa sriracha, cebolla encurtida y cilantro"},
-{"id": "taco-aguja", "titulo": "Taco de aguja marinada con pico de gallo y mango salteado", "tipo": "Tacos y tostas", "sub": "Carnes", "raciones": "(*) 4 (8 tacos)", "menu": "", "foto": "fotos/taco-aguja.jpg", "ingredientes": [{"g": "", "l": ["(*) 8 tortillas de maíz (las amarillas de Mercadona)"]}, {"g": "Carne y marinado", "l": ["(*) 600 g de filetes de aguja de cerdo", "(*) 1 cucharadita de comino molido", "(*) 1 cucharadita de pimentón ahumado", "(*) 1/2 cucharadita de jengibre en polvo", "(*) 1/2 cucharadita de ajo en polvo", "(*) 1/2 cucharadita de orégano seco", "(*) Zumo de 1 lima", "(*) 2 cucharadas de aceite de oliva", "Sal y pimienta"]}, {"g": "Pico de gallo", "l": ["(*) 2 tomates", "(*) 1/2 cebolla morada", "(*) 1/2 guindilla o jalapeño (opcional)", "(*) Un puñado de cilantro", "(*) Zumo de 1/2 lima", "Sal"]}, {"g": "Mango", "l": ["(*) 1 mango maduro"]}], "pasos": [{"g": "", "l": ["Mezclar las especias, la lima, el aceite, la sal y la pimienta y untar bien los filetes. Marinar en la nevera (*) mínimo 30 min, mejor 2 h.", "Pico de gallo: picar en dados pequeños el tomate (sin semillas), la cebolla, la guindilla y el cilantro, y mezclar con la lima y la sal.", "Pelar el mango y cortarlo en dados.", "Hacer la aguja en una sartén muy caliente (*) 3-4 min por cada lado, hasta que esté dorada y hecha. Dejar reposar y cortar en tiras finas.", "Sin limpiar la sartén, saltear el mango a fuego fuerte 1-2 min para que coja los jugos y el marinado que se han quedado pegados.", "Calentar las tortillas en el microondas para que queden blandas (o freírlas si se quiere tosta).", "Montar: carne, pico de gallo y mango salteado por encima."]}], "nota": "Sugerencia: marcar las tortillas un momento en la sartén de la carne para que cojan sabor, y añadir una cucharada de yogur griego o nata agria con lima para equilibrar el picante. Un chorrito de salsa inglesa en el marinado también le va muy bien.", "tiempo": "(*) 45 min, más 30 min-2 h de marinado", "dificultad": "Fácil", "alergenos": "Ninguno de los principales", "antes": "El marinado y el pico de gallo", "emplatado": "Carne en tiras, pico de gallo y mango salteado por encima"},
-{"id": "tacos-carrillera", "titulo": "Tacos de carrillera con cebolla encurtida y menta", "tipo": "Tacos y tostas", "sub": "Carnes", "raciones": "(*) 4 (8 tacos)", "menu": "", "foto": "fotos/tacos-carrillera.jpg", "ingredientes": [{"g": "", "l": ["Carrilleras guisadas que hayan sobrado, con su salsa (ver \"Carrilleras guisadas al vino\" en Segundos)", "(*) 8 tortillas de maíz", "Cebolla morada encurtida", "Menta fresca"]}], "pasos": [{"g": "", "l": ["Desmenuzar las carrilleras y calentarlas en una sartén con un poco de su salsa, hasta que queden jugosas pero no caldosas.", "Calentar las tortillas en el microondas (*) 20-30 s tapadas con un paño húmedo, o en la sartén.", "Montar: carrillera, cebolla encurtida y hojas de menta por encima. La menta corta mejor el sabor intenso de la carrillera que el cilantro."]}], "nota": "(*) Si no hay cebolla encurtida hecha: cebolla morada en juliana fina, 30 min en vinagre de manzana con una pizca de sal y de azúcar. Sugerencia (*): hacerlos al estilo birria. Diluir la salsa sobrante con un poco de caldo hasta tener un consomé ligero y calentarlo. Mojar cada tortilla en la grasa de la superficie del consomé, dorarla en la sartén con la carrillera y un poco de queso para fundir (mozzarella o havarti), y doblarla hasta que quede crujiente. Servir con un cuenco de consomé caliente para mojar, la cebolla encurtida con un poco de zumo de lima y la menta. Si las carrilleras eran de la variante asiática, terminar con cacahuete tostado picado y unas gotas de aceite de chiles.", "tiempo": "(*) 15 min (con las carrilleras ya hechas)", "dificultad": "Fácil", "alergenos": "Sulfitos (vino de las carrilleras)", "antes": "Sí, las carrilleras y la cebolla encurtida", "emplatado": "Carrillera, cebolla encurtida y hojas de menta por encima"},
-{"id": "focaccia-burrata", "titulo": "Focaccia de cherrys con burrata, jamón y pesto", "tipo": "Tacos y tostas", "sub": "Picoteo", "raciones": "(*) 4", "menu": "", "foto": "fotos/focaccia-burrata.jpg", "ingredientes": [{"g": "", "l": ["1 focaccia con tomates cherry (la de Mercadona)", "(*) 1 burrata grande (unos 200-250 g)", "(*) 80-100 g de jamón en lonchas finas", "(*) 3-4 cucharadas de pesto", "(*) Aceite de oliva virgen extra, sal en escamas y pimienta (opcional)"]}], "pasos": [{"g": "", "l": ["(*) Sacar la burrata de la nevera 15-20 min antes.", "(*) Calentar la focaccia en el horno a 180 º unos 5 min para que quede crujiente.", "Poner la burrata encima, abrirla un poco y repartir el jamón alrededor.", "Regar con el pesto y, si se quiere, terminar con un hilo de aceite, sal en escamas y pimienta."]}], "nota": "Sugerencia: unas hojas de rúcula o albahaca fresca, unos pistachos tostados picados y un hilo de miel o de reducción de Módena por encima contrastan muy bien con el jamón y la burrata.", "tiempo": "(*) 15 min", "dificultad": "Fácil", "alergenos": "Gluten, lácteos, frutos de cáscara (pesto)", "antes": "No, mejor al momento", "emplatado": "Focaccia entera en una tabla, burrata en el centro y el jamón alrededor"},
-{"id": "bocata-calamares", "titulo": "Bocata de calamares moderno: bizcocho de tinta al sifón, rabas y dos alioli", "tipo": "Tacos y tostas", "sub": "Pescados", "raciones": "(*) 4", "menu": "", "foto": "fotos/bocata-calamares.jpg", "ingredientes": [{"g": "", "l": ["(*) 400 g de rabas congeladas", "Aceite para freír", "Ralladura de limón"]}, {"g": "Bizcocho de tinta (sifón)", "l": ["(*) 4 huevos", "(*) 60 g de harina", "(*) 40 ml de aceite de oliva suave", "(*) 2 sobres de tinta de calamar (8 g)", "(*) 1 pizca de sal", "(*) 1/2 cucharadita de levadura química (opcional)"]}, {"g": "Alioli", "l": ["(*) 1 huevo", "(*) 1 diente de ajo", "(*) 200 ml de aceite suave", "(*) Unas gotas de limón y sal"]}, {"g": "Alioli de ajo negro", "l": ["(*) 3-4 dientes de ajo negro", "(*) 3-4 cucharadas del alioli anterior"]}], "pasos": [{"g": "", "l": ["Bizcocho: triturar todos los ingredientes, colar la mezcla y meterla en el sifón con 2 cargas. Agitar y dejar reposar en la nevera (*) 1 h.", "Hacer 3-4 cortes en la base de vasos o recipientes de plástico aptos para microondas. Llenarlos con el sifón hasta 1/3.", "Cocer en el microondas a máxima potencia (*) 40-50 s, hasta que suba y esté cuajado. Dejarlo enfriar boca abajo y desmoldar.", "Alioli: triturar el huevo, el ajo, el limón y la sal, y añadir el aceite en hilo hasta emulsionar.", "Alioli de ajo negro: triturar los dientes de ajo negro con parte del alioli hasta que quede fino.", "Freír las rabas según el paquete y escurrirlas en papel.", "Montar: bizcocho cortado o en trozos, rabas encima, líneas de alioli y de alioli de ajo negro alternadas y ralladura de limón por encima."]}], "nota": "Sugerencia (*): abrir el bizcocho en dos como un pan de bao y montarlo como un bocadillo pequeño, con las rabas dentro. Dar a las rabas un rebozado más crujiente pasándolas por harina de arroz o maicena con una pizca de pimentón ahumado antes de freírlas (aunque vengan rebozadas, un toque más ayuda). Sumar un punto ácido con piparras picadas o cebolla morada encurtida y cambiar parte del limón por lima. Para un tercer contraste, una mayonesa de sriracha o de kimchi en lugar del alioli normal, y unas escamas de sal ahumada al final.", "tiempo": "(*) 1 h 30 min (incluye 1 h de reposo del sifón)", "dificultad": "Media", "alergenos": "Gluten, huevo, moluscos", "antes": "El bizcocho y los alioli, unas horas antes; las rabas, al momento", "emplatado": "Bizcocho, rabas encima, líneas alternas de los dos alioli y ralladura de limón"},
-{"id": "flan-queso", "titulo": "Flan de queso y caramelo", "tipo": "Postres", "sub": "Flanes y cremas", "raciones": "unas 10", "menu": "Menú 1", "foto": "fotos/flan-queso.jpg", "ingredientes": [{"g": "", "l": ["1/2 L de leche", "1/2 L de nata líquida para cocinar", "200 g de queso Philadelphia", "200 g de azúcar", "2 sobres de cuajada", "Caramelo líquido o sirope de caramelo"]}], "pasos": [{"g": "", "l": ["Poner todos los ingredientes (salvo el caramelo) en la Thermomix.", "Programar 10 min a 100 º, velocidad 4.", "Poner caramelo al gusto en el fondo de los recipientes.", "Verter la mezcla en los recipientes.", "Dejar reposar en la nevera hasta el día siguiente y servir."]}], "nota": "", "tiempo": "(*) 15 min, más reposo en nevera hasta el día siguiente", "dificultad": "Fácil", "alergenos": "Lácteos", "antes": "Sí, se hace la víspera", "emplatado": "En su propio recipiente o desmoldado"},
-{"id": "tarta-pistacho", "titulo": "Tarta de queso de pistacho", "tipo": "Postres", "sub": "Tartas", "raciones": "(*) 10-12 (molde de 23-24 cm)", "menu": "Menú 2", "foto": "fotos/tarta-pistacho.jpg", "ingredientes": [{"g": "Base", "l": ["150 g de galletas", "80 g de mantequilla"]}, {"g": "Relleno", "l": ["300 ml de nata", "2 vainas de vainilla", "170 g de crema de pistacho", "500 g de queso crema", "250 g de queso mascarpone", "180 g de azúcar moreno", "6 huevos"]}], "pasos": [{"g": "", "l": ["Base: (*) triturar las galletas, mezclarlas con la mantequilla fundida y presionarlas en el fondo del molde forrado con papel de horno.", "Precalentar el horno a 180 º.", "(*) Calentar la nata con las vainas abiertas sin que llegue a hervir, dejar infusionar tapada 15 min y colar.", "Mezclar la nata con el resto de ingredientes del relleno en la batidora. Verter sobre la base y dar unos golpes al molde para quitar las burbujas.", "Hornear 45 min a 180 º.", "Reposar 1 h a temperatura ambiente y luego mínimo 4 h en la nevera."]}], "nota": "", "tiempo": "(*) 1 h 15 min, más 5 h de reposo", "dificultad": "Media", "alergenos": "Lácteos, huevo, gluten, frutos de cáscara (pistacho)", "antes": "Sí, mejor el día antes", "emplatado": "(*) Porción fría con pistacho picado por encima"},
-{"id": "patata-falsa", "titulo": "Patata falsa de tarta de queso y caramelo salado", "tipo": "Postres", "sub": "Mousses", "raciones": "7 patatas", "menu": "Menú 3", "foto": "fotos/patata-falsa.jpg", "ingredientes": [{"g": "Mousse de tarta de queso", "l": ["400 g de queso crema tipo Philadelphia", "250 g de mascarpone", "300 ml de nata para montar (35 % MG)", "100 g de azúcar", "1 cucharadita y media de vainilla", "Ralladura de medio limón", "8 hojas de gelatina (unos 14-16 g)"]}, {"g": "Corazón de caramelo salado", "l": ["100 g de azúcar", "35 g de agua", "40 g de mantequilla", "80 g de nata", "2 g de sal"]}, {"g": "Piel de patata", "l": ["4 cucharadas de cacao puro", "4 cucharadas de galletas Digestive trituradas muy finas", "1 cucharada de azúcar moreno"]}, {"g": "Emplatado", "l": ["10-12 galletas Oreo sin relleno", "Helado de vainilla"]}], "pasos": [{"g": "Caramelo", "l": ["Poner el azúcar y el agua en un cazo y calentar a fuego medio-alto hasta que tenga color ámbar.", "Añadir la mantequilla y mezclar.", "Incorporar poco a poco la nata caliente y añadir la sal.", "Cocinar 1-2 min hasta tener una textura de toffee espeso.", "Dejar enfriar, repartir en 7 huecos de una cubitera y congelar al menos 1-2 h."]}, {"g": "Mousse", "l": ["Hidratar las 8 hojas de gelatina en agua fría 10 min.", "Batir el queso crema, el mascarpone, el azúcar, la vainilla y la ralladura de limón hasta tener una crema lisa.", "Calentar 60 ml de los 300 ml de nata. Escurrir bien la gelatina y disolverla en esa nata caliente.", "Mezclar primero un par de cucharadas de la crema de queso con esa nata y luego incorporarla poco a poco al resto de la crema, batiendo suavemente.", "Montar los 240 ml de nata restantes hasta que esté semimontada, con picos suaves.", "Incorporar la nata a la crema de queso en tres tandas, con movimientos envolventes."]}, {"g": "Dar forma a las patatas", "l": ["Meter la mousse en la nevera 30-45 min, hasta que tenga consistencia de yogur griego espeso.", "Extender un trozo de film transparente y poner una cantidad generosa de mousse en el centro.", "Colocar un cubito de caramelo congelado y cubrir con más mousse.", "Cerrar el film y moldear con las manos hasta tener una forma ovalada e irregular.", "Repetir con las siete unidades.", "Congelar al menos 6 h, mejor toda la noche."]}, {"g": "Piel", "l": ["Mezclar el cacao, la galleta Digestive y el azúcar moreno. Buscar una mezcla marrón irregular, no un polvo uniforme.", "Sacar las patatas congeladas y retirar el film.", "Si están demasiado lisas, hacer pequeñas hendiduras con un palillo.", "Pincelar ligeramente la superficie con agua para que se adhiera, sin empaparla.", "Rebozar en la mezcla de cacao y galleta, presionando suavemente. Repetir donde falte cobertura."]}, {"g": "Descongelación", "l": ["Colocar las patatas ya cubiertas sobre papel de horno en una bandeja.", "Pasarlas a la nevera unas 5-6 h antes de servir.", "No cubrirlas con film tocando la superficie; se puede usar un recipiente grande con tapa para protegerlas de olores."]}], "nota": "Importante: que la gelatina no entre en contacto directo con una mezcla muy fría, porque puede formar grumos. El caramelo debe quedar completamente rodeado de mousse, sin acercarse demasiado a la superficie. Así la mousse recupera su textura cremosa y el caramelo queda untuoso.", "tiempo": "(*) 1 h 30 min, más 1 noche de congelado y 5-6 h de nevera", "dificultad": "Alta", "alergenos": "Lácteos, gluten", "antes": "Sí, hay que empezarla al menos el día antes", "emplatado": "(*) Cada patata sobre tierra de Oreo con una bola de helado de vainilla"}
+ {
+  "id": "crema-espinacas",
+  "titulo": "Crema de espinacas con crujiente de queso y setas tostadas",
+  "tipo": "Entrantes",
+  "sub": "Cremas y purés",
+  "raciones": "4",
+  "menu": "Menú 1",
+  "foto": "fotos/crema-espinacas.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "1½ cebollas",
+     "1 calabacín grande",
+     "1 puerro (o 2 ramas)",
+     "250 g de espinacas",
+     "700 ml de leche",
+     "1 cucharada de miso",
+     "Albahaca y cebollino, al gusto",
+     "Mantequilla y aceite",
+     "Sal y pimienta",
+     "Setas de cardo",
+     "Queso cheddar curado para rallar",
+     "Nata de cocinar, para presentar"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Caramelizar la cebolla con mantequilla y aceite.",
+     "Añadir el puerro y el calabacín y cocinarlos con la cebolla.",
+     "Pasar las verduras al triturador con las espinacas, la albahaca, el cebollino, el miso y la leche.",
+     "Triturar unos 35 min a 90 º.",
+     "Añadir mantequilla, sal y pimienta y triturar 4 min a velocidad máxima.",
+     "Setas: dorarlas con aceite y mantequilla, aplastándolas por ambos lados.",
+     "Crujiente: rallar el queso sobre la sartén caliente hasta que se dore y se pueda despegar.",
+     "Emplatar con un hilo de nata por encima."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 1 h 15 min",
+  "dificultad": "Fácil",
+  "alergenos": "Lácteos, soja (miso)",
+  "antes": "Sí, la crema el día antes; las setas y el crujiente, al momento",
+  "emplatado": "Crema en plato hondo con las setas y el crujiente de queso encima y un hilo de nata"
+ },
+ {
+  "id": "ceviche-vieiras",
+  "titulo": "Ceviche de vieiras en su concha al estilo costa de Acapulco",
+  "tipo": "Entrantes",
+  "sub": "Pescados y mariscos",
+  "raciones": "4",
+  "menu": "Menú 2",
+  "foto": "fotos/ceviche-vieiras.jpg",
+  "ingredientes": [
+   {
+    "g": "Leche de tigre",
+    "l": [
+     "80 g de zumo de lima",
+     "80 g de caldo de pescado",
+     "40 g de cebolla blanca dulce",
+     "40 g de apio",
+     "1 diente de ajo pequeño",
+     "8 g de jengibre",
+     "2 ramitas de cilantro",
+     "1 cucharadita de sal",
+     "1 cucharadita de azúcar"
+    ]
+   },
+   {
+    "g": "Ceviche",
+    "l": [
+     "12 vieiras",
+     "200 g de leche de tigre",
+     "200 g de zumo de tomate",
+     "80 g de zumo de naranja",
+     "1 cucharada de kétchup",
+     "Sal al gusto"
+    ]
+   },
+   {
+    "g": "Decoración",
+    "l": [
+     "Cebolla",
+     "Aguacate (más aceite, sal y lima para el puré)",
+     "Tomates cherry",
+     "Cilantro"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Triturar la leche de tigre, pasarla por un colador fino y reservar.",
+     "Añadir el resto de líquidos del ceviche y meter en el frigorífico.",
+     "Marinar las vieiras en el líquido 15 min.",
+     "Cortar la cebolla muy fina y los cherry en cuartos. Hacer un puré con el aguacate, aceite, sal y lima y meterlo en una manga.",
+     "Sopletear las vieiras y ponerlas sobre la concha. Añadir el líquido, el cherry, la cebolla, el aguacate y el cilantro."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 40 min",
+  "dificultad": "Media",
+  "alergenos": "Moluscos, pescado (caldo), apio",
+  "antes": "La leche de tigre, unas horas antes; las vieiras se marinan justo antes de servir",
+  "emplatado": "Cada vieira en su concha con el líquido, el cherry, la cebolla, puntos de aguacate y cilantro"
+ },
+ {
+  "id": "puerro-braseado",
+  "titulo": "Puerro braseado con crema de coliflor asada y chimichurri de avellanas",
+  "tipo": "Entrantes",
+  "sub": "Verduras",
+  "raciones": "4",
+  "menu": "",
+  "foto": "fotos/puerro-braseado.jpg",
+  "ingredientes": [
+   {
+    "g": "Puerro",
+    "l": [
+     "2 puerros grandes (parte blanca y verde claro)",
+     "30 g de mantequilla",
+     "1 cucharada de aceite",
+     "100 ml de agua"
+    ]
+   },
+   {
+    "g": "Crema de coliflor",
+    "l": [
+     "1 coliflor mediana (unos 700 g)",
+     "30 g de mantequilla",
+     "150-200 ml de leche",
+     "Aceite, sal, pimienta y una pizca de nuez moscada",
+     "Opcional: una pizca muy pequeña de pimentón ahumado"
+    ]
+   },
+   {
+    "g": "Chimichurri de avellanas",
+    "l": [
+     "1 manojo de perejil (unos 30 g)",
+     "1 diente de ajo",
+     "1 cucharadita de orégano seco",
+     "40 g de avellanas tostadas",
+     "80 ml de aceite de oliva",
+     "1 cucharada de vinagre de vino",
+     "Una pizca de guindilla y sal"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cortar la coliflor en ramilletes, regar con aceite y sal y asar a 200 º unos 25-30 min, hasta que esté tierna y con bordes dorados.",
+     "Chimichurri: picar muy fino el perejil y el ajo, picar las avellanas en trozos pequeños y mezclar todo con el orégano, el aceite, el vinagre, la guindilla y la sal. Reposar mínimo 30 min.",
+     "Triturar la coliflor caliente con la mantequilla, añadiendo la leche poco a poco hasta tener una crema fina. Ajustar de sal, pimienta y nuez moscada.",
+     "Cortar los puerros en trozos de 12 cm y abrirlos por la mitad a lo largo.",
+     "En una sartén con tapa poner la mantequilla, el aceite y el agua, y colocar los puerros con la cara cortada hacia abajo. Tapar y dejar a fuego suave 15-20 min, hasta que estén tiernos.",
+     "Destapar, subir el fuego, dejar que se evapore el agua y tostar la cara cortada hasta que quede bien dorada, casi quemada.",
+     "Emplatar: base de crema, 2 mitades de puerro con la cara tostada hacia arriba y chimichurri por encima."
+    ]
+   }
+  ],
+  "nota": "La crema y el chimichurri se pueden hacer antes.",
+  "tiempo": "(*) 1 h",
+  "dificultad": "Media",
+  "alergenos": "Lácteos, frutos de cáscara (avellana), sulfitos (vinagre)",
+  "antes": "Sí, la crema y el chimichurri",
+  "emplatado": "Base de crema, 2 mitades de puerro con la cara tostada hacia arriba y chimichurri por encima"
+ },
+ {
+  "id": "donut-tortilla",
+  "titulo": "Donut de tortilla de patata con glaseado de yema curada en soja y parmesano",
+  "tipo": "Entrantes",
+  "sub": "Patatas y huevos",
+  "raciones": "(*) 4",
+  "menu": "Menú 3",
+  "foto": "fotos/donut-tortilla.jpg",
+  "ingredientes": [
+   {
+    "g": "Donuts de tortilla",
+    "l": [
+     "500 g de patatas",
+     "4 huevos",
+     "1/2 cebolla (opcional)",
+     "Aceite de oliva",
+     "Sal",
+     "Aceite para freír"
+    ]
+   },
+   {
+    "g": "Tempura",
+    "l": [
+     "100 g de harina",
+     "50 g de maicena",
+     "150 ml de agua con gas muy fría",
+     "Una pizca de sal"
+    ]
+   },
+   {
+    "g": "Yema curada en soja",
+    "l": [
+     "2 yemas de huevo",
+     "Salsa de soja suficiente para cubrirlas"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "30-40 g de parmesano"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Tortilla",
+    "l": [
+     "Pelar las patatas y cortarlas en láminas finas o dados pequeños.",
+     "Pochar las patatas en abundante aceite a fuego medio-bajo unos 20-25 min, hasta que estén tiernas. Si se usa cebolla, incorporarla durante el pochado.",
+     "Escurrir bien las patatas.",
+     "Batir los huevos con sal y mezclar con las patatas.",
+     "Verter la mezcla en moldes de silicona con forma de donut.",
+     "Congelar hasta que estén completamente sólidos."
+    ]
+   },
+   {
+    "g": "Yemas curadas",
+    "l": [
+     "Separar con cuidado las yemas de las claras.",
+     "Ponerlas en un recipiente pequeño y cubrirlas con salsa de soja.",
+     "Dejarlas en la nevera unos 30-45 min.",
+     "Retirarlas con cuidado y escurrirlas.",
+     "Triturarlas o pasarlas por un colador para conseguir una textura cremosa que se pueda extender sobre los donuts."
+    ]
+   },
+   {
+    "g": "Freír los donuts",
+    "l": [
+     "Mezclar la harina, la maicena, la sal y el agua con gas muy fría. No batir demasiado: debe quedar una tempura ligera.",
+     "Desmoldar los donuts todavía congelados.",
+     "Pasarlos por la tempura, cubriéndolos por completo.",
+     "Freírlos en aceite caliente hasta que estén dorados y el centro esté completamente cocinado.",
+     "Probar uno primero: al salir del congelador, el exterior puede dorarse antes de que el interior se cocine. No servirlos si el centro sigue frío o poco hecho."
+    ]
+   },
+   {
+    "g": "Emplatado",
+    "l": [
+     "Colocar el donut en el plato.",
+     "Extender una pequeña cantidad de glaseado de yema por encima.",
+     "Terminar con parmesano recién rallado."
+    ]
+   }
+  ],
+  "nota": "Importante: usar huevos pasteurizados y mantener las yemas refrigeradas. La curación en soja no garantiza que el huevo sea seguro para consumir crudo.",
+  "tiempo": "(*) 1 h 15 min, más mínimo 4 h de congelado",
+  "dificultad": "Alta",
+  "alergenos": "Huevo, gluten, soja, lácteos",
+  "antes": "Sí, los donuts congelados con días de antelación; las yemas, 30-45 min antes",
+  "emplatado": "Donut en el centro del plato, glaseado de yema por encima y parmesano recién rallado"
+ },
+ {
+  "id": "tartar-salmon",
+  "titulo": "Tartar de salmón y aguacate sobre obleas de arroz sufladas",
+  "tipo": "Entrantes",
+  "sub": "Pescados y mariscos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/tartar-salmon.jpg",
+  "ingredientes": [
+   {
+    "g": "Tartar",
+    "l": [
+     "(*) 400 g de salmón ahumado en dados (el de Mercadona)",
+     "(*) 1 aguacate maduro",
+     "(*) 1/2 cebolleta o cebolla morada",
+     "(*) Zumo de 1 lima (o de limón)",
+     "Cilantro fresco picado"
+    ]
+   },
+   {
+    "g": "Aliño",
+    "l": [
+     "(*) 1 yema de huevo pasteurizado",
+     "(*) 3 cucharadas de aceite de oliva suave o de girasol",
+     "(*) 2 cucharadas de salsa de soja",
+     "(*) 1 cucharadita de aceite de sésamo",
+     "(*) 1/2 cucharadita de salsa de pescado (opcional)",
+     "(*) Unas gotas de salsa inglesa"
+    ]
+   },
+   {
+    "g": "Base",
+    "l": [
+     "(*) 4-6 obleas de papel de arroz",
+     "Aceite para freír"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Si los dados de salmón son grandes, cortarlos algo más pequeños. Guardarlo en la nevera hasta el final.",
+     "Picar la cebolla muy fina y cortar el aguacate en dados. Regar el aguacate con un poco de la lima para que no se oxide.",
+     "Aliño: batir la yema e ir añadiendo el aceite en hilo hasta que emulsione un poco. Añadir la soja, el aceite de sésamo, la salsa de pescado y la salsa inglesa.",
+     "Obleas: partirlas en trozos y freírlas unos segundos en aceite muy caliente (*) (unos 180 º), hasta que se suflen. Escurrir en papel.",
+     "Justo antes de servir, mezclar el salmón con la cebolla, el aguacate, el cilantro, el resto de la lima y el aliño.",
+     "Servir el tartar sobre las obleas recién fritas para que no se ablanden."
+    ]
+   }
+  ],
+  "nota": "El salmón ahumado ya está listo para comer, así que no hace falta congelarlo. Usar huevo pasteurizado para la yema. Como el ahumado ya es salado, probar antes de echar toda la soja. Sugerencia: para no repetir con el taco de atún, mejor que mayonesa sriracha, una cucharada de yogur griego con lima y eneldo por encima, o una punta de wasabi en el aliño. Unas semillas de sésamo tostado y un poco de jengibre fresco rallado le dan frescura.",
+  "tiempo": "(*) 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Pescado, huevo, soja, gluten (soja), sésamo",
+  "antes": "El aliño y las verduras cortadas, unas horas antes; las obleas y la mezcla, al momento",
+  "emplatado": "El tartar sobre las obleas recién fritas, para que no se ablanden"
+ },
+ {
+  "id": "coliflor-gochujang",
+  "titulo": "Coliflor frita glaseada con gochujang y miel",
+  "tipo": "Entrantes",
+  "sub": "Verduras",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/coliflor-gochujang.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 1 coliflor mediana",
+     "Aceite para freír",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Rebozado",
+    "l": [
+     "(*) 80 g de maicena",
+     "(*) 40 g de harina",
+     "(*) 120 ml de agua con gas muy fría",
+     "(*) Una pizca de sal y de ajo en polvo"
+    ]
+   },
+   {
+    "g": "Salsa",
+    "l": [
+     "(*) 2 cucharadas de gochujang",
+     "(*) 2 cucharadas de salsa de soja",
+     "(*) 2 cucharadas de miel",
+     "(*) 1 cucharadita de salsa inglesa (opcional)",
+     "(*) 1 diente de ajo rallado",
+     "(*) 1 cucharada de vinagre de arroz o zumo de lima"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "Sésamo tostado",
+     "(*) Cebolleta en rodajas finas"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cortar la coliflor en ramilletes medianos, secarlos bien y salarlos.",
+     "Mezclar la maicena, la harina, la sal, el ajo en polvo y el agua con gas hasta tener una masa ligera.",
+     "Rebozar los ramilletes y freírlos en tandas en aceite a (*) 175 º unos 4-5 min, hasta que estén dorados y crujientes. Escurrir en papel.",
+     "(*) Para que queden más crujientes, freírlos una segunda vez 1-2 min a fuego más fuerte.",
+     "En una sartén grande, calentar todos los ingredientes de la salsa a fuego medio hasta que burbujee y espese un poco.",
+     "Apagar el fuego, añadir la coliflor y mezclar rápido para que se glasee sin perder el crujiente. Servir enseguida con sésamo y cebolleta."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: el doble fritado es lo que le da el crujiente del pollo frito coreano. Un poco de jengibre rallado en la salsa y una salsa de yogur con lima al lado para mojar equilibran el picante.",
+  "tiempo": "(*) 45 min",
+  "dificultad": "Media",
+  "alergenos": "Gluten, soja, sésamo, pescado (salsa inglesa)",
+  "antes": "La salsa; la coliflor se fríe y glasea al momento",
+  "emplatado": "En fuente, con sésamo y cebolleta por encima, y servir enseguida"
+ },
+ {
+  "id": "raviolis-pollo-asado",
+  "titulo": "Raviolis de papel de arroz con pollo asado y su jugo",
+  "tipo": "Entrantes",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/raviolis-pollo-asado.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "1 pollo asado de Mercadona, con su jugo",
+     "(*) 16 obleas de papel de arroz"
+    ]
+   },
+   {
+    "g": "Para la salsa",
+    "l": [
+     "El jugo del pollo asado",
+     "(*) 200 ml de caldo de pollo, para tener más cantidad",
+     "(*) 1 cucharadita de maicena disuelta en un poco de agua fría (opcional, para ligar)",
+     "Sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Deshuesar el pollo asado, quitar la piel y desmenuzar la carne. Colar el jugo de la bandeja y reservarlo.",
+     "Salsa: poner el jugo en un cazo con el caldo y reducir (*) a la mitad. Si se quiere más espesa, ligar con la maicena. Probar de sal.",
+     "Mezclar el pollo desmenuzado con (*) 2-3 cucharadas de la salsa para que quede jugoso.",
+     "Humedecer cada oblea unos segundos en agua templada, ponerla sobre un paño, colocar una cucharada de relleno en el centro y cerrarla como un ravioli o un rollito.",
+     "Servir los raviolis en un plato hondo y bañarlos con la salsa caliente."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): convertirlo en una especie de gyoza de pollo asado. Al relleno, añadir cebolleta, un trozo de jengibre rallado y unas setas shiitake o champiñones salteados con soja, y picar la piel del pollo y tostarla en la sartén hasta que quede crujiente. Dorar los raviolis por la base en una sartén con un poco de aceite antes de servir. A la salsa, añadir 1 cucharada de soja, 1 de mirin o miel y un chorrito de vinagre de arroz, y terminarla fuera del fuego con una nuez de mantequilla para darle brillo. Servir los raviolis sobre la salsa, no cubiertos, para que no pierdan lo crujiente, con la piel crujiente, cebolleta, sésamo y unas gotas de aceite de chiles por encima.",
+  "tiempo": "(*) 40 min",
+  "dificultad": "Fácil",
+  "alergenos": "Revisar el caldo (puede llevar apio)",
+  "antes": "Sí, el relleno y la salsa",
+  "emplatado": "En plato hondo, bañados con la salsa caliente"
+ },
+ {
+  "id": "cogollos-cesar",
+  "titulo": "Cogollos a la sartén con salsa César y crujiente de guanciale",
+  "tipo": "Entrantes",
+  "sub": "Verduras",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/cogollos-cesar.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 4 cogollos",
+     "(*) 80 g de guanciale, bacon o jamón en taquitos",
+     "Parmesano en lascas o rallado",
+     "Aceite de oliva"
+    ]
+   },
+   {
+    "g": "Salsa César casera",
+    "l": [
+     "(*) 1 yema de huevo",
+     "(*) 3 filetes de anchoa",
+     "(*) 1 diente de ajo pequeño",
+     "(*) 1 cucharadita de mostaza de Dijon",
+     "(*) Zumo de 1/2 limón",
+     "(*) Unas gotas de salsa inglesa",
+     "(*) 150 ml de aceite suave (girasol o mezcla con oliva)",
+     "(*) 30 g de parmesano rallado",
+     "Sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Salsa: triturar la yema, las anchoas, el ajo, la mostaza, el limón y la salsa inglesa. Añadir el aceite en hilo sin dejar de batir hasta emulsionar. Mezclar con el parmesano y ajustar de sal, pimienta y limón. Si queda muy espesa, aligerar con una cucharada de agua.",
+     "Dorar el guanciale (o el bacon o jamón) en una sartén sin aceite hasta que quede crujiente. Escurrirlo en papel.",
+     "Partir los cogollos por la mitad a lo largo, pincelar el corte con aceite y marcarlos boca abajo en una sartén muy caliente (*) 1-2 min, hasta que se tuesten por fuera pero sigan crujientes por dentro.",
+     "Emplatar los cogollos con el corte hacia arriba, napar con la salsa César y terminar con el crujiente y el parmesano."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): marcar los cogollos en la grasa que suelta el guanciale para que cojan su sabor, y tostar en esa misma grasa 3-4 cucharadas de panko con ralladura de limón para sumar un segundo crujiente. Para darle un giro asiático a la salsa: cambiar parte de la anchoa por 1 cucharadita de miso blanco y unas gotas de salsa de pescado, y el limón por lima. Terminar con pimienta negra recién molida, unas gotas de aceite de chiles y, si se quiere un toque de restaurante, yema curada en soja rallada por encima (yema 24 h cubierta de soja y azúcar a partes iguales en la nevera).",
+  "tiempo": "(*) 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Huevo, pescado (anchoa), mostaza, lácteos",
+  "antes": "La salsa César y el crujiente, unas horas antes",
+  "emplatado": "Cogollos con el corte hacia arriba, salsa César, crujiente y parmesano"
+ },
+ {
+  "id": "ensaladilla-guanciale",
+  "titulo": "Ensaladilla de guanciale con yema curada en soja",
+  "tipo": "Entrantes",
+  "sub": "Patatas y huevos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/ensaladilla-guanciale.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 600 g de patata",
+     "(*) 2 zanahorias",
+     "(*) 150 g de guanciale",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Mayonesa de guanciale",
+    "l": [
+     "(*) 1 huevo",
+     "(*) 60 ml de la grasa del guanciale, templada (líquida, no caliente)",
+     "(*) 140 ml de aceite de girasol",
+     "(*) Unas gotas de limón o vinagre"
+    ]
+   },
+   {
+    "g": "Yema curada en soja",
+    "l": [
+     "(*) 2 yemas de huevo",
+     "(*) Salsa de soja y azúcar a partes iguales, para cubrirlas"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Yema curada (con unas horas de antelación): cubrir las yemas con la mezcla de soja y azúcar y dejarlas en la nevera (*) 4-6 h, hasta que estén firmes por fuera pero cremosas por dentro.",
+     "Cortar el guanciale en tiras y dorarlo a fuego medio-bajo hasta que suelte la grasa y quede muy crujiente. Escurrirlo, colar la grasa y dejarla templar. Picar el guanciale muy fino.",
+     "Cocer las patatas con piel y las zanahorias en agua con sal hasta que estén tiernas. Pelarlas y cortarlas en dados pequeños.",
+     "Mayonesa: batir el huevo con el limón y una pizca de sal, y añadir en hilo la grasa del guanciale mezclada con el girasol hasta emulsionar.",
+     "Mezclar la patata y la zanahoria templadas con la mayonesa.",
+     "Emplatar, cubrir con el guanciale picado y pintar por encima unas líneas con la yema curada."
+    ]
+   }
+  ],
+  "nota": "(*) La mayonesa de guanciale endurece en la nevera porque la grasa cuaja: sacarla un rato antes de servir. Sugerencia (*): para el punto ácido que equilibra tanta grasa, añadir a la ensaladilla pepinillos o cebolleta encurtida muy picados y cambiar el limón de la mayonesa por vinagre de arroz con 1 cucharadita de mostaza. Chafar parte de la patata en lugar de cortarla toda en dados, para que quede más cremosa. Terminar con cebollino picado, unas gotas de aceite de chiles o shichimi y, si se quiere un toque ahumado y umami, unas escamas de bonito seco (katsuobushi) o huevas de trucha por encima.",
+  "tiempo": "(*) 1 h, más 4-6 h de curado de la yema",
+  "dificultad": "Media",
+  "alergenos": "Huevo, soja, gluten (soja)",
+  "antes": "Sí, la yema curada, las verduras cocidas y la mayonesa",
+  "emplatado": "Ensaladilla con el guanciale picado por encima y líneas de yema curada"
+ },
+ {
+  "id": "solomillo",
+  "titulo": "Solomillo de ternera con salsa de portobello sobre parmentier de patatas y espárragos trigueros",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "4",
+  "menu": "Menú 1",
+  "foto": "fotos/solomillo.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "500 g de solomillo de ternera",
+     "200 g de champiñones portobello",
+     "1 cebolla",
+     "300 g de patatas",
+     "50 g de mantequilla (más un poco para el solomillo y las setas)",
+     "100 ml de leche (más la necesaria para la salsa)",
+     "Unas ramas de tomillo",
+     "3 dientes de ajo",
+     "(*) 1 manojo de espárragos trigueros",
+     "Aceite, sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cocer las patatas con piel unos 30 min, hasta que el tenedor las atraviese bien.",
+     "Caramelizar la cebolla en la sartén con mantequilla y aceite.",
+     "Pelar las patatas y triturarlas. Aún calientes, añadir la mantequilla para que se derrita con el calor, luego la leche hasta la textura deseada, y salpimentar.",
+     "Sacar la cebolla y tostar los portobello con mantequilla y aceite. Cuando estén dorados, triturarlos con la cebolla y leche hasta tener buena textura de salsa.",
+     "Limpiar el solomillo y atemperarlo 1 h. Marcarlo por todas las caras en la sartén con aceite hasta que esté bien dorado. Terminar con el tomillo, unos dados de mantequilla y el ajo hasta que el centro llegue a 40 º (o un pelín más).",
+     "Cocer los espárragos trigueros 2 min en agua hirviendo."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 1 h 30 min (incluye 1 h de atemperar la carne)",
+  "dificultad": "Media",
+  "alergenos": "Lácteos",
+  "antes": "El parmentier y la salsa, para recalentar; la carne, al momento",
+  "emplatado": "Parmentier de base, solomillo en medallones, salsa de portobello y trigueros al lado"
+ },
+ {
+  "id": "carrilleras",
+  "titulo": "Lingote de carrilleras con su demi-glace y crema de avellanas",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "Menú 2",
+  "foto": "fotos/carrilleras.jpg",
+  "ingredientes": [
+   {
+    "g": "Caldo de carne casero (sale (*) 1 L aprox.)",
+    "l": [
+     "1/2 puerro",
+     "1 cebolla roja",
+     "2 tomates",
+     "2 zanahorias",
+     "500 g de morcillo",
+     "300 g de huesos de caña",
+     "300 g de huesos de rodilla",
+     "1 cabeza de ajos",
+     "100 g de setas shiitake",
+     "(*) 200 ml de vino tinto",
+     "2 cucharaditas de tomate concentrado",
+     "2 L de agua"
+    ]
+   },
+   {
+    "g": "Carrilleras",
+    "l": [
+     "(*) 1 kg de carrilleras de cerdo ibérico (unas 8 piezas)",
+     "(*) 1 cebolla",
+     "(*) 1 zanahoria",
+     "(*) 1 tomate",
+     "(*) 250 ml de vino tinto",
+     "(*) 750 ml de caldo casero, o lo justo para cubrir",
+     "(*) 1 cucharada de tomate concentrado",
+     "(*) 1 cucharadita de maicena, para espesar",
+     "Aceite, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Crema de avellanas",
+    "l": [
+     "(*) 150 g de avellanas tostadas y peladas",
+     "(*) 120 ml de agua caliente (ajustar a la textura)",
+     "(*) 40 g de mantequilla (para la noisette)",
+     "(*) 1 cucharada de miel (unos 15 g)",
+     "(*) Una pizca de sal"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Caldo (se puede hacer el día antes)",
+    "l": [
+     "Tostar en el horno a 220 º las verduras en trozos grandes y los huesos. Desglasar la bandeja con agua.",
+     "Cortar el morcillo en trozos más pequeños, marcarlo y retirar el exceso de grasa.",
+     "Juntarlo todo con el vino y el tomate concentrado, cubrir con el agua, desespumar al hervir y cocer 4 h.",
+     "Colar y enfriar en la nevera para retirar la grasa con más comodidad."
+    ]
+   },
+   {
+    "g": "Carrilleras",
+    "l": [
+     "Marcar las carrilleras. Pochar las verduras en la misma olla, añadir el vino y reducir. Cubrir con caldo y cocer 1 h en la olla exprés.",
+     "Desmenuzar las carrilleras con parte del caldo de cocción, enrollarlas en film transparente formando un rollo, pincharlo y congelar.",
+     "Cortar el rollo (sin el film) en lingotes, marcarlos en la sartén y meterlos al horno a 180 º unos 10-15 min."
+    ]
+   },
+   {
+    "g": "Demi-glace",
+    "l": [
+     "Colar el caldo de cocción sin las verduras y reducirlo hasta el sabor deseado. Espesar con la maicena disuelta en un poco de agua fría."
+    ]
+   },
+   {
+    "g": "Crema de avellanas",
+    "l": [
+     "(*) Si las avellanas son crudas, tostarlas 10 min a 160 º y frotarlas con un paño para quitar la piel.",
+     "(*) Mantequilla noisette: fundir la mantequilla a fuego medio hasta que se dore y huela a avellana tostada. Retirar enseguida.",
+     "(*) Triturar las avellanas con el agua caliente, la noisette, la miel y la sal hasta tener una crema fina. Añadir más agua si queda espesa y pasarla por un colador si se quiere más lisa."
+    ]
+   }
+  ],
+  "nota": "Sin caldo casero: agua con pimentón, tomate concentrado y setas shiitake o champiñones. Si las carrilleras son de ternera, 2 piezas (unos 1,2 kg) dan para 4.",
+  "tiempo": "(*) 2 días (caldo 4 h, carrilleras 1 h y congelado)",
+  "dificultad": "Alta",
+  "alergenos": "Lácteos, frutos de cáscara (avellana), sulfitos (vino)",
+  "antes": "Sí, el caldo y el rollo de carrilleras, con días de antelación",
+  "emplatado": "(*) Lingote en el centro, demi-glace por encima y crema de avellanas al lado"
+ },
+ {
+  "id": "canelon-buey-mar",
+  "titulo": "Canelón de buey de mar glaseado con mayonesa de lima y eneldo y crujiente de brioche",
+  "tipo": "Principales",
+  "sub": "Pescados y mariscos",
+  "raciones": "4 (3 canelones por persona)",
+  "menu": "",
+  "foto": "fotos/canelon-buey-mar.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "2 bueyes de mar de 1 kg aprox. (o uno grande de 1,5 kg)",
+     "12 placas de canelón"
+    ]
+   },
+   {
+    "g": "Caldo y glaseado",
+    "l": [
+     "Las cáscaras y patas de los bueyes",
+     "1/2 cebolla",
+     "1/2 puerro",
+     "1 zanahoria",
+     "1 cucharadita de tomate concentrado",
+     "Un chorrito de brandy",
+     "750 ml de fumet",
+     "30 g de mantequilla fría"
+    ]
+   },
+   {
+    "g": "Relleno",
+    "l": [
+     "2 cucharadas de mascarpone",
+     "Cebollino picado",
+     "Sal y pimienta"
+    ]
+   },
+   {
+    "g": "Mayonesa de lima y eneldo",
+    "l": [
+     "1 huevo",
+     "200 ml de aceite de girasol",
+     "1 cucharadita de mostaza Dijon",
+     "1 cucharadita de miel",
+     "Ralladura de 1 lima",
+     "1 cucharada de zumo de lima",
+     "1 cucharada de eneldo fresco picado",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Crujiente de brioche",
+    "l": [
+     "2 rebanadas de brioche (unos 80 g)",
+     "30 g de mantequilla",
+     "Sal y ralladura de lima"
+    ]
+   },
+   {
+    "g": "Decoración",
+    "l": [
+     "1 manzana verde (Granny Smith)",
+     "Cebollino y unas puntas de eneldo"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cocer los bueyes en agua con sal (35 g por litro) unos 15 min desde que rompa a hervir y pasarlos a agua con hielo.",
+     "Sacar la carne blanca de patas y cuerpo y reservar aparte la carne marrón del caparazón.",
+     "Trocear las cáscaras y tostarlas en una olla con aceite junto con la cebolla, el puerro y la zanahoria. Añadir el tomate concentrado, flambear con el brandy y cubrir con el fumet.",
+     "Cocer 25 min, colar apretando bien y reducir hasta unos 200 ml.",
+     "Separar 4 cucharadas de reducción para el relleno. Reducir el resto a la mitad y reservar para el glaseado.",
+     "Mezclar la carne blanca y la marrón con las 4 cucharadas de reducción, el mascarpone y el cebollino. Aplastar con tenedor hasta que quede casi una pasta, con alguna hebra. Salpimentar.",
+     "Mayonesa: batir el huevo con la mostaza, la miel y la sal y añadir el aceite en hilo hasta emulsionar. Añadir el zumo de lima y el eneldo. Reservar en manga o biberón en la nevera y añadir la ralladura justo antes de servir.",
+     "Crujiente: desmigar el brioche y tostarlo en sartén con la mantequilla a fuego medio hasta que esté dorado. Escurrir en papel y añadir sal y ralladura de lima.",
+     "Cortar la manzana en bastoncitos muy finos con unas gotas de lima para que no se oxide.",
+     "Cocer las placas según el envase, rellenarlas y enrollarlas.",
+     "Calentar la reducción del glaseado y, fuera del fuego, añadir la mantequilla fría en dados moviendo hasta que brille.",
+     "Pintar los canelones con el glaseado y hornear a 180 º unos 8-10 min.",
+     "Emplatar 3 canelones, pintarlos otra vez, poner un hilo de mayonesa fría por encima y terminar con el crujiente, la manzana, el cebollino y el eneldo."
+    ]
+   }
+  ],
+  "nota": "El caldo y el relleno se pueden hacer el día antes. El crujiente, unas horas antes en un tarro cerrado.",
+  "tiempo": "(*) 2 h 30 min",
+  "dificultad": "Alta",
+  "alergenos": "Crustáceos, pescado (fumet), huevo, gluten, lácteos, mostaza",
+  "antes": "Sí, el caldo y el relleno el día antes; el crujiente, unas horas antes",
+  "emplatado": "3 canelones glaseados, mayonesa por encima, crujiente, manzana, cebollino y eneldo"
+ },
+ {
+  "id": "ferrero-carrillera",
+  "titulo": "Ferrero de carrillera de ternera con corazón de patata y avellana",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "Menú 3",
+  "foto": "fotos/ferrero-carrillera.jpg",
+  "ingredientes": [
+   {
+    "g": "Carrillera",
+    "l": [
+     "500 g de carrillera de ternera",
+     "1 cebolla grande",
+     "1 zanahoria",
+     "1/2 puerro",
+     "2 dientes de ajo",
+     "300 ml de vino tinto",
+     "250-350 ml de caldo de carne",
+     "1 hoja de laurel",
+     "Tomillo",
+     "Aceite de oliva",
+     "Sal y pimienta"
+    ]
+   },
+   {
+    "g": "Corazón de patata y avellana",
+    "l": [
+     "100 g de patata",
+     "60-80 g de avellanas tostadas",
+     "20 g de mantequilla",
+     "Sal y pimienta"
+    ]
+   },
+   {
+    "g": "Acabado exterior",
+    "l": [
+     "100 g de avellanas tostadas picadas",
+     "1 cucharadita de cacao puro sin azúcar",
+     "Una pizca de sal"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Guisar la carrillera",
+    "l": [
+     "Limpiar las carrilleras de las membranas más gruesas y salpimentarlas.",
+     "Calentar aceite en la olla y dorar bien las carrilleras por todas sus caras. Retirarlas y reservar.",
+     "En la misma olla, pochar la cebolla, la zanahoria, el puerro y el ajo picados unos 12-15 min.",
+     "Añadir el vino tinto y dejar reducir más o menos a la mitad.",
+     "Incorporar el caldo, el laurel y el tomillo y devolver las carrilleras a la olla.",
+     "Cocinar a presión hasta que estén muy tiernas. Como referencia, empezar con unos 60 min y comprobar; pueden necesitar más según el tamaño y la olla. Mantener siempre la presión correcta y suficiente líquido."
+    ]
+   },
+   {
+    "g": "Salsa y carne",
+    "l": [
+     "Sacar las carrilleras cuando estén tiernas.",
+     "Colar la salsa y reducirla a fuego suave hasta que espese.",
+     "Desmenuzar o picar muy fina la carne.",
+     "Añadir poco a poco salsa reducida hasta tener una masa jugosa pero lo bastante firme para moldear.",
+     "Dejar enfriar."
+    ]
+   },
+   {
+    "g": "Corazón de patata y avellana",
+    "l": [
+     "Cocer la patata hasta que esté tierna.",
+     "Triturarla con la mantequilla.",
+     "Incorporar las avellanas tostadas trituradas muy finas y salpimentar.",
+     "Dejar enfriar y formar bolitas de unos 12-15 g.",
+     "Congelarlas para que sea más fácil envolverlas."
+    ]
+   },
+   {
+    "g": "Formar los Ferrero",
+    "l": [
+     "Coger una porción de carrillera fría y aplastarla sobre la palma de la mano.",
+     "Colocar en el centro una bolita congelada de patata y avellana.",
+     "Envolver por completo con la carne y redondear hasta tener una esfera uniforme.",
+     "Repetir hasta terminar la mezcla."
+    ]
+   },
+   {
+    "g": "Acabado de avellana y cacao",
+    "l": [
+     "Picar las avellanas tostadas en trocitos pequeños, sin llegar a polvo.",
+     "Mezclarlas con el cacao y una pizca de sal.",
+     "Rebozar cada esfera presionando un poco para que se adhieran las avellanas.",
+     "Reservar en frío hasta el momento de servir.",
+     "Si están congelados, hornearlos a temperatura moderada hasta que estén calientes también en el centro (comprobar con termómetro). Vigilar que las avellanas no se quemen."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 3 h, más enfriado y congelado",
+  "dificultad": "Alta",
+  "alergenos": "Frutos de cáscara (avellana), lácteos, sulfitos (vino)",
+  "antes": "Sí, formados el día antes y guardados en frío o congelados",
+  "emplatado": "(*) 2-3 ferreros por plato sobre un poco de la salsa reducida"
+ },
+ {
+  "id": "solomillo-cerdo",
+  "titulo": "Solomillo de cerdo con salsa de brandy, mostaza antigua y miso",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/solomillo-cerdo.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 2 solomillos de cerdo (alrededor de 1 kg en total)",
+     "Aceite de oliva, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Salsa",
+    "l": [
+     "(*) 50 ml de brandy",
+     "(*) 200 ml de caldo o fondo de carne (el de Mercadona)",
+     "(*) 1 cucharada de mostaza antigua",
+     "(*) 1 cucharadita de miso"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Precalentar el horno a (*) 180 º. Sacar los solomillos de la nevera (*) 30 min antes, quitarles la telilla y salpimentarlos.",
+     "Marcarlos en una sartén con aceite muy caliente hasta que estén bien dorados por todas las caras.",
+     "Pasarlos a una bandeja y terminarlos en el horno (*) 10-15 min, hasta 60-63 º en el centro. Dejar reposar 5 min tapados con papel de aluminio.",
+     "Mientras, en la misma sartén a fuego medio, echar el brandy y rascar el fondo para despegar lo que se ha quedado pegado. Dejar que se evapore el alcohol (con cuidado, puede prender).",
+     "Añadir el caldo, la mostaza y el miso (disuelto antes en un poco de caldo) y reducir hasta que la salsa tenga cuerpo.",
+     "Cortar el solomillo en medallones y servir con la salsa por encima."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: añadir a la salsa el jugo que suelte el solomillo al reposar y, fuera del fuego, una nuez de mantequilla fría para que quede brillante y ligada. Marcar la carne con una rama de tomillo o romero y un ajo aplastado le da más aroma. Unas gotas de salsa inglesa en la salsa le dan profundidad.",
+  "tiempo": "(*) 40 min",
+  "dificultad": "Fácil",
+  "alergenos": "Mostaza, soja (miso), sulfitos (brandy)",
+  "antes": "No, mejor al momento",
+  "emplatado": "Medallones de solomillo con la salsa por encima"
+ },
+ {
+  "id": "pollo-coco",
+  "titulo": "Contramuslo de pollo crujiente con salsa tailandesa de coco",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/pollo-coco.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 8 contramuslos de pollo deshuesados, mejor con piel",
+     "Aceite, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Salsa",
+    "l": [
+     "(*) 1 cebolla",
+     "(*) 2 dientes de ajo",
+     "(*) 1 trozo de jengibre fresco de 3 cm",
+     "(*) 200 ml de caldo de pollo",
+     "(*) 400 ml de leche de coco (1 lata)",
+     "(*) 1-2 cucharadas de salsa de pescado",
+     "(*) Zumo de 1/2 limón"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "Cilantro fresco",
+     "Sésamo tostado"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Secar bien el pollo con papel y salpimentarlo.",
+     "Ponerlo en la sartén con un poco de aceite, con la piel hacia abajo, a fuego medio (*) 10-12 min sin moverlo, hasta que la piel esté dorada y crujiente. Darle la vuelta y terminarlo (*) 5-6 min más, hasta que esté hecho por dentro. Retirarlo.",
+     "En la misma sartén, con los jugos que se han quedado pegados, pochar la cebolla picada fina. Añadir el ajo y el jengibre picados y rehogar 1 min.",
+     "Añadir el caldo y la leche de coco, rascando el fondo, y reducir a fuego medio (*) 8-10 min, hasta que la salsa tenga cuerpo.",
+     "Fuera del fuego, añadir la salsa de pescado y el limón y ajustar de sal.",
+     "Cortar el pollo en tiras.",
+     "Emplatar: salsa de base, el pollo encima con la piel hacia arriba (para que no se ablande) y terminar con cilantro y sésamo."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: una cucharadita de pasta de curry rojo o una guindilla con el ajo, y lima en lugar de limón con un poco de su ralladura. Un poco de azúcar moreno equilibra la salsa. Se puede servir con arroz jazmín o basmati.",
+  "tiempo": "(*) 40 min",
+  "dificultad": "Fácil",
+  "alergenos": "Pescado (salsa de pescado), sésamo",
+  "antes": "La salsa",
+  "emplatado": "Salsa de base, el pollo en tiras con la piel hacia arriba, cilantro y sésamo"
+ },
+ {
+  "id": "ramen-cacahuete",
+  "titulo": "Ramen de crema de cacahuete con pollo y huevo",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/ramen-cacahuete.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 4 filetes de pechuga o contramuslo de pollo",
+     "(*) 4 huevos",
+     "(*) 4 raciones de fideos tipo udon o ramen (los de Mercadona, ya casi hechos)",
+     "Aceite, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Caldo",
+    "l": [
+     "(*) 2 dientes de ajo",
+     "(*) 1 trozo de jengibre fresco de 3 cm",
+     "(*) 3 cucharadas de crema de cacahuete",
+     "(*) 3 cucharadas de salsa de soja",
+     "(*) 1 cucharadita de gochujang o de aceite de chiles (si hay)",
+     "(*) 1 cucharada de salsa de pescado",
+     "(*) 800 ml de caldo de pollo",
+     "(*) 400 ml de leche de coco (1 lata)"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "Sésamo tostado",
+     "Cilantro fresco (opcional)"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Huevos: cocerlos 6 min desde que el agua hierva y pasarlos a agua con hielo. Pelarlos y reservar.",
+     "Salpimentar el pollo y marcarlo en una olla o sartén honda con un poco de aceite hasta que esté dorado y hecho. Retirarlo y cortarlo en tiras.",
+     "En la misma olla, rehogar el ajo y el jengibre rallados (o picados) 1 min sin que se quemen.",
+     "Añadir la crema de cacahuete, la soja, el picante y la salsa de pescado y mezclar bien.",
+     "Añadir el caldo de pollo y la leche de coco poco a poco, removiendo para que la crema de cacahuete se disuelva. Calentar (*) 5-10 min sin que llegue a hervir fuerte y ajustar de sal.",
+     "Cocer los fideos según el envase y repartirlos en los cuencos.",
+     "Servir el caldo por encima, el pollo en tiras, medio huevo por persona y terminar con sésamo y, si se quiere, cilantro."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: unas gotas de lima y un poco de cebolleta en rodajas finas le dan frescura. Cacahuetes tostados picados por encima aportan crujiente. Si se marinan los huevos ya pelados en soja con un poco de agua (*) 1-2 h, quedan como los del ramen japonés.",
+  "tiempo": "(*) 40 min",
+  "dificultad": "Fácil",
+  "alergenos": "Cacahuete, soja, gluten, huevo, pescado, sésamo",
+  "antes": "Los huevos y el caldo",
+  "emplatado": "En cuenco: fideos, caldo, pollo en tiras, medio huevo, sésamo y cilantro"
+ },
+ {
+  "id": "noodles-cacahuete",
+  "titulo": "Noodles con salsa de crema de cacahuete",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/noodles-cacahuete.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 4 raciones de noodles o fideos de trigo (los de Mercadona)",
+     "(*) 2 pechugas o contramuslos de pollo en tiras, o 300 g de tofu firme (opcional)",
+     "(*) 1 pimiento rojo y 1 zanahoria en tiras finas (opcional)",
+     "Aceite"
+    ]
+   },
+   {
+    "g": "Salsa",
+    "l": [
+     "(*) 2 dientes de ajo",
+     "(*) 1 trozo de jengibre fresco de 3 cm",
+     "(*) 4 cucharadas de crema de cacahuete",
+     "(*) 3 cucharadas de salsa de soja",
+     "(*) 1 cucharada de salsa de pescado",
+     "(*) 1 cucharada de miel",
+     "(*) Zumo de 1 lima",
+     "(*) 1 cucharadita de gochujang o de aceite de chiles (opcional)",
+     "(*) 4-6 cucharadas de agua caliente (o del agua de cocer los noodles)"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "(*) Cebolleta en rodajas finas",
+     "Sésamo tostado",
+     "Cilantro fresco",
+     "(*) Cacahuetes tostados picados"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Salsa: rallar el ajo y el jengibre y mezclarlos con la crema de cacahuete, la soja, la salsa de pescado, la miel, la lima y el picante. Aclarar con el agua caliente hasta que quede como una salsa espesa pero fluida.",
+     "Si se pone pollo o tofu, saltearlo en un wok o sartén grande con un poco de aceite hasta que esté dorado. Añadir las verduras y saltear 2 min a fuego fuerte, que queden crujientes.",
+     "Cocer los noodles según el envase y escurrirlos, reservando un poco del agua.",
+     "Pasar los noodles a la sartén, añadir la salsa y mezclar a fuego bajo 1 min, con un chorrito de agua de cocción si queda espesa.",
+     "Servir con cebolleta, sésamo, cilantro y cacahuete picado por encima."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: se pueden comer también fríos, como ensalada, con pepino en bastones y más lima. Unas gotas de vinagre de arroz y un huevo a baja temperatura o frito por encima le quedan muy bien.",
+  "tiempo": "(*) 25 min",
+  "dificultad": "Fácil",
+  "alergenos": "Cacahuete, gluten, soja, pescado, sésamo",
+  "antes": "La salsa",
+  "emplatado": "En cuenco, con cebolleta, sésamo, cilantro y cacahuete picado"
+ },
+ {
+  "id": "katsu-curry",
+  "titulo": "Katsu curry: pollo empanado con curry japonés",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/katsu-curry.jpg",
+  "ingredientes": [
+   {
+    "g": "Pollo katsu",
+    "l": [
+     "(*) 8 contramuslos de pollo deshuesados",
+     "(*) 80 g de harina",
+     "(*) 2 huevos batidos",
+     "(*) 150 g de pan rallado (mejor panko)",
+     "Aceite para freír",
+     "Sal y pimienta"
+    ]
+   },
+   {
+    "g": "Curry japonés",
+    "l": [
+     "(*) 2 cebollas",
+     "(*) 1 manzana",
+     "(*) 3 cucharadas de ketchup",
+     "(*) 40 g de mantequilla",
+     "(*) 3 cucharadas de harina",
+     "(*) 2 cucharadas de curry en polvo",
+     "(*) 600 ml de caldo de pollo",
+     "(*) 2 cucharadas de salsa de soja",
+     "(*) 1 cucharada de salsa inglesa"
+    ]
+   },
+   {
+    "g": "Para acompañar",
+    "l": [
+     "(*) 300 g de arroz blanco (mejor de grano redondo)"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Curry",
+    "l": [
+     "Picar la cebolla y caramelizarla a fuego suave con un poco de aceite (*) 20-25 min, hasta que esté bien dorada.",
+     "Añadir la manzana rallada y el ketchup y cocinar 2-3 min.",
+     "Añadir la mantequilla y, cuando se funda, la harina y el curry en polvo. Remover 2-3 min para que se tueste un poco.",
+     "Añadir el caldo poco a poco, removiendo para que no se hagan grumos, y luego la soja y la salsa inglesa.",
+     "Cocinar a fuego suave (*) 10-15 min hasta que espese. Si se quiere fina, triturarla."
+    ]
+   },
+   {
+    "g": "Arroz",
+    "l": [
+     "Lavar el arroz y cocerlo según el envase mientras se hace el curry."
+    ]
+   },
+   {
+    "g": "Pollo",
+    "l": [
+     "Salpimentar los contramuslos y aplanarlos un poco para que tengan el mismo grosor.",
+     "Pasarlos por harina, huevo y pan rallado, apretando bien.",
+     "Freírlos en abundante aceite a (*) 170 º unos 5-6 min, dándoles la vuelta, hasta que estén dorados y hechos por dentro. Escurrir en papel.",
+     "Emplatar: arroz blanco a un lado, el curry al lado y el pollo cortado en tiras encima, para que el empanado no se ablande."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: acompañar con unas tiras de zanahoria o col encurtida. Una cucharadita de miel o de chocolate negro en el curry le da el toque dulce del curry japonés. El panko queda mucho más crujiente que el pan rallado normal.",
+  "tiempo": "(*) 1 h 15 min",
+  "dificultad": "Media",
+  "alergenos": "Gluten, huevo, soja, pescado (salsa inglesa)",
+  "antes": "Sí, el curry el día antes (gana sabor)",
+  "emplatado": "Arroz a un lado, curry al lado y el pollo en tiras encima"
+ },
+ {
+  "id": "salmon-glaseado",
+  "titulo": "Salmón glaseado con miel, soja y ajo (y otras salsas)",
+  "tipo": "Principales",
+  "sub": "Pescados y mariscos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/salmon-glaseado.jpg",
+  "ingredientes": [
+   {
+    "g": "Salmón",
+    "l": [
+     "(*) 4 lomos de salmón (unos 150-180 g cada uno)",
+     "(*) 1 cucharadita de pimentón",
+     "Sal y pimienta",
+     "Aceite de oliva"
+    ]
+   },
+   {
+    "g": "Glaseado de miel, soja y ajo",
+    "l": [
+     "(*) 3 dientes de ajo",
+     "(*) 30 g de mantequilla",
+     "(*) 2 cucharadas de miel",
+     "(*) 3 cucharadas de salsa de soja",
+     "(*) Zumo de 1/2 limón"
+    ]
+   },
+   {
+    "g": "Para acompañar",
+    "l": [
+     "(*) 300 g de arroz blanco"
+    ]
+   },
+   {
+    "g": "Variante: salsa de miel y mostaza (*)",
+    "l": [
+     "(*) 2 cucharadas de mostaza de Dijon o antigua",
+     "(*) 2 cucharadas de miel",
+     "(*) 100 ml de nata para cocinar",
+     "(*) Zumo de 1/2 limón"
+    ]
+   },
+   {
+    "g": "Variante: salsa de eneldo (*)",
+    "l": [
+     "(*) 150 g de yogur griego o nata agria",
+     "(*) 2 cucharadas de eneldo fresco picado (o 1 de seco)",
+     "(*) Zumo y ralladura de 1/2 limón",
+     "(*) 1 cucharadita de mostaza",
+     "Sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Salmón glaseado",
+    "l": [
+     "Cocer el arroz según el envase.",
+     "Secar el salmón y sazonarlo con el pimentón, la sal y la pimienta.",
+     "Marcarlo en la sartén con un poco de aceite, empezando por la piel, (*) 2-3 min por cada lado. Sacarlo.",
+     "En la misma sartén a fuego medio, fundir la mantequilla y dorar un poco el ajo picado fino.",
+     "Añadir la miel, la soja y el limón y reducir 1-2 min hasta que espese un poco.",
+     "Volver a poner el salmón y terminarlo (*) 2-3 min, bañándolo con la salsa con una cuchara para que quede glaseado. Servir con el arroz y la salsa por encima."
+    ]
+   },
+   {
+    "g": "Variante con miel y mostaza (*)",
+    "l": [
+     "Marcar el salmón igual. En la misma sartén, añadir la mostaza, la miel y la nata, y reducir hasta que espese. Añadir el limón y terminar el salmón en la salsa."
+    ]
+   },
+   {
+    "g": "Variante con eneldo (*)",
+    "l": [
+     "Mezclar todos los ingredientes de la salsa en frío y servirla por encima o al lado del salmón recién hecho."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: el salmón está en su punto cuando el centro sigue algo rosado (unos 50-52 º). Al glaseado le van muy bien un poco de jengibre rallado y una cucharadita de gochujang, y cambiar el limón por lima con su ralladura. Para el punto ácido, acompañarlo con pepino encurtido rápido (rodajas finas 15 min en vinagre con una pizca de azúcar y sal). Terminar con sésamo tostado y cebolleta.",
+  "tiempo": "(*) 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Pescado, soja, gluten (soja), lácteos; mostaza en las variantes",
+  "antes": "El arroz y la salsa de eneldo",
+  "emplatado": "Salmón sobre el arroz con la salsa por encima"
+ },
+ {
+  "id": "risotto-calabaza",
+  "titulo": "Risotto de calabaza",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/risotto-calabaza.jpg",
+  "ingredientes": [
+   {
+    "g": "Crema de calabaza",
+    "l": [
+     "(*) 600 g de calabaza",
+     "Aceite de oliva, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Risotto",
+    "l": [
+     "(*) 1 cebolla o 2 chalotas",
+     "(*) 1 diente de ajo",
+     "(*) 320 g de arroz arborio o carnaroli",
+     "(*) 100 ml de vino blanco",
+     "(*) 1 L de caldo de verduras o de pollo, caliente",
+     "(*) 40 g de mantequilla fría",
+     "(*) 60 g de parmesano rallado"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Crema de calabaza",
+    "l": [
+     "(*) Pelar la calabaza, cortarla en dados, regarla con aceite y sal y asarla a 200 º unos 25-30 min, hasta que esté tierna y algo dorada.",
+     "Triturarla con un poco de caldo hasta tener una crema fina. Reservar."
+    ]
+   },
+   {
+    "g": "Risotto",
+    "l": [
+     "Pochar la cebolla y el ajo picados finos con un poco de aceite, a fuego suave, unos 8 min sin que se doren.",
+     "Añadir el arroz y nacararlo 1-2 min, removiendo.",
+     "Echar el vino y dejar que se evapore.",
+     "Ir añadiendo el caldo caliente poco a poco, un cazo cada vez, removiendo a menudo y esperando a que el arroz lo absorba antes de añadir más. Unos 16-18 min.",
+     "A mitad de cocción, incorporar la crema de calabaza.",
+     "Cuando el arroz esté al dente y meloso, apartar del fuego y añadir la mantequilla fría y el parmesano. Remover con energía (mantecatura) y dejar reposar 2 min tapado."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: una cucharada de miso blanco disuelta en el caldo le da un punto umami muy rico. Para terminar, mantequilla tostada con unas hojas de salvia, pipas de calabaza tostadas con una pizca de sal y unas gotas de lima o vinagre de arroz para el punto ácido.",
+  "tiempo": "(*) 1 h",
+  "dificultad": "Media",
+  "alergenos": "Lácteos, sulfitos (vino), apio (caldo)",
+  "antes": "La crema de calabaza; el risotto, al momento",
+  "emplatado": "En plato hondo, extendido, con parmesano por encima"
+ },
+ {
+  "id": "pasta-gorgonzola",
+  "titulo": "Pasta con gorgonzola, pera y nueces",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/pasta-gorgonzola.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 400 g de pasta corta (rigatoni, penne o similar)",
+     "(*) 150 g de gorgonzola",
+     "(*) 150 ml de nata para cocinar",
+     "(*) 2 peras",
+     "(*) 60 g de nueces",
+     "(*) 15 g de mantequilla",
+     "Sal y pimienta negra"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Tostar las nueces en una sartén en seco 2-3 min y picarlas en trozos grandes.",
+     "Cortar la pera en dados y dorarla en la misma sartén con la mantequilla 2-3 min, que quede tierna pero entera.",
+     "Cocer la pasta en agua con sal según el envase y reservar un vaso del agua de cocción.",
+     "Mientras, fundir el gorgonzola con la nata a fuego suave, sin que hierva.",
+     "Mezclar la pasta escurrida con la salsa, añadiendo un poco del agua de cocción si queda espesa.",
+     "Servir con la pera y las nueces por encima y pimienta negra recién molida."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: caramelizar la pera con una cucharadita de miel y unas gotas de vinagre de Módena para el contraste dulce-ácido. Unas hojas de rúcula o un poco de ralladura de limón al final le dan frescura frente al queso.",
+  "tiempo": "(*) 25 min",
+  "dificultad": "Fácil",
+  "alergenos": "Gluten, lácteos, frutos de cáscara (nueces)",
+  "antes": "No, mejor al momento",
+  "emplatado": "Pasta con la pera y las nueces por encima y pimienta negra"
+ },
+ {
+  "id": "carbonara",
+  "titulo": "Pasta carbonara",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/carbonara.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 400 g de espaguetis o rigatoni",
+     "(*) 150 g de guanciale",
+     "(*) 4 yemas y 1 huevo entero",
+     "(*) 80 g de grana padano rallado (en lugar de pecorino)",
+     "Pimienta negra recién molida",
+     "Sal"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cortar el guanciale en tiras y dorarlo en una sartén sin aceite a fuego medio hasta que suelte la grasa y quede crujiente. Apartar del fuego.",
+     "Batir las yemas y el huevo con el queso y mucha pimienta hasta tener una crema espesa.",
+     "Cocer la pasta en agua con poca sal (el guanciale y el queso ya salan) y reservar un vaso del agua de cocción.",
+     "Pasar la pasta a la sartén del guanciale, fuera del fuego, y mezclar con la grasa.",
+     "Añadir la crema de huevo y un chorrito de agua de cocción y remover rápido hasta que quede cremosa, sin que el huevo cuaje. Si hace falta, más agua.",
+     "Servir enseguida con más queso y pimienta por encima."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: tostar la pimienta en grano en la sartén antes de molerla. Mezclar el grana padano con un poco de parmesano curado le acerca al punto salado del pecorino. Una ralladura de limón muy fina al final corta la grasa.",
+  "tiempo": "(*) 25 min",
+  "dificultad": "Fácil",
+  "alergenos": "Gluten, huevo, lácteos",
+  "antes": "No, se sirve al momento",
+  "emplatado": "Enseguida, con más queso y pimienta por encima"
+ },
+ {
+  "id": "carrilleras-guisadas",
+  "titulo": "Carrilleras guisadas al vino (tinto o Pedro Ximénez)",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/carrilleras-guisadas.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 8 carrilleras de cerdo (unos 1,2 kg) o 4 de ternera",
+     "(*) 1 puerro",
+     "(*) 1 cebolla",
+     "(*) 2 zanahorias",
+     "(*) 1 cucharada de tomate concentrado",
+     "(*) 300 ml de vino tinto o de Pedro Ximénez",
+     "(*) 500 ml de caldo de carne, o lo justo para cubrir",
+     "Aceite, sal y pimienta"
+    ]
+   },
+   {
+    "g": "Para terminar (opcional)",
+    "l": [
+     "(*) 1 onza de chocolate negro o 20 g de mantequilla fría"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Salpimentar las carrilleras y marcarlas en la olla exprés con aceite hasta que estén bien doradas. Sacarlas.",
+     "En la misma olla, rehogar el puerro, la cebolla y la zanahoria picados hasta que se doren.",
+     "Añadir el tomate concentrado y rehogar 1 min.",
+     "Echar el vino y dejar que se evapore el alcohol.",
+     "Volver a meter las carrilleras y cubrir con el caldo.",
+     "Cerrar la olla y cocinar (*) 40 min desde que suba la válvula, hasta que estén muy tiernas.",
+     "Sacar las carrilleras, triturar o colar la salsa y reducirla hasta que tenga cuerpo. Si se quiere, añadir al final la onza de chocolate o la mantequilla fría para darle brillo."
+    ]
+   }
+  ],
+  "nota": "Con Pedro Ximénez queda más dulce: conviene reducir menos la salsa o añadir unas gotas de vinagre de Jerez al final. Sugerencia, variante asiática (*): en lugar del vino, 100 ml de soja, 100 ml de vino de Jerez seco, 2 cucharadas de miel, la piel y el zumo de 1 naranja, 2 anises estrellados, un trozo de jengibre y 2 ajos. Terminar con cebolleta, sésamo y unas gotas de vinagre de arroz. Muy buena con arroz blanco. Sugerencia, variante moruna (*): marcar las verduras con 1 cucharadita de ras el hanout (o comino, canela y jengibre), usar caldo en lugar de vino y añadir 6-8 dátiles u orejones a mitad de cocción. Terminar con almendra tostada, cilantro y un poco de ralladura de limón. Sugerencia, variante mexicana (*): 2 chiles chipotle en adobo, el zumo de 2 naranjas y 1 lima, comino y orégano en lugar del vino. Desmenuzarlas en su salsa y servirlas en tacos con cebolla morada encurtida y cilantro.",
+  "tiempo": "(*) 1 h 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Sulfitos (vino)",
+  "antes": "Sí, ganan de un día para otro",
+  "emplatado": "(*) Carrilleras enteras con la salsa por encima, con puré o arroz"
+ },
+ {
+  "id": "salteado-pollo-ostra",
+  "titulo": "Salteado de pollo con verduras, salsa de ostra y soja (con noodles o arroz)",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/salteado-pollo-ostra.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 600 g de contramuslo de pollo deshuesado",
+     "(*) 1 pimiento rojo",
+     "(*) 1 cebolla",
+     "(*) 1 zanahoria",
+     "(*) 1 calabacín o un puñado de brócoli",
+     "(*) 2 dientes de ajo",
+     "(*) 1 trozo de jengibre fresco (opcional)",
+     "(*) 3 cucharadas de salsa de ostra",
+     "(*) 2 cucharadas de salsa de soja",
+     "(*) 1 cucharadita de maicena (opcional)",
+     "Aceite"
+    ]
+   },
+   {
+    "g": "Para acompañar",
+    "l": [
+     "(*) 4 raciones de noodles o 300 g de arroz blanco"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cocer los noodles o el arroz según el envase.",
+     "Cortar el pollo en trozos pequeños y las verduras en tiras o trozos del mismo tamaño.",
+     "Saltear el pollo en un wok o sartén grande con aceite, a fuego fuerte, hasta que esté dorado. Sacarlo.",
+     "En el mismo wok, saltear el ajo y el jengibre picados unos segundos y luego las verduras 3-4 min, que queden crujientes.",
+     "Volver a meter el pollo y añadir la salsa de ostra y la soja (si se quiere más espesa, con la maicena disuelta en un poco de agua). Saltear 1-2 min hasta que todo quede glaseado.",
+     "Si va con noodles, añadirlos al wok y mezclar. Si va con arroz, servirlo al lado."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: unas gotas de vinagre de arroz y un poco de miel o azúcar moreno en la salsa le dan el contraste dulce-ácido. Terminar con cebolleta, sésamo y unos anacardos tostados. Un chorrito de salsa inglesa o de aceite de chiles también le va bien.",
+  "tiempo": "(*) 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Moluscos (salsa de ostra), soja, gluten",
+  "antes": "Las verduras y el pollo cortados",
+  "emplatado": "Con noodles mezclados en el wok, o con el arroz al lado"
+ },
+ {
+  "id": "milhojas-pato",
+  "titulo": "Milhojas de pato confitado y patata",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/milhojas-pato.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 4 muslos de pato confitado (2 paquetes de Mercadona)",
+     "(*) 3-4 patatas medianas",
+     "(*) 1 chalota o 1/2 cebolla",
+     "(*) 150 ml de vino tinto (o de Oporto/Pedro Ximénez)",
+     "(*) 200 ml de caldo de carne o de pollo",
+     "(*) 1-2 cucharadas de miel o azúcar moreno",
+     "Sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Templar los muslos para quitar la grasa, marcarlos por la piel en una sartén hasta que suelten la grasa y se doren. Sacarlos y deshuesarlos en trozos o hebras, reservando la piel crujiente.",
+     "En la misma sartén, con parte de la grasa del pato, pochar la chalota picada.",
+     "Añadir el vino y dejar evaporar el alcohol. Echar el caldo y la miel y reducir (*) 5-8 min hasta que la salsa tenga algo de cuerpo. Salpimentar.",
+     "Pelar las patatas y cortarlas en láminas finas (*) de 2-3 mm, mejor con mandolina. Salarlas y pincelarlas con un poco de grasa de pato.",
+     "En una fuente de horno, montar capas: patata, pato, patata, pato, terminando en patata.",
+     "Bañar con la salsa y tapar con papel de aluminio.",
+     "Hornear a (*) 180 °C unos 40 min tapado y 10-15 min destapado, hasta que la patata esté tierna al pincharla y la capa de arriba dorada.",
+     "Servir en porciones con la piel crujiente del pato por encima y un poco más de salsa."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): sustituir parte del caldo por 2 cucharadas de soja y la miel por miel con un toque de anís estrellado o cinco especias, y añadir al final unas gotas de vinagre de arroz o zumo de naranja para dar acidez. Servir con cebolla morada encurtida o naranja en gajos y cebolleta picada por encima. Para dar forma de milhojas: montarlo en un molde rectangular, prensarlo con peso al sacarlo del horno, enfriarlo y cortarlo en bloques que se doran en la sartén antes de servir.",
+  "tiempo": "(*) 1 h 30 min",
+  "dificultad": "Media",
+  "alergenos": "Sulfitos (vino)",
+  "antes": "Sí, montado y horneado el día antes (versión prensada)",
+  "emplatado": "Porción con la piel crujiente del pato y un poco más de salsa"
+ },
+ {
+  "id": "canelones-pato",
+  "titulo": "Canelones de pato confitado",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/canelones-pato.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 4 muslos de pato confitado (2 paquetes de Mercadona)",
+     "(*) 16 placas de canelón",
+     "(*) 1 cebolla",
+     "Cebolla frita crujiente para terminar",
+     "(*) Cilantro fresco (o menta) para terminar"
+    ]
+   },
+   {
+    "g": "Para la salsa de pato",
+    "l": [
+     "(*) 1 chalota",
+     "(*) 150 ml de vino tinto (o de Oporto/Pedro Ximénez)",
+     "(*) 200 ml de caldo de carne o de pollo",
+     "(*) 1 cucharada de miel o azúcar moreno"
+    ]
+   },
+   {
+    "g": "Para la bechamel",
+    "l": [
+     "(*) 50 g de mantequilla (o parte de grasa de pato)",
+     "(*) 50 g de harina",
+     "(*) 700 ml de leche",
+     "(*) Nuez moscada, sal y pimienta",
+     "(*) Queso rallado para gratinar"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Marcar los muslos por la piel en una sartén hasta que suelten la grasa y se doren. Deshuesarlos y desmenuzar la carne (la piel, picada, también puede ir al relleno).",
+     "Salsa: en la misma sartén, con parte de la grasa, pochar la chalota picada, añadir el vino y dejar evaporar el alcohol. Echar el caldo y la miel y reducir hasta que tenga cuerpo. Salpimentar.",
+     "Relleno (*): pochar la cebolla picada con un poco de grasa de pato, añadir el pato desmenuzado, unas cucharadas de la salsa y (*) 3-4 cucharadas de bechamel para ligar.",
+     "Bechamel: fundir la mantequilla, tostar la harina 1-2 min y añadir la leche poco a poco sin dejar de remover hasta que espese. Sazonar con sal, pimienta y nuez moscada.",
+     "Cocer las placas según el paquete (o hidratarlas si son precocidas), rellenarlas y enrollarlas.",
+     "En una fuente, poner una capa fina de bechamel, colocar los canelones, bañarlos con la salsa de pato y cubrir con el resto de bechamel y el queso.",
+     "Hornear a (*) 200 °C unos 15-20 min y gratinar al final. Servir con un poco más de salsa de pato por encima, la cebolla frita y el cilantro picado."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): añadir al relleno unos orejones o higos secos picados y un poco de piel de naranja, y a la salsa una cucharada de soja y una pizca de cinco especias. Terminar con piel de naranja rallada y unas gotas de vinagre de Jerez o de arroz para cortar la grasa. También queda bien con la bechamel hecha con un poco de miso blanco (1 cucharada) en lugar de parte de la sal.",
+  "tiempo": "(*) 1 h 30 min",
+  "dificultad": "Media",
+  "alergenos": "Gluten, lácteos, sulfitos (vino)",
+  "antes": "Sí, montados el día antes y horneados al momento",
+  "emplatado": "Canelones gratinados con salsa de pato, cebolla frita y cilantro"
+ },
+ {
+  "id": "lasana-tikka-masala",
+  "titulo": "Lasaña de pollo tikka masala con bechamel de coco y cardamomo",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 6",
+  "menu": "",
+  "foto": "fotos/lasana-tikka-masala.jpg",
+  "ingredientes": [
+   {
+    "g": "Pasta aromática",
+    "l": [
+     "8 g de cilantro en grano",
+     "6 g de comino en grano",
+     "4 dientes de ajo",
+     "4 cm de jengibre",
+     "4 g de pimienta negra",
+     "2 chiles frescos",
+     "2 g de cúrcuma",
+     "Un poco de agua"
+    ]
+   },
+   {
+    "g": "Pollo tikka masala",
+    "l": [
+     "8 contramuslos de pollo",
+     "250 g de yogur natural",
+     "2 cebollas",
+     "4 dientes de ajo",
+     "4 cm de jengibre",
+     "60 g de mantequilla",
+     "1 cucharada de tomate concentrado",
+     "6 g de chile kashmiri en polvo (o pimentón)",
+     "14 g de garam masala",
+     "400 g de tomate triturado",
+     "200 ml de nata"
+    ]
+   },
+   {
+    "g": "Bechamel de coco y cardamomo",
+    "l": [
+     "800 ml de leche de coco (70 % de coco o más)",
+     "40 g de mantequilla",
+     "40 g de harina de trigo",
+     "Media cucharadita de cardamomo verde molido",
+     "Una pizca de nuez moscada",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Montaje",
+    "l": [
+     "Placas de lasaña",
+     "Queso gruyère rallado, abundante"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Pollo tikka masala",
+    "l": [
+     "Triturar el cilantro, el comino, 4 dientes de ajo, 4 cm de jengibre, la pimienta, los chiles y la cúrcuma con un poco de agua hasta tener una pasta.",
+     "Cortar el pollo en trozos medianos y mezclarlo en un bol con el yogur y un tercio de la pasta aromática. Marinar 30 min.",
+     "Mientras, cortar las cebollas en juliana y picar el resto del ajo y el jengibre. Pocharlo todo con una nuez de mantequilla unos 10 min y reservar.",
+     "Marcar el pollo a fuego medio-alto. Añadir el tomate concentrado, el kashmiri y el garam masala y tostar 30 segundos.",
+     "Añadir el tomate triturado y reducir 10 min a fuego medio-alto.",
+     "Bajar el fuego, añadir la nata y la cebolla pochada y cocinar unos 5 min, hasta que espese. Deshilachar el pollo con dos tenedores y reservar."
+    ]
+   },
+   {
+    "g": "Bechamel de coco",
+    "l": [
+     "Derretir la mantequilla y, cuando burbujee, añadir la harina y cocinarla 2 min.",
+     "Añadir la leche de coco poco a poco, sin dejar de mover con varillas, hasta que la bechamel espese.",
+     "Añadir el cardamomo, la nuez moscada y sal al gusto, y reservar."
+    ]
+   },
+   {
+    "g": "Montaje",
+    "l": [
+     "Preparar las placas según el paquete.",
+     "Montar en la fuente: bechamel, placas, tikka. Repetir tres veces y terminar con placas, el resto de la bechamel y abundante gruyère.",
+     "Hornear 15 min a 180 º, con calor arriba y abajo.",
+     "Dejar reposar 15 min antes de cortar."
+    ]
+   }
+  ],
+  "nota": "Fuente: Receta de Diego Doal y Verónica (@veronicamchef10), publicada en TikTok. La receta original no dice raciones: con 8 contramuslos salen unas 6. (*) Sugerencia (*): para darle el punto ácido y fresco que equilibra la cremosidad, servir cada porción con cebolla morada encurtida en zumo de lima, cilantro fresco y un hilo de yogur con lima. Antes de hornear, verter por encima un tadka: semillas de comino y mostaza tostadas unos segundos en mantequilla con unas hojas de curry o una guindilla seca. Un poco de chutney de mango al lado aporta el toque dulce.",
+  "tiempo": "(*) 1 h 30 min",
+  "dificultad": "Media",
+  "alergenos": "Gluten, lácteos",
+  "antes": "Sí, el tikka se puede dejar hecho el día antes",
+  "emplatado": "Porción de lasaña gratinada con gruyère, con el tikka y la bechamel de coco a la vista en el corte"
+ },
+ {
+  "id": "canelones-pollo-trufado",
+  "titulo": "Canelones de pollo trufado",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/canelones-pollo-trufado.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 2 pechugas de pollo (unos 600 g)",
+     "(*) 16 placas de canelón",
+     "(*) 2-3 cucharadas de pasta de trufa (o salsa de trufa)",
+     "(*) 1 cebolla",
+     "(*) 200 g de champiñones",
+     "(*) Queso rallado para gratinar"
+    ]
+   },
+   {
+    "g": "Para la bechamel",
+    "l": [
+     "(*) 60 g de mantequilla",
+     "(*) 60 g de harina",
+     "(*) 900 ml de leche",
+     "(*) Nuez moscada, sal y pimienta"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cocer las pechugas en agua con sal (*) unos 15-20 min, hasta que estén hechas. Dejar templar y desmenuzarlas.",
+     "Bechamel: fundir la mantequilla, tostar la harina 1-2 min y añadir la leche poco a poco sin dejar de remover hasta que espese. Sazonar con sal, pimienta y nuez moscada.",
+     "Pochar la cebolla y los champiñones picados con un poco de aceite hasta que suelten el agua y se doren.",
+     "Relleno: mezclar el pollo desmenuzado con la cebolla y los champiñones, (*) 1-2 cucharadas de pasta de trufa y unas cucharadas de bechamel, lo justo para que quede jugoso y ligado.",
+     "Cocer las placas según el paquete (o hidratarlas si son precocidas), rellenarlas y enrollarlas.",
+     "Mezclar el resto de bechamel con (*) 1 cucharada de pasta de trufa.",
+     "En una fuente, poner una capa fina de bechamel trufada, colocar los canelones y naparlos con el resto. Cubrir con el queso.",
+     "Hornear a (*) 200 °C unos 15 min y gratinar al final."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): cocer el pollo en caldo en lugar de agua para que tenga más sabor. Para darle un punto distinto: una cucharada de miso blanco en la bechamel (realza la trufa y aporta umami) y, al servir, unas lascas de parmesano y cebollino o unas gotas de aceite de trufa por encima.",
+  "tiempo": "(*) 1 h 15 min",
+  "dificultad": "Fácil",
+  "alergenos": "Gluten, lácteos",
+  "antes": "Sí, montados el día antes y horneados al momento",
+  "emplatado": "(*) 3-4 canelones gratinados por plato"
+ },
+ {
+  "id": "costillas-glaseadas",
+  "titulo": "Costillas de cerdo glaseadas al estilo asiático",
+  "tipo": "Principales",
+  "sub": "Carnes",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/costillas-glaseadas.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 1,2-1,5 kg de costillas de cerdo, cortadas en trozos",
+     "(*) 4 dientes de ajo picados",
+     "(*) 1 trozo de jengibre (unos 3 cm) picado",
+     "(*) 100 ml de vino blanco",
+     "Agua, la justa para cubrir",
+     "Aceite"
+    ]
+   },
+   {
+    "g": "Salsa",
+    "l": [
+     "(*) 4 cucharadas de salsa de soja",
+     "(*) 3 cucharadas de ketchup",
+     "(*) 1 cucharada de gochujang (si hay)",
+     "(*) 2 cucharadas de vinagre de arroz",
+     "(*) 2 cucharadas de azúcar moreno"
+    ]
+   },
+   {
+    "g": "Para servir",
+    "l": [
+     "Arroz blanco",
+     "Cilantro fresco",
+     "Sésamo"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Opcional: blanquear las costillas. Ponerlas en agua fría, llevar a ebullición, hervir (*) 5 min, escurrir y enjuagar.",
+     "Mezclar los ingredientes de la salsa.",
+     "Marcar las costillas en una cazuela con un poco de aceite hasta que estén bien doradas.",
+     "Añadir el ajo y el jengibre y rehogar 1 min sin que se quemen.",
+     "Desglasar con el vino blanco, rascando el fondo, y dejar que se evapore el alcohol.",
+     "Añadir la salsa y cubrir con agua. Cocer a fuego medio-bajo, tapado al principio, (*) 1 h-1 h 15 min hasta que la carne esté tierna.",
+     "Destapar y reducir hasta que la salsa quede espesa y brillante, moviendo las costillas para que se glaseen.",
+     "Servir con arroz blanco, cilantro y sésamo por encima."
+    ]
+   }
+  ],
+  "nota": "(*) Blanquear no es imprescindible: quita impurezas y espuma y deja la salsa más limpia y brillante. Si se marcan bien y se desespuma al empezar a hervir, se puede saltar. El vino mejor blanco seco (o jerez seco, que se parece al vino de arroz chino); el tinto, con sus taninos, choca con la soja y el ketchup y oscurece la salsa. Sugerencia (*): sustituir el agua por caldo y añadir 1 anís estrellado, la piel de 1 naranja y 1 cucharada de miel; terminarlas en el horno o en el grill a 220 °C (*) 8-10 min, pincelándolas con la salsa reducida para que se caramelicen por fuera. Al servir, zumo de lima, cebolleta en juliana, cacahuete tostado picado y un encurtido rápido de pepino (pepino en láminas con vinagre de arroz, azúcar y sal) para cortar la grasa. Si se quiere más umami, 1 cucharadita de miso o de salsa de pescado en la salsa.",
+  "tiempo": "(*) 1 h 45 min",
+  "dificultad": "Fácil",
+  "alergenos": "Soja, gluten, sésamo, sulfitos (vino)",
+  "antes": "Sí, el guiso; el glaseado final, al momento",
+  "emplatado": "Costillas glaseadas sobre arroz blanco con cilantro y sésamo"
+ },
+ {
+  "id": "taco-atun",
+  "titulo": "Taco o tosta de atún marinado con aguacate y mayonesa sriracha",
+  "tipo": "Tacos y tostas",
+  "sub": "Pescados",
+  "raciones": "(*) 4 (8 tacos o tostas)",
+  "menu": "",
+  "foto": "fotos/taco-atun.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 8 tortillas de maíz (las amarillas de Mercadona)",
+     "Aceite para freír (solo para la versión tosta)"
+    ]
+   },
+   {
+    "g": "Aguacate",
+    "l": [
+     "(*) 2 aguacates maduros",
+     "(*) Zumo de 1 lima",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Atún marinado",
+    "l": [
+     "(*) 400 g de atún apto para consumir en crudo",
+     "(*) 3 cucharadas de salsa de soja",
+     "(*) 1 cucharada de aceite de sésamo",
+     "(*) Zumo de 1/2 limón",
+     "(*) 1 cucharadita de salsa de pescado"
+    ]
+   },
+   {
+    "g": "Mayonesa sriracha",
+    "l": [
+     "(*) 4 cucharadas de mayonesa",
+     "(*) 1-2 cucharadas de sriracha, al gusto"
+    ]
+   },
+   {
+    "g": "Para terminar",
+    "l": [
+     "Cebolla morada encurtida",
+     "Cilantro fresco"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Cortar el atún en dados de 1 cm y marinarlo con la soja, el aceite de sésamo, el limón y la salsa de pescado (*) 10-15 min en la nevera. Si pasa mucho más, el ácido empieza a \"cocinarlo\".",
+     "Aplastar el aguacate con la lima y la sal, dejando algo de textura.",
+     "Mezclar la mayonesa con la sriracha y ponerla en un biberón o en una bolsa con la punta cortada.",
+     "Tortillas: para taco, calentarlas en el microondas (*) 20-30 s tapadas con un paño húmedo para que queden blandas. Para tosta, freírlas en aceite caliente hasta que estén crujientes y escurrirlas en papel.",
+     "Montar: base de aguacate, atún escurrido encima, líneas de mayonesa sriracha por encima y terminar con cebolla encurtida y cilantro."
+    ]
+   }
+  ],
+  "nota": "(*) Si no hay cebolla encurtida hecha: cebolla morada en juliana fina, 30 min en vinagre de manzana con una pizca de sal y de azúcar. El atún tiene que venderse como apto para consumo en crudo (ultracongelado). Sugerencia: añadir al marinado un poco de cebolleta picada y semillas de sésamo tostado, y unas gotas de lima a la mayonesa sriracha. En la versión tosta, un poco de ralladura de lima al final le da frescura.",
+  "tiempo": "(*) 30 min",
+  "dificultad": "Fácil",
+  "alergenos": "Pescado, soja, gluten (soja), sésamo, huevo (mayonesa)",
+  "antes": "La cebolla encurtida y la mayonesa sriracha; el atún, 10-15 min antes",
+  "emplatado": "Base de aguacate, atún, líneas de mayonesa sriracha, cebolla encurtida y cilantro"
+ },
+ {
+  "id": "taco-aguja",
+  "titulo": "Taco de aguja marinada con pico de gallo y mango salteado",
+  "tipo": "Tacos y tostas",
+  "sub": "Carnes",
+  "raciones": "(*) 4 (8 tacos)",
+  "menu": "",
+  "foto": "fotos/taco-aguja.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 8 tortillas de maíz (las amarillas de Mercadona)"
+    ]
+   },
+   {
+    "g": "Carne y marinado",
+    "l": [
+     "(*) 600 g de filetes de aguja de cerdo",
+     "(*) 1 cucharadita de comino molido",
+     "(*) 1 cucharadita de pimentón ahumado",
+     "(*) 1/2 cucharadita de jengibre en polvo",
+     "(*) 1/2 cucharadita de ajo en polvo",
+     "(*) 1/2 cucharadita de orégano seco",
+     "(*) Zumo de 1 lima",
+     "(*) 2 cucharadas de aceite de oliva",
+     "Sal y pimienta"
+    ]
+   },
+   {
+    "g": "Pico de gallo",
+    "l": [
+     "(*) 2 tomates",
+     "(*) 1/2 cebolla morada",
+     "(*) 1/2 guindilla o jalapeño (opcional)",
+     "(*) Un puñado de cilantro",
+     "(*) Zumo de 1/2 lima",
+     "Sal"
+    ]
+   },
+   {
+    "g": "Mango",
+    "l": [
+     "(*) 1 mango maduro"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Mezclar las especias, la lima, el aceite, la sal y la pimienta y untar bien los filetes. Marinar en la nevera (*) mínimo 30 min, mejor 2 h.",
+     "Pico de gallo: picar en dados pequeños el tomate (sin semillas), la cebolla, la guindilla y el cilantro, y mezclar con la lima y la sal.",
+     "Pelar el mango y cortarlo en dados.",
+     "Hacer la aguja en una sartén muy caliente (*) 3-4 min por cada lado, hasta que esté dorada y hecha. Dejar reposar y cortar en tiras finas.",
+     "Sin limpiar la sartén, saltear el mango a fuego fuerte 1-2 min para que coja los jugos y el marinado que se han quedado pegados.",
+     "Calentar las tortillas en el microondas para que queden blandas (o freírlas si se quiere tosta).",
+     "Montar: carne, pico de gallo y mango salteado por encima."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: marcar las tortillas un momento en la sartén de la carne para que cojan sabor, y añadir una cucharada de yogur griego o nata agria con lima para equilibrar el picante. Un chorrito de salsa inglesa en el marinado también le va muy bien.",
+  "tiempo": "(*) 45 min, más 30 min-2 h de marinado",
+  "dificultad": "Fácil",
+  "alergenos": "Ninguno de los principales",
+  "antes": "El marinado y el pico de gallo",
+  "emplatado": "Carne en tiras, pico de gallo y mango salteado por encima"
+ },
+ {
+  "id": "tacos-carrillera",
+  "titulo": "Tacos de carrillera con cebolla encurtida y menta",
+  "tipo": "Tacos y tostas",
+  "sub": "Carnes",
+  "raciones": "(*) 4 (8 tacos)",
+  "menu": "",
+  "foto": "fotos/tacos-carrillera.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "Carrilleras guisadas que hayan sobrado, con su salsa (ver \"Carrilleras guisadas al vino\" en Segundos)",
+     "(*) 8 tortillas de maíz",
+     "Cebolla morada encurtida",
+     "Menta fresca"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Desmenuzar las carrilleras y calentarlas en una sartén con un poco de su salsa, hasta que queden jugosas pero no caldosas.",
+     "Calentar las tortillas en el microondas (*) 20-30 s tapadas con un paño húmedo, o en la sartén.",
+     "Montar: carrillera, cebolla encurtida y hojas de menta por encima. La menta corta mejor el sabor intenso de la carrillera que el cilantro."
+    ]
+   }
+  ],
+  "nota": "(*) Si no hay cebolla encurtida hecha: cebolla morada en juliana fina, 30 min en vinagre de manzana con una pizca de sal y de azúcar. Sugerencia (*): hacerlos al estilo birria. Diluir la salsa sobrante con un poco de caldo hasta tener un consomé ligero y calentarlo. Mojar cada tortilla en la grasa de la superficie del consomé, dorarla en la sartén con la carrillera y un poco de queso para fundir (mozzarella o havarti), y doblarla hasta que quede crujiente. Servir con un cuenco de consomé caliente para mojar, la cebolla encurtida con un poco de zumo de lima y la menta. Si las carrilleras eran de la variante asiática, terminar con cacahuete tostado picado y unas gotas de aceite de chiles.",
+  "tiempo": "(*) 15 min (con las carrilleras ya hechas)",
+  "dificultad": "Fácil",
+  "alergenos": "Sulfitos (vino de las carrilleras)",
+  "antes": "Sí, las carrilleras y la cebolla encurtida",
+  "emplatado": "Carrillera, cebolla encurtida y hojas de menta por encima"
+ },
+ {
+  "id": "focaccia-burrata",
+  "titulo": "Focaccia de cherrys con burrata, jamón y pesto",
+  "tipo": "Tacos y tostas",
+  "sub": "Picoteo",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/focaccia-burrata.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "1 focaccia con tomates cherry (la de Mercadona)",
+     "(*) 1 burrata grande (unos 200-250 g)",
+     "(*) 80-100 g de jamón en lonchas finas",
+     "(*) 3-4 cucharadas de pesto",
+     "(*) Aceite de oliva virgen extra, sal en escamas y pimienta (opcional)"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "(*) Sacar la burrata de la nevera 15-20 min antes.",
+     "(*) Calentar la focaccia en el horno a 180 º unos 5 min para que quede crujiente.",
+     "Poner la burrata encima, abrirla un poco y repartir el jamón alrededor.",
+     "Regar con el pesto y, si se quiere, terminar con un hilo de aceite, sal en escamas y pimienta."
+    ]
+   }
+  ],
+  "nota": "Sugerencia: unas hojas de rúcula o albahaca fresca, unos pistachos tostados picados y un hilo de miel o de reducción de Módena por encima contrastan muy bien con el jamón y la burrata.",
+  "tiempo": "(*) 15 min",
+  "dificultad": "Fácil",
+  "alergenos": "Gluten, lácteos, frutos de cáscara (pesto)",
+  "antes": "No, mejor al momento",
+  "emplatado": "Focaccia entera en una tabla, burrata en el centro y el jamón alrededor"
+ },
+ {
+  "id": "bocata-calamares",
+  "titulo": "Bocata de calamares moderno: bizcocho de tinta al sifón, rabas y dos alioli",
+  "tipo": "Tacos y tostas",
+  "sub": "Pescados",
+  "raciones": "(*) 4",
+  "menu": "",
+  "foto": "fotos/bocata-calamares.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "(*) 400 g de rabas congeladas",
+     "Aceite para freír",
+     "Ralladura de limón"
+    ]
+   },
+   {
+    "g": "Bizcocho de tinta (sifón)",
+    "l": [
+     "(*) 4 huevos",
+     "(*) 60 g de harina",
+     "(*) 40 ml de aceite de oliva suave",
+     "(*) 2 sobres de tinta de calamar (8 g)",
+     "(*) 1 pizca de sal",
+     "(*) 1/2 cucharadita de levadura química (opcional)"
+    ]
+   },
+   {
+    "g": "Alioli",
+    "l": [
+     "(*) 1 huevo",
+     "(*) 1 diente de ajo",
+     "(*) 200 ml de aceite suave",
+     "(*) Unas gotas de limón y sal"
+    ]
+   },
+   {
+    "g": "Alioli de ajo negro",
+    "l": [
+     "(*) 3-4 dientes de ajo negro",
+     "(*) 3-4 cucharadas del alioli anterior"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Bizcocho: triturar todos los ingredientes, colar la mezcla y meterla en el sifón con 2 cargas. Agitar y dejar reposar en la nevera (*) 1 h.",
+     "Hacer 3-4 cortes en la base de vasos o recipientes de plástico aptos para microondas. Llenarlos con el sifón hasta 1/3.",
+     "Cocer en el microondas a máxima potencia (*) 40-50 s, hasta que suba y esté cuajado. Dejarlo enfriar boca abajo y desmoldar.",
+     "Alioli: triturar el huevo, el ajo, el limón y la sal, y añadir el aceite en hilo hasta emulsionar.",
+     "Alioli de ajo negro: triturar los dientes de ajo negro con parte del alioli hasta que quede fino.",
+     "Freír las rabas según el paquete y escurrirlas en papel.",
+     "Montar: bizcocho cortado o en trozos, rabas encima, líneas de alioli y de alioli de ajo negro alternadas y ralladura de limón por encima."
+    ]
+   }
+  ],
+  "nota": "Sugerencia (*): abrir el bizcocho en dos como un pan de bao y montarlo como un bocadillo pequeño, con las rabas dentro. Dar a las rabas un rebozado más crujiente pasándolas por harina de arroz o maicena con una pizca de pimentón ahumado antes de freírlas (aunque vengan rebozadas, un toque más ayuda). Sumar un punto ácido con piparras picadas o cebolla morada encurtida y cambiar parte del limón por lima. Para un tercer contraste, una mayonesa de sriracha o de kimchi en lugar del alioli normal, y unas escamas de sal ahumada al final.",
+  "tiempo": "(*) 1 h 30 min (incluye 1 h de reposo del sifón)",
+  "dificultad": "Media",
+  "alergenos": "Gluten, huevo, moluscos",
+  "antes": "El bizcocho y los alioli, unas horas antes; las rabas, al momento",
+  "emplatado": "Bizcocho, rabas encima, líneas alternas de los dos alioli y ralladura de limón"
+ },
+ {
+  "id": "flan-queso",
+  "titulo": "Flan de queso y caramelo",
+  "tipo": "Postres",
+  "sub": "Flanes y cremas",
+  "raciones": "unas 10",
+  "menu": "Menú 1",
+  "foto": "fotos/flan-queso.jpg",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "1/2 L de leche",
+     "1/2 L de nata líquida para cocinar",
+     "200 g de queso Philadelphia",
+     "200 g de azúcar",
+     "2 sobres de cuajada",
+     "Caramelo líquido o sirope de caramelo"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Poner todos los ingredientes (salvo el caramelo) en la Thermomix.",
+     "Programar 10 min a 100 º, velocidad 4.",
+     "Poner caramelo al gusto en el fondo de los recipientes.",
+     "Verter la mezcla en los recipientes.",
+     "Dejar reposar en la nevera hasta el día siguiente y servir."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 15 min, más reposo en nevera hasta el día siguiente",
+  "dificultad": "Fácil",
+  "alergenos": "Lácteos",
+  "antes": "Sí, se hace la víspera",
+  "emplatado": "En su propio recipiente o desmoldado"
+ },
+ {
+  "id": "tarta-pistacho",
+  "titulo": "Tarta de queso de pistacho",
+  "tipo": "Postres",
+  "sub": "Tartas",
+  "raciones": "(*) 10-12 (molde de 23-24 cm)",
+  "menu": "Menú 2",
+  "foto": "fotos/tarta-pistacho.jpg",
+  "ingredientes": [
+   {
+    "g": "Base",
+    "l": [
+     "150 g de galletas",
+     "80 g de mantequilla"
+    ]
+   },
+   {
+    "g": "Relleno",
+    "l": [
+     "300 ml de nata",
+     "2 vainas de vainilla",
+     "170 g de crema de pistacho",
+     "500 g de queso crema",
+     "250 g de queso mascarpone",
+     "180 g de azúcar moreno",
+     "6 huevos"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Base: (*) triturar las galletas, mezclarlas con la mantequilla fundida y presionarlas en el fondo del molde forrado con papel de horno.",
+     "Precalentar el horno a 180 º.",
+     "(*) Calentar la nata con las vainas abiertas sin que llegue a hervir, dejar infusionar tapada 15 min y colar.",
+     "Mezclar la nata con el resto de ingredientes del relleno en la batidora. Verter sobre la base y dar unos golpes al molde para quitar las burbujas.",
+     "Hornear 45 min a 180 º.",
+     "Reposar 1 h a temperatura ambiente y luego mínimo 4 h en la nevera."
+    ]
+   }
+  ],
+  "nota": "",
+  "tiempo": "(*) 1 h 15 min, más 5 h de reposo",
+  "dificultad": "Media",
+  "alergenos": "Lácteos, huevo, gluten, frutos de cáscara (pistacho)",
+  "antes": "Sí, mejor el día antes",
+  "emplatado": "(*) Porción fría con pistacho picado por encima"
+ },
+ {
+  "id": "patata-falsa",
+  "titulo": "Patata falsa de tarta de queso y caramelo salado",
+  "tipo": "Postres",
+  "sub": "Mousses",
+  "raciones": "7 patatas",
+  "menu": "Menú 3",
+  "foto": "fotos/patata-falsa.jpg",
+  "ingredientes": [
+   {
+    "g": "Mousse de tarta de queso",
+    "l": [
+     "400 g de queso crema tipo Philadelphia",
+     "250 g de mascarpone",
+     "300 ml de nata para montar (35 % MG)",
+     "100 g de azúcar",
+     "1 cucharadita y media de vainilla",
+     "Ralladura de medio limón",
+     "8 hojas de gelatina (unos 14-16 g)"
+    ]
+   },
+   {
+    "g": "Corazón de caramelo salado",
+    "l": [
+     "100 g de azúcar",
+     "35 g de agua",
+     "40 g de mantequilla",
+     "80 g de nata",
+     "2 g de sal"
+    ]
+   },
+   {
+    "g": "Piel de patata",
+    "l": [
+     "4 cucharadas de cacao puro",
+     "4 cucharadas de galletas Digestive trituradas muy finas",
+     "1 cucharada de azúcar moreno"
+    ]
+   },
+   {
+    "g": "Emplatado",
+    "l": [
+     "10-12 galletas Oreo sin relleno",
+     "Helado de vainilla"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Caramelo",
+    "l": [
+     "Poner el azúcar y el agua en un cazo y calentar a fuego medio-alto hasta que tenga color ámbar.",
+     "Añadir la mantequilla y mezclar.",
+     "Incorporar poco a poco la nata caliente y añadir la sal.",
+     "Cocinar 1-2 min hasta tener una textura de toffee espeso.",
+     "Dejar enfriar, repartir en 7 huecos de una cubitera y congelar al menos 1-2 h."
+    ]
+   },
+   {
+    "g": "Mousse",
+    "l": [
+     "Hidratar las 8 hojas de gelatina en agua fría 10 min.",
+     "Batir el queso crema, el mascarpone, el azúcar, la vainilla y la ralladura de limón hasta tener una crema lisa.",
+     "Calentar 60 ml de los 300 ml de nata. Escurrir bien la gelatina y disolverla en esa nata caliente.",
+     "Mezclar primero un par de cucharadas de la crema de queso con esa nata y luego incorporarla poco a poco al resto de la crema, batiendo suavemente.",
+     "Montar los 240 ml de nata restantes hasta que esté semimontada, con picos suaves.",
+     "Incorporar la nata a la crema de queso en tres tandas, con movimientos envolventes."
+    ]
+   },
+   {
+    "g": "Dar forma a las patatas",
+    "l": [
+     "Meter la mousse en la nevera 30-45 min, hasta que tenga consistencia de yogur griego espeso.",
+     "Extender un trozo de film transparente y poner una cantidad generosa de mousse en el centro.",
+     "Colocar un cubito de caramelo congelado y cubrir con más mousse.",
+     "Cerrar el film y moldear con las manos hasta tener una forma ovalada e irregular.",
+     "Repetir con las siete unidades.",
+     "Congelar al menos 6 h, mejor toda la noche."
+    ]
+   },
+   {
+    "g": "Piel",
+    "l": [
+     "Mezclar el cacao, la galleta Digestive y el azúcar moreno. Buscar una mezcla marrón irregular, no un polvo uniforme.",
+     "Sacar las patatas congeladas y retirar el film.",
+     "Si están demasiado lisas, hacer pequeñas hendiduras con un palillo.",
+     "Pincelar ligeramente la superficie con agua para que se adhiera, sin empaparla.",
+     "Rebozar en la mezcla de cacao y galleta, presionando suavemente. Repetir donde falte cobertura."
+    ]
+   },
+   {
+    "g": "Descongelación",
+    "l": [
+     "Colocar las patatas ya cubiertas sobre papel de horno en una bandeja.",
+     "Pasarlas a la nevera unas 5-6 h antes de servir.",
+     "No cubrirlas con film tocando la superficie; se puede usar un recipiente grande con tapa para protegerlas de olores."
+    ]
+   }
+  ],
+  "nota": "Importante: que la gelatina no entre en contacto directo con una mezcla muy fría, porque puede formar grumos. El caramelo debe quedar completamente rodeado de mousse, sin acercarse demasiado a la superficie. Así la mousse recupera su textura cremosa y el caramelo queda untuoso.",
+  "tiempo": "(*) 1 h 30 min, más 1 noche de congelado y 5-6 h de nevera",
+  "dificultad": "Alta",
+  "alergenos": "Lácteos, gluten",
+  "antes": "Sí, hay que empezarla al menos el día antes",
+  "emplatado": "(*) Cada patata sobre tierra de Oreo con una bola de helado de vainilla"
+ },
+ {
+  "id": "tarta-turron",
+  "titulo": "Tarta de queso de turrón",
+  "tipo": "Postres",
+  "sub": "Tartas",
+  "raciones": "(*) 10-12 (molde de 23-24 cm)",
+  "menu": "",
+  "foto": "",
+  "ingredientes": [
+   {
+    "g": "Base",
+    "l": [
+     "150 g de galletas",
+     "80 g de mantequilla",
+     "80 g de turrón de Jijona"
+    ]
+   },
+   {
+    "g": "Relleno",
+    "l": [
+     "300 ml de nata",
+     "2 vainas de vainilla",
+     "170 g de turrón de Jijona",
+     "500 g de queso crema",
+     "250 g de queso mascarpone",
+     "180 g de azúcar moreno",
+     "6 huevos"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "(*) Base: triturar las galletas con el turrón, mezclarlas con la mantequilla fundida y presionarlas en el fondo del molde forrado con papel de horno.",
+     "Precalentar el horno a 180 º, calor arriba y abajo sin ventilador.",
+     "(*) Calentar la nata con las vainas abiertas sin que llegue a hervir, añadir el turrón troceado y remover hasta que se deshaga. Dejar infusionar tapada 15 min y retirar las vainas.",
+     "Mezclar la nata con el resto de ingredientes del relleno en la batidora. Verter sobre la base y dar unos golpes al molde para quitar las burbujas.",
+     "Hornear (*) 45 min a 180 º. Si se pone más turrón, quitar unos 5 min de horno para que no quede densa.",
+     "Reposar 1 h a temperatura ambiente y luego mínimo 4 h en la nevera."
+    ]
+   }
+  ],
+  "nota": "Fuente: Receta de Alfredo Gozmediano (A Voz Me Chef, @avozmechef), publicada en YouTube. Él indica molde de 23-24 cm y horno a 180 º, calor arriba y abajo sin ventilador. Es la misma base que la tarta de queso de pistacho, con turrón. Sugerencia (*): para el punto ácido que equilibra el dulzor del turrón, servir cada porción con una compota rápida de mandarina o naranja con unas gotas de lima y unas escamas de sal por encima.",
+  "tiempo": "(*) 1 h 15 min, más 5 h de reposo",
+  "dificultad": "Media",
+  "alergenos": "Lácteos, huevo, gluten, frutos de cáscara (almendra del turrón)",
+  "antes": "Sí, mejor el día antes",
+  "emplatado": "(*) Porción fría con un poco de turrón rallado por encima"
+ },
+ {
+  "id": "crumble-manzana",
+  "titulo": "Crumble de manzana",
+  "tipo": "Postres",
+  "sub": "Frutas",
+  "raciones": "(*) 6",
+  "menu": "",
+  "foto": "",
+  "ingredientes": [
+   {
+    "g": "Relleno",
+    "l": [
+     "1 kg de manzanas",
+     "1 limón (ralladura y 2 cucharadas de zumo)",
+     "100 g de azúcar",
+     "1 pizca de canela (opcional)",
+     "1 pizca de jengibre en polvo (opcional)"
+    ]
+   },
+   {
+    "g": "Cobertura",
+    "l": [
+     "200 g de mantequilla muy fría",
+     "200 g de harina de trigo",
+     "50 g de azúcar",
+     "50 g de panela o azúcar moreno",
+     "Unas gotas de extracto de vainilla",
+     "1 puñado de almendras peladas picadas (opcional)"
+    ]
+   },
+   {
+    "g": "Para servir",
+    "l": [
+     "Helado de vainilla",
+     "Sirope de caramelo (opcional)"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Pelar y descorazonar las manzanas y cortarlas en trozos de distintos tamaños.",
+     "Cocinarlas en una sartén con la ralladura y el zumo de limón, el azúcar y las especias. Tapar 5 min para que suelten agua, destapar y cocinar hasta que se evapore el líquido y se caramelicen.",
+     "Precalentar el horno a 180 º, calor arriba y abajo.",
+     "Frotar con las manos la mantequilla fría con la harina hasta tener una textura arenosa.",
+     "Añadir el azúcar, la panela, la vainilla y las almendras picadas, y mezclar sin amasar.",
+     "Repartir la manzana en una fuente de horno y cubrirla con la cobertura.",
+     "Hornear unos 30 min, hasta que esté dorado. Dejar reposar unos minutos para que la cobertura cruja.",
+     "Servir templado con el helado."
+    ]
+   }
+  ],
+  "nota": "Fuente: Receta de Super Pilopi (superpilopi.com/crumble-de-manzana). La receta original no dice raciones (*). Sugerencia (*): una cucharadita de miso blanco mezclada con la mantequilla de la cobertura le da un punto dulce-salado muy rico, y cambiar parte de la harina por copos de avena la hace más crujiente. Unas gotas de lima en la manzana al final de la cocción aportan el punto ácido.",
+  "tiempo": "(*) 1 h",
+  "dificultad": "Fácil",
+  "alergenos": "Gluten, lácteos, frutos de cáscara (almendra, opcional)",
+  "antes": "Sí: la manzana cocinada y la cobertura por separado, y hornear justo antes de servir",
+  "emplatado": "Templado, con una bola de helado de vainilla y un hilo de caramelo"
+ },
+ {
+  "id": "tiramisu-pistacho",
+  "titulo": "Tiramisú de pistacho",
+  "tipo": "Postres",
+  "sub": "Flanes y cremas",
+  "raciones": "(*) 6-8 (fuente de unos 20 x 20 cm)",
+  "menu": "",
+  "foto": "",
+  "ingredientes": [
+   {
+    "g": "Crema (*)",
+    "l": [
+     "250 g de mascarpone",
+     "120 g de crema de pistacho",
+     "3 huevos",
+     "70 g de azúcar",
+     "Una pizca de sal"
+    ]
+   },
+   {
+    "g": "Montaje (*)",
+    "l": [
+     "200 g de bizcochos de soletilla",
+     "300 ml de café fuerte frío",
+     "2 cucharadas de amaretto o licor de café (opcional)",
+     "Cacao puro en polvo",
+     "Pistachos pelados picados"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "(*) Separar las claras de las yemas. Batir las yemas con el azúcar hasta que blanqueen.",
+     "Añadir el mascarpone y la crema de pistacho y batir hasta tener una crema lisa.",
+     "(*) Montar las claras a punto de nieve con la pizca de sal e incorporarlas a la crema con movimientos envolventes.",
+     "Mezclar el café con el licor. Mojar los bizcochos rápido, sin empaparlos, y cubrir con ellos el fondo de la fuente.",
+     "Cubrir con la mitad de la crema. Repetir otra capa de bizcochos y terminar con el resto de la crema.",
+     "Tapar y dejar en la nevera mínimo 6 h, mejor toda la noche.",
+     "Antes de servir, espolvorear cacao y pistacho picado."
+    ]
+   }
+  ],
+  "nota": "Receta de casa: tiramisú clásico con crema de pistacho mezclada con el mascarpone. Cantidades y pasos deducidos (*), pendientes de probar. Sugerencia (*): unas gotas de zumo y ralladura de lima en la crema, y una capa fina de mermelada de frambuesa entre los bizcochos, le dan el punto ácido que equilibra el pistacho.",
+  "tiempo": "(*) 30 min, más 1 noche de reposo en nevera",
+  "dificultad": "Fácil",
+  "alergenos": "Lácteos, huevo, gluten, frutos de cáscara (pistacho)",
+  "antes": "Sí, mejor el día antes",
+  "emplatado": "(*) Porción fría con cacao y pistacho picado por encima"
+ }
 ]
