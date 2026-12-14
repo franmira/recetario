@@ -2284,7 +2284,7 @@
   "sub": "Tartas",
   "raciones": "(*) 10-12 (molde de 23-24 cm)",
   "menu": "",
-  "foto": "",
+  "foto": "fotos/tarta-turron.jpg",
   "ingredientes": [
    {
     "g": "Base",
@@ -2334,7 +2334,7 @@
   "sub": "Frutas",
   "raciones": "(*) 6",
   "menu": "",
-  "foto": "",
+  "foto": "fotos/crumble-manzana.jpg",
   "ingredientes": [
    {
     "g": "Relleno",
@@ -2394,7 +2394,7 @@
   "sub": "Flanes y cremas",
   "raciones": "(*) 6-8 (fuente de unos 20 x 20 cm)",
   "menu": "",
-  "foto": "",
+  "foto": "fotos/tiramisu-pistacho.jpg",
   "ingredientes": [
    {
     "g": "Crema (*)",
