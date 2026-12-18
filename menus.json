@@ -1,6 +1,69 @@
 [
- {"id":"menu-1","nombre":"Menú 1","fecha":"","entrante":"crema-espinacas","principal":"solomillo","postre":"flan-queso",
-  "carta":{"entrante":"Crema de espinacas con setas tostadas y crujiente de queso","principal":"Solomillo con salsa de Portobello sobre parmentier de patatas y espárragos trigueros","postre":"Flan de queso y caramelo"}},
- {"id":"menu-2","nombre":"Menú 2","fecha":"","entrante":"ceviche-vieiras","principal":"carrilleras","postre":"tarta-pistacho"},
- {"id":"menu-3","nombre":"Menú 3","fecha":"","entrante":"donut-tortilla","principal":"ferrero-carrillera","postre":"patata-falsa"}
+ {
+  "id": "menu-1",
+  "nombre": "Menú 1",
+  "fecha": "",
+  "entrante": "crema-espinacas",
+  "principal": "solomillo",
+  "postre": "flan-queso",
+  "carta": {
+   "entrante": "Crema de espinacas con setas tostadas y crujiente de queso",
+   "principal": "Solomillo con salsa de Portobello sobre parmentier de patatas y espárragos trigueros",
+   "postre": "Flan de queso y caramelo"
+  }
+ },
+ {
+  "id": "menu-2",
+  "nombre": "Menú 2",
+  "fecha": "",
+  "entrante": "ceviche-vieiras",
+  "principal": "carrilleras",
+  "postre": "tarta-pistacho"
+ },
+ {
+  "id": "menu-3",
+  "nombre": "Menú 3",
+  "fecha": "",
+  "entrante": "donut-tortilla",
+  "principal": "ferrero-carrillera",
+  "postre": "patata-falsa"
+ },
+ {
+  "id": "menu-4",
+  "nombre": "Menú 4",
+  "fecha": "Sábado 19 de diciembre de 2026 · para 4",
+  "entrante": "puerro-braseado",
+  "principal": "canelon-buey-mar",
+  "postre": "crema-yuzu",
+  "carta": {
+   "entrante": "Puerro braseado con crema de coliflor asada y chimichurri de avellanas",
+   "principal": "Canelón de buey de mar glaseado con mayonesa de yuzu y eneldo y crujiente de brioche",
+   "postre": "Crema cítrica de yuzu con crumble de miso y mandarina"
+  },
+  "plan": [
+   {
+    "g": "El día antes (viernes)",
+    "l": [
+     "Cremas de yuzu (necesitan 4 h de nevera)",
+     "Crumble de miso, en un tarro fuera de la nevera",
+     "Coliflor asada y crema de coliflor",
+     "Buey de mar: cocer, limpiar y sacar la carne",
+     "Caldo y reducciones (relleno y glaseado)",
+     "Relleno de los canelones"
+    ]
+   },
+   {
+    "g": "El mismo día (sábado)",
+    "l": [
+     "Chimichurri, mínimo 30 min antes (o el viernes)",
+     "Mayonesa de yuzu y eneldo",
+     "Crujiente de brioche",
+     "Cocer, rellenar y enrollar los canelones",
+     "Brasear los puerros",
+     "Glasear y hornear los canelones",
+     "Bastoncitos de manzana, justo antes de emplatar"
+    ]
+   }
+  ]
+ }
 ]
