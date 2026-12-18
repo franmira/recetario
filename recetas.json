@@ -117,7 +117,7 @@
   "tipo": "Entrantes",
   "sub": "Verduras",
   "raciones": "4",
-  "menu": "",
+  "menu": "Menú 4",
   "foto": "fotos/puerro-braseado.jpg",
   "ingredientes": [
    {
@@ -157,7 +157,7 @@
     "g": "",
     "l": [
      "Cortar la coliflor en ramilletes, regar con aceite y sal y asar a 200 º unos 25-30 min, hasta que esté tierna y con bordes dorados.",
-     "Chimichurri: picar muy fino el perejil y el ajo, picar las avellanas en trozos pequeños y mezclar todo con el orégano, el aceite, el vinagre, la guindilla y la sal. Reposar mínimo 30 min.",
+     "Chimichurri: picar muy fino el perejil y el ajo, picar las avellanas en trozos pequeños y mezclar todo con el orégano, el aceite, el vinagre, la guindilla y la sal. Reposar mínimo 30 min: se puede hacer el mismo día o el día antes.",
      "Triturar la coliflor caliente con la mantequilla, añadiendo la leche poco a poco hasta tener una crema fina. Ajustar de sal, pimienta y nuez moscada.",
      "Cortar los puerros en trozos de 12 cm y abrirlos por la mitad a lo largo.",
      "En una sartén con tapa poner la mantequilla, el aceite y el agua, y colocar los puerros con la cara cortada hacia abajo. Tapar y dejar a fuego suave 15-20 min, hasta que estén tiernos.",
@@ -166,11 +166,11 @@
     ]
    }
   ],
-  "nota": "La crema y el chimichurri se pueden hacer antes.",
+  "nota": "La crema se puede hacer el día antes. El chimichurri, el día antes o el mismo día (mínimo 30 min de reposo).",
   "tiempo": "(*) 1 h",
   "dificultad": "Media",
   "alergenos": "Lácteos, frutos de cáscara (avellana), sulfitos (vinagre)",
-  "antes": "Sí, la crema y el chimichurri",
+  "antes": "Sí: la crema el día antes; el chimichurri, el día antes o el mismo día",
   "emplatado": "Base de crema, 2 mitades de puerro con la cara tostada hacia arriba y chimichurri por encima"
  },
  {
@@ -676,11 +676,11 @@
  },
  {
   "id": "canelon-buey-mar",
-  "titulo": "Canelón de buey de mar glaseado con mayonesa de lima y eneldo y crujiente de brioche",
+  "titulo": "Canelón de buey de mar glaseado con mayonesa de yuzu y eneldo y crujiente de brioche",
   "tipo": "Principales",
   "sub": "Pescados y mariscos",
   "raciones": "4 (3 canelones por persona)",
-  "menu": "",
+  "menu": "Menú 4",
   "foto": "fotos/canelon-buey-mar.jpg",
   "ingredientes": [
    {
@@ -707,19 +707,20 @@
     "g": "Relleno",
     "l": [
      "2 cucharadas de mascarpone",
-     "Cebollino picado",
+     "Cebollino picado (o eneldo si no hay)",
+     "1-2 cucharaditas del aceite rojo del caldo (opcional)",
      "Sal y pimienta"
     ]
    },
    {
-    "g": "Mayonesa de lima y eneldo",
+    "g": "Mayonesa de yuzu y eneldo",
     "l": [
      "1 huevo",
      "200 ml de aceite de girasol",
      "1 cucharadita de mostaza Dijon",
      "1 cucharadita de miel",
      "Ralladura de 1 lima",
-     "1 cucharada de zumo de lima",
+     "1 cucharada de zumo de yuzu",
      "1 cucharada de eneldo fresco picado",
      "Sal"
     ]
@@ -744,13 +745,14 @@
    {
     "g": "",
     "l": [
-     "Cocer los bueyes en agua con sal (35 g por litro) unos 15 min desde que rompa a hervir y pasarlos a agua con hielo.",
-     "Sacar la carne blanca de patas y cuerpo y reservar aparte la carne marrón del caparazón.",
-     "Trocear las cáscaras y tostarlas en una olla con aceite junto con la cebolla, el puerro y la zanahoria. Añadir el tomate concentrado, flambear con el brandy y cubrir con el fumet.",
-     "Cocer 25 min, colar apretando bien y reducir hasta unos 200 ml.",
-     "Separar 4 cucharadas de reducción para el relleno. Reducir el resto a la mitad y reservar para el glaseado.",
-     "Mezclar la carne blanca y la marrón con las 4 cucharadas de reducción, el mascarpone y el cebollino. Aplastar con tenedor hasta que quede casi una pasta, con alguna hebra. Salpimentar.",
-     "Mayonesa: batir el huevo con la mostaza, la miel y la sal y añadir el aceite en hilo hasta emulsionar. Añadir el zumo de lima y el eneldo. Reservar en manga o biberón en la nevera y añadir la ralladura justo antes de servir.",
+     "Cocer los bueyes en agua con sal (35 g por litro) unos 15 min desde que vuelva a hervir y pasarlos a agua con hielo. Si vienen congelados y ya cocidos, no se cuecen: descongelarlos en una bolsa en agua fría, cambiando el agua cada 30 min (2-3 h).",
+     "Limpiar: quitar la faldita, las branquias, el saquito de la boca, las láminas duras y los tendones de las pinzas. El jugo marrón del caparazón se guarda para el caldo.",
+     "Sacar toda la carne, la blanca de patas y cuerpo y la marrón del caparazón, en un bol, y pasar los dedos para quitar los trocitos de cáscara. 2 bueyes de 1 kg dan unos 300 g de carne, justo para 12 canelones.",
+     "Trocear las cáscaras y las patas vacías y tostarlas sin tapar en una olla con aceite junto con la cebolla, el puerro y la zanahoria, unos 10 min. Añadir el tomate concentrado y rehogar 1 min. Flambear con el brandy (o dejar que se evapore) y cubrir con el fumet y el jugo del caparazón.",
+     "Cocer 25 min con la tapa entreabierta. Si se evapora demasiado, añadir agua y rascar el fondo. Colar apretando bien las cáscaras y reducir a fuego medio hasta unos 200 ml. El aceite rojo que flota se aparta con una cuchara y se guarda.",
+     "Separar 4 cucharadas de reducción para el relleno. Reducir el resto a la mitad (con unos 100 ml de glaseado basta) y reservar.",
+     "Mezclar la carne con las 4 cucharadas de reducción, el mascarpone, el cebollino y 1-2 cucharaditas del aceite rojo. Aplastar con tenedor hasta que quede casi una pasta, con alguna hebra. Salpimentar.",
+     "Mayonesa: batir el huevo con la mostaza, la miel y la sal y añadir el aceite en hilo hasta emulsionar. Añadir el yuzu y el eneldo. Reservar en manga o biberón en la nevera y añadir la ralladura de lima justo antes de servir.",
      "Crujiente: desmigar el brioche y tostarlo en sartén con la mantequilla a fuego medio hasta que esté dorado. Escurrir en papel y añadir sal y ralladura de lima.",
      "Cortar la manzana en bastoncitos muy finos con unas gotas de lima para que no se oxide.",
      "Cocer las placas según el envase, rellenarlas y enrollarlas.",
@@ -760,11 +762,11 @@
     ]
    }
   ],
-  "nota": "El caldo y el relleno se pueden hacer el día antes. El crujiente, unas horas antes en un tarro cerrado.",
+  "nota": "El caldo, la reducción y el relleno se pueden hacer el día antes. El crujiente, unas horas antes en un tarro cerrado. La mayonesa es ahora de yuzu: así la hicimos para el Menú 4 (antes llevaba zumo de lima; la ralladura sigue siendo de lima).",
   "tiempo": "(*) 2 h 30 min",
   "dificultad": "Alta",
   "alergenos": "Crustáceos, pescado (fumet), huevo, gluten, lácteos, mostaza",
-  "antes": "Sí, el caldo y el relleno el día antes; el crujiente, unas horas antes",
+  "antes": "Sí: el buey, el caldo, la reducción y el relleno el día antes; el crujiente, unas horas antes",
   "emplatado": "3 canelones glaseados, mayonesa por encima, crujiente, manzana, cebollino y eneldo"
  },
  {
@@ -2437,5 +2439,74 @@
   "alergenos": "Lácteos, huevo, gluten, frutos de cáscara (pistacho)",
   "antes": "Sí, mejor el día antes",
   "emplatado": "(*) Porción fría con cacao y pistacho picado por encima"
+ },
+ {
+  "id": "crema-yuzu",
+  "titulo": "Crema cítrica de yuzu con crumble de miso y mandarina",
+  "tipo": "Postres",
+  "sub": "Flanes y cremas",
+  "raciones": "4 (vasitos bajos y anchos de 150-200 ml)",
+  "menu": "Menú 4",
+  "foto": "fotos/crema-yuzu.jpg",
+  "ingredientes": [
+   {
+    "g": "Crema de yuzu",
+    "l": [
+     "400 ml de nata para montar",
+     "100 g de azúcar",
+     "30 ml de zumo de yuzu",
+     "Ralladura de 1/2 lima",
+     "Ralladura de 1 mandarina"
+    ]
+   },
+   {
+    "g": "Crumble de miso",
+    "l": [
+     "50 g de mantequilla fría en dados",
+     "50 g de harina",
+     "30 g de azúcar moreno",
+     "1 cucharadita de miso"
+    ]
+   },
+   {
+    "g": "Para servir",
+    "l": [
+     "2 mandarinas (2-3 gajos pelados por vasito)",
+     "Opcional: unas gotas de zumo de mandarina con una pizca de azúcar"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "Crema (mínimo 4 h antes)",
+    "l": [
+     "Calentar la nata con el azúcar en un cazo. Cuando hierva, dejar 3 min a fuego suave sin dejar de remover.",
+     "Apartar del fuego y añadir el yuzu, la ralladura de lima y la de mandarina. Remover bien.",
+     "Colar si se quiere más fina (opcional) y repartir en 4 vasitos bajos y anchos. Dejar templar 20 min.",
+     "Tapar con film sin que toque la crema y meter en la nevera mínimo 4 h."
+    ]
+   },
+   {
+    "g": "Crumble",
+    "l": [
+     "Mezclar con los dedos la mantequilla fría, la harina, el azúcar moreno y el miso hasta que quede arenoso.",
+     "Extender en capa fina en una bandeja con papel de horno y hornear a 180 º unos 15-25 min, sin remover, hasta que esté dorado. A mitad parece una pasta: endurece al enfriar.",
+     "Dejar enfriar del todo, desmigar y guardar en un tarro cerrado fuera de la nevera."
+    ]
+   },
+   {
+    "g": "Al servir",
+    "l": [
+     "Poner sobre cada crema 2-3 gajos de mandarina pelados y, si se quiere, unas gotas de zumo de mandarina con azúcar.",
+     "Terminar con el crumble justo antes de llevar a la mesa, para que siga crujiente."
+    ]
+   }
+  ],
+  "nota": "Se puede preparar entera el día antes: la crema en la nevera y el crumble en su tarro. El crumble se echa en el último momento.",
+  "tiempo": "30 min, más 4 h de reposo en nevera",
+  "dificultad": "Fácil",
+  "alergenos": "Lácteos, gluten, soja (miso)",
+  "antes": "Sí, el día antes: la crema en la nevera y el crumble en un tarro",
+  "emplatado": "En el vasito, con 2-3 gajos de mandarina encima y el crumble de miso por encima al servir"
  }
 ]

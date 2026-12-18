@@ -119,6 +119,12 @@ ol{padding-left:24px;margin:0}ol li{margin:8px 0}ol li::marker{color:var(--gold)
 .carta .p .mini{display:flex;justify-content:center;margin:10px 0 2px}
 .carta .p .mini img{width:132px;height:88px;object-fit:cover;border:1px solid var(--line)}
 .carta .p:hover small{color:var(--ink)}
+.carta .plan{border-top:1px solid var(--line);padding:16px 18px 18px;text-align:left}
+.carta .plan>b{display:block;text-align:center;font-family:Italiana,serif;font-weight:400;font-size:26px;color:var(--gold);letter-spacing:.04em;margin-bottom:8px}
+.carta .plan .pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px 28px}
+.carta .plan i{display:block;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:8px 0 4px}
+.carta .plan ul{margin:0;padding-left:18px;font-size:15px;color:var(--soft);line-height:1.5}
+.carta .plan li{margin:3px 0}
 .carta .p .ver{display:inline-block;margin-top:6px;font-size:13px;color:var(--gold);letter-spacing:.04em}
 .carta .fi{border-top:1px solid var(--line);padding:6px 10px 4px;font-family:'Mrs Saint Delafield',cursive;font-size:34px;color:var(--gold);line-height:1.3}
 footer{color:var(--soft);font-size:14px;padding:10px 0 30px}
@@ -182,7 +188,7 @@ function hl(t,qq){if(!qq)return esc(t);const i=norm(t).indexOf(qq);if(i<0)return
 const byId=id=>R.find(x=>x.id===id);
 const ORD=[['entrante','Entrante'],['principal','Principal'],['postre','Postre']];
 function carta(m,grande){
- return `<article class="carta${grande?' grande':''}"><div class="ct"><b>${esc(m.nombre)}</b>${m.fecha?`<span>${esc(m.fecha)}</span>`:''}</div><div class="pl">${ORD.map(([k,lab])=>{const r=byId(m[k]);if(!r)return '';const txt=(m.carta&&m.carta[k])||r.titulo;return `<a class="p" href="#${esc(r.id)}"><i>${lab}</i><small>${esc(txt)}</small>${grande&&r.foto?`<span class="mini"><img src="${esc(r.foto)}" alt="" loading="lazy"></span>`:''}<span class="ver">Ver receta →</span></a>`}).join('')}</div><div class="fi">Francisco Mira</div></article>`;
+ return `<article class="carta${grande?' grande':''}"><div class="ct"><b>${esc(m.nombre)}</b>${m.fecha?`<span>${esc(m.fecha)}</span>`:''}</div><div class="pl">${ORD.map(([k,lab])=>{const r=byId(m[k]);if(!r)return '';const txt=(m.carta&&m.carta[k])||r.titulo;return `<a class="p" href="#${esc(r.id)}"><i>${lab}</i><small>${esc(txt)}</small>${grande&&r.foto?`<span class="mini"><img src="${esc(r.foto)}" alt="" loading="lazy"></span>`:''}<span class="ver">Ver receta →</span></a>`}).join('')}</div>${grande&&m.plan&&m.plan.length?`<div class="plan"><b>Cómo adelantarlo</b><div class="pg">${m.plan.map(g=>`<div><i>${esc(g.g)}</i><ul>${g.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div>`:''}<div class="fi">Francisco Mira</div></article>`;
 }
 function drawMenus(){
  const ult=M[M.length-1],prev=[...M].slice(0,-1).reverse();
