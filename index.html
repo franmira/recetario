@@ -53,6 +53,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .ph{aspect-ratio:4/3;background:var(--card2);overflow:hidden}
 .ph img,.ph svg{width:100%;height:100%;object-fit:cover;display:block}
 .card .b{padding:14px 16px 18px}
+.pend{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--bg);background:var(--gold);padding:2px 7px;margin:0 0 6px 8px;vertical-align:top}
 .tag{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
 .card h3{font-size:20px}
 .mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:10px;font-size:13px;font-weight:500;letter-spacing:.03em;color:var(--soft)}
@@ -162,8 +163,8 @@ footer .firma{font-family:'Mrs Saint Delafield',cursive;font-size:40px;color:var
 <footer><div class="wrap"><div class="marco"><div class="firma">Francisco Mira</div>(*) = cantidad o paso supuesto, pendiente de probar en casa.</div></div></footer>
 <script>
 {
-const TIPOS=['Todos','Entrantes','Principales','Carne','Pescado','Postres'];
-const ENTIPO={'Todos':()=>true,'Entrantes':r=>r.tipo==='Entrantes'||r.tipo==='Tacos y tostas','Principales':r=>r.tipo==='Principales','Carne':r=>r.sub==='Carnes','Pescado':r=>/^Pescados/.test(r.sub),'Postres':r=>r.tipo==='Postres'};
+const TIPOS=['Todos','Entrantes','Principales','Carne','Pescado','Postres','Pendientes'];
+const ENTIPO={'Todos':()=>true,'Entrantes':r=>r.tipo==='Entrantes'||r.tipo==='Tacos y tostas','Principales':r=>r.tipo==='Principales','Carne':r=>r.sub==='Carnes','Pescado':r=>/^Pescados/.test(r.sub),'Postres':r=>r.tipo==='Postres','Pendientes':r=>!!r.pendiente};
 let R=[],M=[],tipo='Todos',sub='',q='',ft='',fd='';
 const FT=[['','Cualquiera'],['30','Hasta 30 min'],['60','Hasta 1 h'],['mas','Más de 1 h']],FD=['Fácil','Media','Alta'];
 const $=s=>document.querySelector(s);
@@ -208,7 +209,7 @@ function drawList(){
   const h=ings(r).filter(x=>norm(x).includes(qq));
   return h.length?{r,h}:null}).filter(Boolean);
  $('#count').textContent=out.length?`${out.length} ${out.length===1?'receta':'recetas'}`:'';
- $('#grid').innerHTML=out.length?out.map(({r,h})=>`<a class="card" href="#${esc(r.id)}"><div class="ph">${foto(r)}</div><div class="b"><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}${r.menu?' · '+esc(r.menu):''}</span><h3>${hl(r.titulo,qq)}</h3>${mt(r)}${h?`<div class="hit">Lleva: ${h.slice(0,3).map(x=>hl(x,qq)).join(' · ')}</div>`:''}</div></a>`).join(''):(q.trim()?`<p class="empty">No hay recetas con «${esc(q)}» con estos filtros. Prueba con otro ingrediente.</p>`:'<p class="empty">No hay recetas con estos filtros. Prueba a quitar alguno.</p>');
+ $('#grid').innerHTML=out.length?out.map(({r,h})=>`<a class="card" href="#${esc(r.id)}"><div class="ph">${foto(r)}</div><div class="b"><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}${r.menu?' · '+esc(r.menu):''}</span>${r.pendiente?'<span class="pend">Pendiente</span>':''}<h3>${hl(r.titulo,qq)}</h3>${mt(r)}${h?`<div class="hit">Lleva: ${h.slice(0,3).map(x=>hl(x,qq)).join(' · ')}</div>`:''}</div></a>`).join(''):(q.trim()?`<p class="empty">No hay recetas con «${esc(q)}» con estos filtros. Prueba con otro ingrediente.</p>`:'<p class="empty">No hay recetas con estos filtros. Prueba a quitar alguno.</p>');
 }
 const NUM=/(\d+(?:,\d+)?)?\s?½|\d+\/\d+|\d+(?:,\d+)?/g;
 const val=t=>t.includes('½')?(parseFloat((t.replace('½','').trim()||'0').replace(',','.'))+.5):t.includes('/')?(+t.split('/')[0]/+t.split('/')[1]):parseFloat(t.replace(',','.'));
@@ -238,7 +239,7 @@ function drawDet(r){
  const opts=ings(r).map((x,i)=>firstQ(x)?`<option value="${i}">${esc(x)}</option>`:'').join('');
  const hasA=JSON.stringify(r).includes('(*)');
  $('#det').innerHTML=`<a class="back" href="#recetario">← Volver al recetario</a>
- <div class="hero"><div class="ph">${foto(r)}</div><div><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}</span><h2>${esc(r.titulo)}</h2>
+ <div class="hero"><div class="ph">${foto(r)}</div><div><span class="tag">${esc(r.tipo)} · ${esc(r.sub)}</span>${r.pendiente?'<span class="pend" title="Aún no la hemos hecho">Pendiente</span>':''}<h2>${esc(r.titulo)}</h2>
  <div class="meta"><span>Raciones: ${ast(r.raciones)}</span>${r.tiempo?`<span>⏱ ${ast(r.tiempo)}</span>`:''}${r.dificultad?`<span>${ast(r.dificultad)}</span>`:''}${r.menu?`<a class="m" href="#menu">${esc(r.menu)}</a>`:''}</div>
  ${(r.alergenos||r.antes)?`<dl class="fic">${r.alergenos?`<dt>Alérgenos</dt><dd>${ast(r.alergenos)}</dd>`:''}${r.antes?`<dt>Se puede preparar antes</dt><dd>${ast(r.antes)}</dd>`:''}</dl>`:''}
  ${hasA?'<p class="sup"><span class="ast">(*)</span> marca cantidades o pasos supuestos, pendientes de probar en casa.</p>':''}</div></div>
