@@ -1809,6 +1809,54 @@
   "emplatado": "Costillas glaseadas sobre arroz blanco con cilantro y sésamo"
  },
  {
+  "id": "arroz-meloso-mandarina",
+  "titulo": "Arroz meloso de pollo y langostinos con mandarina, miso y jengibre",
+  "tipo": "Principales",
+  "sub": "Pasta, arroces y fideos",
+  "raciones": "4",
+  "menu": "",
+  "foto": "",
+  "pendiente": true,
+  "tiempo": "1 h",
+  "dificultad": "Media",
+  "antes": "El fondo de marisco y el sofrito, el día antes en la nevera",
+  "alergenos": "Crustáceos, pescado (salsa de pescado), soja (puede llevar gluten), sésamo, sulfitos (vino)",
+  "emplatado": "En plato hondo, el arroz meloso con los langostinos marcados encima, sésamo tostado, hojas de hierbabuena, cebollino picado, gajos de mandarina partidos por la mitad y la piel de pollo crujiente desmigada como un crumble. Sriracha opcional: 3 o 4 gotas en el plato.",
+  "ingredientes": [
+   {
+    "g": "",
+    "l": [
+     "320 g de arroz redondo o bomba",
+     "6 contramuslos de pollo deshuesados con piel",
+     "12 langostinos crudos (pelados; guardar cabezas y cáscaras)",
+     "3 mandarinas: 2 en zumo (unos 120 ml) y la piel de 1 rallada; la tercera en gajos para el final",
+     "1 chalota (o media cebolla), 2 dientes de ajo y 3 cm de jengibre fresco",
+     "1 cucharada de miso, 1 cucharadita de salsa de pescado y 1 cucharada de soja",
+     "100 ml de vino tinto",
+     "1,2 l de caldo de pollo (el de brick sirve)",
+     "100 g de judía verde plana en trozos de 2 cm",
+     "12 aceitunas negras (Kalamata o negras de Aragón) en láminas",
+     "Sésamo tostado, hierbabuena fresca, cebollino y aceite de oliva",
+     "Sriracha (opcional)"
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "g": "",
+    "l": [
+     "Fondo de marisco (10 min): dorar cabezas y cáscaras en una cazuela con un chorro de aceite, aplastándolas. Añadir el caldo, cocer 8 min y colar. Mantener caliente.",
+     "Pollo (10 min): salpimentar los contramuslos y dorarlos solo por la piel, a fuego medio, en la paellera o una sartén ancha, hasta que la piel esté muy crujiente. Sacarlos y cortarlos en tiras. Reservar la mitad de la piel crujiente para el final.",
+     "Sofrito (8 min): en la misma grasa, pochar la chalota, el ajo y el jengibre picados. Añadir el miso y remover 1 min. Mojar con el vino tinto y el zumo de mandarina y reducir a la mitad.",
+     "Arroz (unos 19 min): rehogar el arroz 1 min con las judías. Añadir el pollo, la soja, la salsa de pescado y unos 900 ml del fondo caliente. Cocer 10 min a fuego vivo, removiendo de vez en cuando. Añadir las aceitunas y más fondo si hace falta, y seguir 8 min a fuego medio. Como los langostinos van aparte, probar el grano: debe quedar hecho pero entero.",
+     "Reposo (2 min): apagar el fuego y añadir la ralladura de mandarina. El punto: al mover la cazuela, el arroz se mueve en bloque, meloso y no seco.",
+     "Langostinos (2 min, justo antes de servir): marcar los langostinos crudos y pelados en una sartén muy caliente con un hilo de aceite, 45 a 60 s por lado. Ponerlos encima del arroz. Alternativa: colocarlos sobre el arroz los últimos 2 min, tapado, hasta que estén rosados y opacos."
+    ]
+   }
+  ],
+  "nota": "Inspirada en el arroz caldoso a la brasa de Dabiz Muñoz con pollo, quisquillas, mandarina y aceitunas Kalamata, en versión casera y con giro asiático. Sugerencia: si no hay mandarinas, clementinas, o naranja con un chorrito de lima. La judía plana se puede cambiar por judía redonda o tirabeques. Sin vino tinto, un chorro de Pedro Ximénez rebajado con agua le da un tono más dulce."
+ },
+ {
   "id": "taco-atun",
   "titulo": "Taco o tosta de atún marinado con aguacate y mayonesa sriracha",
   "tipo": "Tacos y tostas",
